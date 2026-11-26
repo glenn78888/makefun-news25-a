@@ -98,7 +98,7 @@ Every story carries its outlets, the date the event happened and a status badge:
 
 | Story | Date | Source |
 |---|---|---|
-| Democrats reach 259 House seats, the largest majority since 1990 | 24 Nov 2026 | AP via The Hindu |
+| Democrats reach 259 House seats, the largest since 1990 | 24 Nov 2026 | AP via The Hindu |
 | Court of Arbitration for Sport returns the AFCON title to Senegal | 24 Nov 2026 | AP via NPR |
 | Nvidia restores Jensen Huang as chief executive | 24 Nov 2026 | Semafor |
 | A US jury finds Huawei guilty of conspiracy to steal trade secrets | 24 Nov 2026 | SCMP |
@@ -107,7 +107,7 @@ Every story carries its outlets, the date the event happened and a status badge:
 | A strike on buses and trucks in Yemen kills 26 | 24 Nov 2026 | The Hindu |
 | Iran rules out US talks until seven conditions are met | 24 Nov 2026 | The Hindu |
 | The UK and the EU link their carbon markets | 24 Nov 2026 | Semafor |
-| Duran Duran guitarist Andy Taylor dies aged 65 (announcement 25 Nov) | 23 Nov 2026 | Straits Times |
+| Duran Duran guitarist Andy Taylor dies aged 65 | 23 Nov 2026 | Straits Times |
 
 ## What was left out, and why
 
