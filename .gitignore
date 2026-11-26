@@ -1,0 +1,8 @@
+.claude/
+out*/
+build/
+*.tar.gz
+chrome-profile*/
+chrome-crop*/
+chrome-preview*/
+.DS_Store

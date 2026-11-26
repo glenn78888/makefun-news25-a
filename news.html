@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>One day of world news — 25 November 2026</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; background: #ffffff; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    color: #14181d;
+  }
+  #page { width: 1024px; height: 1024px; padding: 12px 13px; display: flex; flex-direction: column; gap: 5px; }
+  #page > * { flex: 0 0 auto; }
+
+  /* ---------- stat bar ---------- */
+  .statbar {
+    height: 17px; background: #14181d; color: #fff; display: flex; align-items: center;
+    justify-content: center; font-size: 11px; font-weight: 700; letter-spacing: .16em;
+    white-space: nowrap; overflow: hidden;
+  }
+
+  /* ---------- date block ---------- */
+  .dateblock { border-bottom: 2px solid #14181d; padding-bottom: 4px; }
+  .dateline { font-size: 10.5px; font-weight: 700; letter-spacing: .3em; color: #5c6672; }
+  .bigdate {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 47px;
+    line-height: 1.02; letter-spacing: -.015em; margin: 1px 0 2px;
+  }
+  .bigdate .yr { font-size: 30px; letter-spacing: 0; }
+  .subs { display: flex; gap: 14px; align-items: baseline; }
+  .sub { font-size: 11px; font-weight: 700; letter-spacing: .01em; white-space: nowrap; }
+  .sub i { font-style: normal; font-weight: 800; }
+
+  /* ---------- numbers ---------- */
+  .numbers { display: flex; gap: 6px; }
+  .num {
+    flex: 1; border: 1px solid #d7dce2; border-top: 3px solid #14181d; padding: 4px 6px 5px;
+    background: #f7f9fb;
+  }
+  .num .v { font-size: 23px; font-weight: 800; line-height: 1; letter-spacing: -.02em; }
+  .num .l { font-size: 7.8px; line-height: 1.14; color: #4a5560; margin-top: 3px; white-space: pre-line; }
+
+  /* ---------- region chips ---------- */
+  .chips { display: flex; gap: 3px; }
+  .chip { color: #fff; padding: 3px 3px 4px; text-align: center; overflow: hidden; }
+  .chip .n { font-size: 9.4px; font-weight: 800; letter-spacing: .02em; white-space: nowrap; }
+  .chip .c { font-size: 8.8px; font-weight: 700; opacity: .95; }
+
+  /* ---------- lead cards ---------- */
+  .leads { display: flex; gap: 7px; }
+  .lead { flex: 1; border: 1px solid #c9d0d8; background: #fff; display: flex; flex-direction: column; overflow: hidden; }
+  .lead .topbar { height: 15px; color: #fff; font-size: 8.6px; font-weight: 800; letter-spacing: .12em;
+                  display: flex; align-items: center; justify-content: space-between; padding: 0 6px; }
+  .scene { height: 92px; position: relative; overflow: hidden; background: #dfe7f1; }
+  .scene img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 50%; }
+  .badge {
+    position: absolute; left: 6px; bottom: 6px; background: rgba(20,24,29,.88); color: #fff;
+    padding: 3px 6px 4px; z-index: 3;
+  }
+  .badge .v { font-size: 19px; font-weight: 800; line-height: 1; }
+  .badge .l { font-size: 8px; font-weight: 700; letter-spacing: .06em; opacity: .9; }
+  .lead .body { padding: 5px 7px 6px; display: flex; flex-direction: column; flex: 1; }
+  .lead .title { font-size: 16.5px; font-weight: 800; line-height: 1.14; letter-spacing: -.01em; }
+  .lead .sum { font-size: 9.8px; line-height: 1.24; color: #3d4650; margin-top: 4px; }
+  .srcrow { display: flex; align-items: center; gap: 4px; margin-top: auto; padding-top: 5px; }
+  .src { font-size: 8.4px; font-weight: 700; color: #55606c; white-space: nowrap;
+         overflow: hidden; text-overflow: ellipsis; max-width: 150px; }
+  .st { font-size: 7.4px; font-weight: 800; letter-spacing: .06em; color: #fff; padding: 1.5px 3.5px; white-space: nowrap; }
+  .st.OFFICIAL { background: #1f7a3d; }
+  .st.CONFIRMED { background: #0f7c8a; }
+  .st.REPORTED { background: #b8860b; }
+  .st.CLAIM { background: #a6267e; }
+
+  /* ---------- small cards ---------- */
+  .grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+  .card { border: 1px solid #ccd3da; background: #fff; padding: 0 0 4px; overflow: hidden; display: flex; flex-direction: column; }
+  .card .rule { height: 4px; }
+  .card .head { display: flex; align-items: center; gap: 5px; padding: 4px 5px 2px; }
+  .ico { width: 24px; height: 24px; flex: 0 0 24px; }
+  .card .stat { flex: 1; text-align: right; }
+  .card .stat .v { font-size: 14px; font-weight: 800; line-height: 1; letter-spacing: -.02em; }
+  .card .stat .l { font-size: 7px; font-weight: 700; color: #6a7480; letter-spacing: .02em; }
+  .card .kick { font-size: 7.4px; font-weight: 800; letter-spacing: .04em; padding: 0 5px; white-space: nowrap;
+                overflow: hidden; text-overflow: ellipsis; }
+  .card .title { font-size: 11px; font-weight: 800; line-height: 1.12; padding: 2px 5px 0; letter-spacing: -.005em; }
+  .card .sum { font-size: 8.2px; line-height: 1.16; color: #48525c; padding: 2px 5px 0; }
+  .card .srcrow { padding: 0 5px; margin-top: 2px; }
+
+  /* ---------- bottom ---------- */
+  .bottom { display: flex; gap: 7px; align-items: flex-start; }
+  .mapbox { width: 300px; flex: 0 0 300px; border: 1px solid #ccd3da; padding: 5px 6px 6px; }
+  .mapbox h3, .also h3 { font-size: 9.6px; font-weight: 800; letter-spacing: .16em; margin-bottom: 3px; }
+  .also { flex: 1; }
+  .cols { display: flex; gap: 9px; }
+  .col { flex: 1; }
+  .brief { display: flex; gap: 4px; align-items: baseline; padding: 0.5px 0; border-bottom: 1px solid #eef1f4; }
+  .brief .no { font-size: 7.6px; font-weight: 800; color: #fff; text-align: center; min-width: 15px; height: 10px;
+               line-height: 10px; flex: 0 0 15px; }
+  .brief .pl { font-size: 8.3px; font-weight: 800; letter-spacing: .02em; white-space: nowrap; }
+  .brief .tx { font-size: 8.2px; line-height: 1.1; color: #232a31; }
+  .brief .sr { font-size: 7.4px; font-weight: 700; color: #79838e; white-space: nowrap; }
+
+  /* ---------- footer ---------- */
+  .footer { display: flex; gap: 7px; }
+  .dcheck { flex: 1; border: 1px solid #ccd3da; padding: 4px 7px 5px; }
+  .dcheck h3 { font-size: 9.6px; font-weight: 800; letter-spacing: .14em; margin-bottom: 3px; }
+  .dc { display: flex; gap: 6px; align-items: baseline; padding: 0; }
+  .dc .dt { font-size: 8.4px; font-weight: 800; color: #a6267e; white-space: nowrap; }
+  .dc .tx { font-size: 8.2px; line-height: 1.12; color: #38414a; }
+  .dc .sr { font-size: 7.6px; font-weight: 700; color: #79838e; white-space: nowrap; }
+  .legend { width: 296px; flex: 0 0 296px; border: 1px solid #ccd3da; padding: 4px 7px 5px; }
+  .legend h3 { font-size: 9.6px; font-weight: 800; letter-spacing: .14em; margin-bottom: 3px; }
+  .lg { display: flex; gap: 5px; align-items: baseline; padding: 0; }
+  .lg .c { font-size: 7.6px; font-weight: 800; color: #fff; padding: 1.5px 3.5px; white-space: nowrap; }
+  .lg .t { font-size: 8.2px; color: #38414a; }
+  .legend .note { font-size: 7.8px; line-height: 1.14; color: #55606c; margin-top: 2px; }
+</style>
+</head>
+<body>
+<div id="page"></div>
+<script id="data" type="application/json">/*__DATA__*/</script>
+<script>
+const DATA = JSON.parse(document.getElementById('data').textContent);
+const REG = Object.fromEntries(DATA.regions.map(r => [r.name, r.color]));
+const col = name => REG[name] || '#333';
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+/* ---- flat icons drawn in code (SVG) ---- */
+const ICONS = {
+  fire: '<path d="M13 2c1 4-2 5-2 8a4 4 0 0 0 8 0c0-2-1-3-2-4 0 2-1 3-2 2 1-3-1-4-2-6z" fill="#e2561f"/><path d="M13 12c-1 2-3 3-3 5a3 3 0 0 0 6 0c0-2-1-3-3-5z" fill="#e0940f"/>',
+  missile: '<path d="M4 22l6-2-4-4 2-6 8-6 2 2-6 8-6 2z" fill="#c0392b"/><circle cx="18" cy="6" r="1.6" fill="#fff"/>',
+  tanker: '<path d="M2 16h13v5H2z" fill="#0f7c8a"/><path d="M15 12h4l3 4v5h-7z" fill="#12876d"/><circle cx="6" cy="22" r="2" fill="#38414a"/><circle cx="19" cy="22" r="2" fill="#38414a"/><path d="M17 4l3 3-9 9-3-3z" fill="#c0392b"/>',
+  strike: '<circle cx="13" cy="13" r="5" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M13 2v5M13 19v5M2 13h5M19 13h5M5 5l3.5 3.5M17.5 17.5L21 21M21 5l-3.5 3.5M8.5 17.5L5 21" stroke="#e0940f" stroke-width="2" stroke-linecap="round"/>',
+  scales: '<path d="M13 3v18M6 21h14" stroke="#38414a" stroke-width="2" stroke-linecap="round"/><path d="M4 8h18" stroke="#38414a" stroke-width="2"/><path d="M4 8l-3 6a3 3 0 0 0 6 0z" fill="#c0392b"/><path d="M22 8l-3 6a3 3 0 0 0 6 0z" fill="#c0392b"/>',
+  refinery: '<path d="M4 22V9l6 4V9l6 4V6h4v16z" fill="#6b4fa0"/><path d="M2 22h22v2H2z" fill="#38414a"/><path d="M18 6V2h2v4z" fill="#e0940f"/>',
+  treaty: '<path d="M4 5h16v14H4z" fill="#6fa30c"/><path d="M7 9h10v2H7zM7 13h7v2H7z" fill="#fff"/><path d="M2 19h20v3H2z" fill="#38414a"/>',
+  wage: '<circle cx="13" cy="13" r="9" fill="#a6267e"/><path d="M13 7v12M9.5 10h5a2 2 0 0 1 0 4h-4a2 2 0 0 0 0 4h5" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>',
+  satellite: '<path d="M13 8l5 5-3 3-5-5z" fill="#0f7c8a"/><path d="M7 14l-3 3 5 5 3-3z" fill="#38414a"/><path d="M18 4l6-2-2 6-4-2z" fill="#e0940f"/><path d="M4 4l2 6 4-2-2-6z" fill="#e0940f"/><path d="M13 20a4 4 0 0 0 4-4" stroke="#fff" stroke-width="1.4" fill="none"/>',
+  blast: '<circle cx="13" cy="13" r="3" fill="#e0940f"/><path d="M13 2l2 5h-4zM13 24l-2-5h4zM2 13l5-2v4zM24 13l-5 2v-4zM5 5l4 3-3 1zM21 21l-4-3 3-1zM21 5l-3 4-1-3zM5 21l3-4 1 3z" fill="#c0392b"/>',
+  village: '<path d="M3 22v-8l6-4 6 4v8z" fill="#e0940f"/><path d="M15 22v-6l5-3 4 3v6z" fill="#c0392b"/><path d="M7 22v-4h3v4z" fill="#38414a"/>',
+  trophy: '<path d="M8 4h10v5a5 5 0 0 1-10 0z" fill="#e0940f"/><path d="M11 14h4v4h3v3H9v-3h3v-4z" fill="#c0392b"/><path d="M8 5H5v2a4 4 0 0 0 4 4M20 5h3v2a4 4 0 0 1-4 4" stroke="#38414a" stroke-width="1.6" fill="none"/>'
+};
+function icon(name, color) {
+  return `<svg class="ico" viewBox="0 0 26 26">${ICONS[name] || ICONS.fire}</svg>`;
+}
+
+/* ---- lead scenes: flat CSS fallback, MiniMax image on top ---- */
+const SCENES = {
+  capitol: { bg: '#c9dcf2', pos: 'center 55%' },
+  cargo:   { bg: '#e9bf7d', pos: 'center 60%' },
+  rocket:  { bg: '#1d3a6b', pos: 'center 22%' }
+};
+function scene(s, idx, stat, statLabel, region) {
+  const file = (DATA.assets || {})[idx];
+  const art = file ? `<img src="${file}" style="object-position:${SCENES[s].pos}" onerror="this.remove()" alt="">` : '';
+  return `<div class="scene" style="background:${SCENES[s].bg}">
+    ${art}
+    <div class="badge" style="background:${col(region)}"><div class="v">${esc(stat)}</div><div class="l">${esc(statLabel)}</div></div>
+  </div>`;
+}
+
+const page = document.getElementById('page');
+
+/* ---- stat bar ---- */
+page.insertAdjacentHTML('beforeend', `<div class="statbar">${esc(DATA.stats)}</div>`);
+
+/* ---- date ---- */
+const subs = DATA.subtitle.map(s =>
+  `<span class="sub" style="color:${col(s.region)}"><i>${esc(s.region)}:</i> ${esc(s.text)}</span>`).join('');
+page.insertAdjacentHTML('beforeend', `<div class="dateblock">
+  <div class="dateline">${esc(DATA.weekday)} · ONE DAY OF WORLD NEWS · DRAWN FROM ${DATA.briefs.length + DATA.cards.length + DATA.leads.length} REPORTED ITEMS</div>
+  <div class="bigdate">25 NOVEMBER <span class="yr">2026</span></div>
+  <div class="subs">${subs}</div>
+</div>`);
+
+/* ---- numbers ---- */
+page.insertAdjacentHTML('beforeend', `<div class="numbers">${DATA.numbers.map(n =>
+  `<div class="num"><div class="v">${esc(n.value)}</div><div class="l">${esc(n.label)}</div></div>`).join('')}</div>`);
+
+/* ---- region chips ---- */
+const counts = {};
+[...DATA.leads, ...DATA.cards, ...DATA.briefs].forEach(s => { counts[s.region] = (counts[s.region] || 0) + 1; });
+page.insertAdjacentHTML('beforeend', `<div class="chips">${DATA.regions.map(r =>
+  `<div class="chip" style="background:${r.color};flex:${r.name.length > 8 ? 1.35 : 1}">
+     <div class="n">${esc(r.name)}</div><div class="c">${counts[r.name] || 0}</div></div>`).join('')}</div>`);
+
+/* ---- leads ---- */
+page.insertAdjacentHTML('beforeend', `<div class="leads">${DATA.leads.map(l => `
+  <div class="lead" data-id="${l.id}">
+    <div class="topbar" style="background:${col(l.region)}"><span>${esc(l.kicker)}</span><span>${esc(l.field)}</span></div>
+    ${scene(l.scene, l.id, l.stat, l.statLabel, l.region)}
+    <div class="body">
+      <div class="title">${esc(l.title)}</div>
+      <div class="sum">${esc(l.body)}</div>
+      <div class="srcrow"><span class="src">${esc(l.source)}</span><span class="st ${l.status}">${l.status}</span></div>
+    </div>
+  </div>`).join('')}</div>`);
+
+/* ---- small cards ---- */
+page.insertAdjacentHTML('beforeend', `<div class="grid">${DATA.cards.map(c => `
+  <div class="card" data-id="${c.id}">
+    <div class="rule" style="background:${col(c.region)}"></div>
+    <div class="head">${icon(c.icon, col(c.region))}
+      <div class="stat"><div class="v" style="color:${col(c.region)}">${esc(c.stat)}</div><div class="l">${esc(c.statLabel)}</div></div>
+    </div>
+    <div class="kick" style="color:${col(c.region)}">${esc(c.kicker)}</div>
+    <div class="title">${esc(c.title)}</div>
+    <div class="sum">${esc(c.body)}</div>
+    <div class="srcrow"><span class="src">${esc(c.source)}</span><span class="st ${c.status}">${c.status}</span></div>
+  </div>`).join('')}</div>`);
+
+/* ---- map (drawn in code) ---- */
+const LAND = [
+  // North America
+  [[-168,66],[-160,71],[-140,70],[-125,70],[-95,74],[-80,73],[-62,66],[-55,52],[-66,45],[-70,42],[-75,35],[-81,25],[-97,26],[-107,23],[-114,30],[-124,40],[-125,48],[-135,58],[-150,59],[-165,55],[-168,66]],
+  // Greenland
+  [[-45,60],[-20,70],[-25,82],[-45,84],[-60,76],[-55,66],[-45,60]],
+  // South America
+  [[-81,8],[-70,12],[-60,10],[-50,0],[-35,-6],[-38,-14],[-48,-25],[-58,-35],[-62,-41],[-68,-55],[-75,-52],[-73,-38],[-71,-18],[-77,-6],[-81,8]],
+  // Europe
+  [[-9,43],[-9,38],[-5,36],[3,42],[8,44],[12,45],[16,42],[19,40],[23,38],[27,41],[30,45],[35,45],[40,48],[42,52],[38,56],[32,58],[28,60],[22,60],[18,63],[12,65],[5,62],[8,58],[4,52],[-2,49],[-5,48],[-9,43]],
+  // Africa
+  [[-17,15],[-6,36],[10,37],[20,32],[32,31],[35,22],[43,12],[51,12],[42,-1],[40,-10],[35,-20],[32,-26],[26,-34],[18,-35],[12,-18],[9,-1],[9,4],[3,6],[-8,4],[-13,8],[-17,15]],
+  // Asia
+  [[30,45],[45,40],[50,30],[57,25],[62,25],[68,24],[72,20],[77,8],[80,13],[87,21],[92,21],[97,17],[100,13],[104,9],[106,10],[109,15],[108,21],[113,22],[119,25],[122,31],[122,38],[127,40],[130,43],[135,48],[142,54],[150,59],[160,61],[170,66],[180,68],[180,71],[160,71],[140,73],[128,73],[113,74],[100,77],[90,76],[80,73],[70,73],[60,70],[50,69],[40,66],[30,60],[27,57],[30,45]],
+  // Australia
+  [[113,-22],[114,-26],[116,-32],[118,-35],[125,-32],[131,-31],[135,-35],[138,-35],[141,-38],[146,-39],[150,-37],[153,-28],[153,-25],[146,-19],[142,-11],[136,-12],[130,-12],[125,-14],[122,-17],[113,-22]],
+  // Japan
+  [[130,32],[135,34],[140,36],[142,40],[141,45],[138,37],[134,33],[130,32]],
+  // UK
+  [[-5,50],[-6,55],[-3,58],[-2,57],[0,53],[1,52],[-5,50]],
+  // Indonesia / Philippines
+  [[95,5],[104,-2],[106,-6],[114,-8],[120,-9],[125,-9],[130,-8],[135,-3],[140,-8],[130,-4],[120,-3],[112,0],[102,2],[95,5]],
+  // New Zealand
+  [[166,-46],[171,-47],[175,-41],[178,-38],[174,-35],[172,-40],[166,-46]],
+  // Madagascar
+  [[43,-12],[50,-15],[50,-25],[45,-25],[43,-12]],
+  // Iceland
+  [[-24,65],[-14,66],[-14,64],[-22,63],[-24,65]]
+];
+function project(lon, lat, w, h) {
+  const x = (lon + 180) / 360 * w;
+  const y = (90 - lat) / 180 * h;
+  return [x, y];
+}
+function mapSvg() {
+  const w = 286, h = 160;
+  const polys = LAND.map(p => {
+    const pts = p.map(([lo, la]) => project(lo, la, w, h).map(v => v.toFixed(1)).join(',')).join(' ');
+    return `<polygon points="${pts}" fill="#cbd6df" stroke="#8d9dad" stroke-width="0.7"/>`;
+  }).join('');
+  // spread pins that would sit on top of each other so every number stays readable
+  const offsets = [[0, 0], [8, 0], [-8, 0], [0, 8], [0, -8], [6, 6], [-6, -6], [6, -6], [-6, 6], [11, 5], [-11, -5], [11, -5], [-11, 5]];
+  const placed = [];
+  const pins = DATA.map.map(m => {
+    const [px, py] = project(m.lon, m.lat, w, h);
+    let x = px, y = py;
+    for (const [dx, dy] of offsets) {
+      const cx = px + dx, cy = py + dy;
+      const clash = placed.some(q => Math.abs(q[0] - cx) < 11 && Math.abs(q[1] - cy) < 11);
+      if (!clash) { x = cx; y = cy; break; }
+      if (dx === 0 && dy === 0) { x = cx; y = cy; }
+    }
+    x = Math.min(Math.max(x, 7), w - 7);
+    y = Math.min(Math.max(y, 7), h - 7);
+    placed.push([x, y]);
+    const c = col(m.region);
+    return `<g><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6.2" fill="${c}" stroke="#fff" stroke-width="1.1"/>` +
+           `<text x="${x.toFixed(1)}" y="${(y + 2.5).toFixed(1)}" text-anchor="middle" font-size="7.4" font-weight="800" fill="#fff" font-family="Helvetica,Arial">${m.id}</text></g>`;
+  }).join('');
+  return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
+    <rect x="0" y="0" width="${w}" height="${h}" fill="#eaf2f8"/>${polys}${pins}</svg>`;
+}
+
+/* ---- briefs (ALSO ON) ---- */
+const half = Math.ceil(DATA.briefs.length / 2);
+const briefCol = arr => arr.map(b => `
+  <div class="brief">
+    <span class="no" style="background:${col(b.region)}">${b.id}</span>
+    <span class="pl" style="color:${col(b.region)}">${esc(b.place)}</span>
+    <span class="tx">${esc(b.text)}</span>
+    <span class="sr">${esc(b.source)}</span>
+  </div>`).join('');
+page.insertAdjacentHTML('beforeend', `<div class="bottom">
+  <div class="mapbox"><h3>WHERE IT HAPPENED</h3>${mapSvg()}</div>
+  <div class="also"><h3>ALSO ON · ${DATA.briefs.length} MORE REPORTED ON THE DAY</h3>
+    <div class="cols"><div class="col">${briefCol(DATA.briefs.slice(0, half))}</div>
+    <div class="col">${briefCol(DATA.briefs.slice(half))}</div></div>
+  </div>
+</div>`);
+
+/* ---- footer: date check + legend ---- */
+const st = DATA.legend.status.map(s => `<div class="lg"><span class="c" style="background:${
+  s.code === 'OFFICIAL' ? '#1f7a3d' : s.code === 'CONFIRMED' ? '#0f7c8a' : s.code === 'REPORTED' ? '#b8860b' : '#a6267e'}">${s.code}</span><span class="t">${esc(s.text)}</span></div>`).join('');
+page.insertAdjacentHTML('beforeend', `<div class="footer">
+  <div class="dcheck"><h3>DATE CHECK · ALSO IN THE NEWS, BUT EARLIER</h3>
+    ${DATA.dateCheck.map(d => `<div class="dc"><span class="dt">${esc(d.date)}</span><span class="tx">${esc(d.text)}</span><span class="sr">${esc(d.source)}</span></div>`).join('')}
+  </div>
+  <div class="legend"><h3>LEGEND</h3>${st}
+    <div class="note">${esc(DATA.legend.art)}</div>
+    <div class="note">${esc(DATA.legend.sources)}</div>
+  </div>
+</div>`);
+
+/* ================= layout measurement ================= */
+function measure() {
+  const fail = [];
+  const pageEl = document.getElementById('page');
+  const R = el => el.getBoundingClientRect();
+  const PAGE = R(pageEl);
+  if (document.documentElement.scrollHeight > 1024) fail.push(`page scrollHeight ${document.documentElement.scrollHeight} > 1024`);
+  if (document.documentElement.scrollWidth > 1024) fail.push(`page scrollWidth ${document.documentElement.scrollWidth} > 1024`);
+  if (pageEl.scrollHeight > 1024) fail.push(`#page scrollHeight ${pageEl.scrollHeight} > 1024`);
+  if (pageEl.scrollWidth > 1024) fail.push(`#page scrollWidth ${pageEl.scrollWidth} > 1024`);
+
+  const inside = (child, parent, label) => {
+    const a = R(child), b = R(parent);
+    if (a.left < b.left - 0.6 || a.right > b.right + 0.6 || a.top < b.top - 0.6 || a.bottom > b.bottom + 0.6)
+      fail.push(`${label}: element escapes its box`);
+  };
+
+  // lead cards
+  document.querySelectorAll('.lead').forEach(lead => {
+    const id = lead.dataset.id;
+    const t = lead.querySelector('.title'), s = lead.querySelector('.sum');
+    const src = lead.querySelector('.srcrow');
+    inside(t, lead, `lead ${id} title`); inside(s, lead, `lead ${id} summary`);
+    inside(src, lead, `lead ${id} source`);
+    const lines = el => Math.round(el.scrollHeight / parseFloat(getComputedStyle(el).lineHeight));
+    if (lines(t) > 2) fail.push(`lead ${id} title over 2 lines (${lines(t)})`);
+    if (lines(s) > 3) fail.push(`lead ${id} summary over 3 lines (${lines(s)})`);
+    if (t.getBoundingClientRect().bottom > s.getBoundingClientRect().top + 0.6) fail.push(`lead ${id} title overlaps summary`);
+    if (!lead.querySelector('.src').textContent.trim()) fail.push(`lead ${id} has empty source`);
+  });
+
+  // small cards
+  document.querySelectorAll('.card').forEach(card => {
+    const id = card.dataset.id;
+    const parts = { kick: '.kick', title: '.title', sum: '.sum', src: '.srcrow' };
+    for (const [k, sel] of Object.entries(parts)) inside(card.querySelector(sel), card, `card ${id} ${k}`);
+    const t = card.querySelector('.title'), s = card.querySelector('.sum');
+    const lines = el => Math.round(el.scrollHeight / parseFloat(getComputedStyle(el).lineHeight));
+    if (lines(t) > 2) fail.push(`card ${id} title over 2 lines (${lines(t)})`);
+    if (lines(s) > 2) fail.push(`card ${id} summary over 2 lines (${lines(s)})`);
+    if (t.getBoundingClientRect().bottom > s.getBoundingClientRect().top + 0.6) fail.push(`card ${id} title overlaps summary`);
+    if (!card.querySelector('.src').textContent.trim()) fail.push(`card ${id} has empty source`);
+    if (card.scrollWidth > card.clientWidth + 1) fail.push(`card ${id} horizontal overflow`);
+  });
+
+  // briefs
+  document.querySelectorAll('.brief').forEach(b => {
+    const txt = b.querySelector('.tx'), pl = b.querySelector('.pl'), sr = b.querySelector('.sr');
+    if (!txt.textContent.trim()) fail.push('brief with empty text');
+    if (b.scrollWidth > b.clientWidth + 1) fail.push(`brief "${txt.textContent.slice(0, 24)}" overflows (${b.scrollWidth} > ${b.clientWidth})`);
+    if (!sr.textContent.trim()) fail.push('brief with empty source');
+    if (pl.scrollWidth > pl.clientWidth + 1) fail.push(`brief place "${pl.textContent}" overflows`);
+    if (sr.scrollWidth > sr.clientWidth + 1) fail.push(`brief source "${sr.textContent}" overflows`);
+    const rows = Math.round(txt.scrollHeight / parseFloat(getComputedStyle(txt).lineHeight));
+    if (rows > 2) fail.push(`brief "${txt.textContent.slice(0, 24)}" over 2 lines`);
+  });
+
+  // chips
+  document.querySelectorAll('.chip').forEach(c => {
+    const n = c.querySelector('.n');
+    if (n.scrollWidth > n.clientWidth + 1) fail.push(`chip "${n.textContent}" overflows`);
+    if (c.scrollHeight > c.clientHeight + 1) fail.push(`chip "${n.textContent}" vertical overflow`);
+  });
+
+  // numbers
+  document.querySelectorAll('.num').forEach(n => {
+    const v = n.querySelector('.v'), l = n.querySelector('.l');
+    if (v.scrollWidth > v.clientWidth + 1) fail.push(`number "${v.textContent}" overflows`);
+    if (l.scrollWidth > l.clientWidth + 1) fail.push(`number label "${v.textContent}" overflows`);
+  });
+
+  // stat bar + headings
+  const sb = document.querySelector('.statbar');
+  if (sb.scrollWidth > sb.clientWidth + 1) fail.push('stat bar text overflows');
+  document.querySelectorAll('.subs .sub').forEach(s => {
+    if (s.scrollWidth > s.clientWidth + 1) fail.push(`subtitle "${s.textContent.slice(0, 20)}" overflows`);
+  });
+  document.querySelectorAll('.dc').forEach(d => {
+    const t = d.querySelector('.tx');
+    if (t.scrollWidth > t.clientWidth + 1) fail.push(`date-check "${t.textContent.slice(0, 20)}" overflows`);
+  });
+  document.querySelectorAll('.lg').forEach(l => {
+    if (l.scrollWidth > l.clientWidth + 1) fail.push('legend row overflows');
+  });
+  document.querySelectorAll('.brief .no').forEach(n => {
+    if (n.scrollWidth > n.clientWidth + 1) fail.push('brief number overflows');
+  });
+  // map pins inside svg
+  const svg = document.querySelector('.mapbox svg');
+  const mapbox = document.querySelector('.mapbox');
+  if (svg && mapbox) {
+    const s = svg.getBoundingClientRect(), m = R(mapbox);
+    if (s.bottom > m.bottom + 0.6 || s.right > m.right - 0.6 || s.left < m.left + 0.6)
+      fail.push('map drawing overflows the map box');
+  }
+  return fail;
+}
+
+const failures = measure();
+const out = document.createElement('pre');
+out.id = '__report';
+const MARK_A = 'REPORT' + '_START', MARK_B = 'REPORT' + '_END';
+out.textContent = MARK_A + JSON.stringify({ failures, pageHeight: document.getElementById('page').scrollHeight, sections: [...document.getElementById('page').children].map(c => c.className + ':' + Math.round(c.getBoundingClientRect().height)) }) + MARK_B;
+document.body.appendChild(out);
+</script>
+</body>
+</html>
