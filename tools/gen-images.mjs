@@ -11,15 +11,15 @@ mkdirSync(OUT, { recursive: true });
 
 const SCENES = [
   {
-    file: 'lead1.jpg',
-    prompt: 'Flat vector editorial illustration, no gradients, simple geometric shapes, limited palette of navy blue, sky blue, white and warm grey. A wide government capitol building with a large dome and colonnade seen from below, a plain flag on a pole, stylized ballot boxes and a stack of paper ballots in the foreground, no people, no faces, no text, no letters, no numbers, no logos, no flags with writing, no photorealism, clean flat shapes, editorial poster style.'
-  },
-  {
-    file: 'lead2.jpg',
+    file: 'cargo.jpg',
     prompt: 'Flat vector editorial illustration, no gradients, simple geometric shapes, limited palette of teal, ochre, deep blue, white and grey. A busy container port seen from a distance: rows of stacked shipping containers in flat blocks of colour, a cargo ship, a tall gantry crane, a closed customs barrier gate across a road, no people, no faces, no text, no letters, no numbers, no logos, no photorealism, clean flat shapes, editorial poster style.'
   },
   {
-    file: 'lead3.jpg',
+    file: 'chips.jpg',
+    prompt: 'Flat vector editorial illustration, no gradients, simple geometric shapes, limited palette of deep navy, teal, amber and white. A night market scene: a row of simple desks with blank glowing screens that show a plain zigzag line falling from left to right, no writing on the screens, a large silicon wafer disc with a plain grid of squares, a low city skyline of simple rectangles behind, a few flat chip squares scattered in the foreground, no people, no faces, no text, no letters, no numbers, no logos, no photorealism, clean flat shapes, editorial poster style.'
+  },
+  {
+    file: 'rocket.jpg',
     prompt: 'Flat vector editorial illustration, no gradients, simple geometric shapes, limited palette of deep navy, white, teal and a single red accent. A tall white rocket lifting off from a launch tower with a plume of smoke, a curved space station module above it, a flat horizon of a planet below and a few simple star shapes, no people, no faces, no text, no letters, no numbers, no logos, no photorealism, clean flat shapes, editorial poster style.'
   },
 ];

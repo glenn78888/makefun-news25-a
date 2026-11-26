@@ -22,7 +22,7 @@ const assets = {};
 const assetDir = join(ROOT, 'assets');
 if (existsSync(assetDir)) {
   for (const f of readdirSync(assetDir)) {
-    const m = f.match(/^lead([123])\.(jpg|jpeg|png)$/);
+    const m = f.match(/^(cargo|chips|rocket)\.(jpg|jpeg|png)$/);
     if (m) assets[m[1]] = '../assets/' + f;
   }
 }
@@ -70,6 +70,7 @@ if (!m) {
 const report = JSON.parse(m[1].replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>'));
 console.log(`page height ${report.pageHeight}px, ${report.failures.length} layout failures`);
 if (report.sections) console.log('sections: ' + report.sections.join('  '));
+if (report.dateSize) console.log('date size: ' + report.dateSize + 'px');
 if (report.failures.length) {
   for (const f of report.failures) console.error('  FAIL ' + f);
   console.error('layout did not pass; entry.png not written');
