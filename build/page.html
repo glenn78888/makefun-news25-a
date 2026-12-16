@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>One day of world news — Wednesday 25 November 2026</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; background: #ffffff; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    color: #14181d;
+  }
+  #page { width: 1024px; height: 1024px; padding: 12px 13px; display: flex; flex-direction: column; gap: 5px; }
+  #page > * { flex: 0 0 auto; }
+
+  /* ---------- stat bar ---------- */
+  .statbar {
+    height: 16px; background: #14181d; color: #fff; display: flex; align-items: center;
+    justify-content: center; font-size: 10.5px; font-weight: 700; letter-spacing: .15em;
+    white-space: nowrap; overflow: hidden;
+  }
+
+  /* ---------- date block ---------- */
+  .dateblock { border-bottom: 2px solid #14181d; padding-bottom: 4px; }
+  .dateline { font-size: 10px; font-weight: 700; letter-spacing: .22em; color: #5c6672; }
+  .bigdate {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 58px;
+    line-height: 1.02; letter-spacing: -.012em; margin: 1px 0 3px; white-space: nowrap;
+  }
+  .subs { display: flex; gap: 14px; align-items: baseline; }
+  .sub { font-size: 11px; font-weight: 700; white-space: nowrap; }
+  .sub i { font-style: normal; font-weight: 800; }
+
+  /* ---------- numbers ---------- */
+  .numbers { display: flex; gap: 6px; }
+  .num { flex: 1; border: 1px solid #d7dce2; border-top: 3px solid #14181d; padding: 3px 6px 4px; background: #f7f9fb; }
+  .num .v { font-size: 21px; font-weight: 800; line-height: 1; letter-spacing: -.02em; }
+  .num .l { font-size: 7.9px; line-height: 1.14; color: #4a5560; margin-top: 2px; white-space: pre-line; }
+
+  /* ---------- region chips ---------- */
+  .chips { display: flex; gap: 3px; }
+  .chip { color: #fff; padding: 2px 3px 3px; text-align: center; overflow: hidden; }
+  .chip .n { font-size: 9.4px; font-weight: 800; white-space: nowrap; }
+  .chip .c { font-size: 8.8px; font-weight: 700; opacity: .95; }
+
+  /* ---------- lead cards ---------- */
+  .leads { display: flex; gap: 7px; }
+  .lead { flex: 1; border: 1px solid #c9d0d8; background: #fff; display: flex; flex-direction: column; overflow: hidden; }
+  .lead .topbar { height: 15px; color: #fff; font-size: 8.6px; font-weight: 800; letter-spacing: .12em;
+                  display: flex; align-items: center; justify-content: space-between; padding: 0 6px; }
+  .scene { height: 86px; position: relative; overflow: hidden; background: #dfe7f1; }
+  .scene img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 50%; }
+  .badge { position: absolute; left: 6px; bottom: 6px; background: rgba(20,24,29,.9); color: #fff; padding: 3px 6px 4px; z-index: 3; }
+  .badge .v { font-size: 19px; font-weight: 800; line-height: 1; }
+  .badge .l { font-size: 8px; font-weight: 700; letter-spacing: .05em; opacity: .92; }
+  .lead .body { padding: 5px 7px 6px; display: flex; flex-direction: column; flex: 1; }
+  .lead .title { font-size: 16.5px; font-weight: 800; line-height: 1.14; letter-spacing: -.01em; }
+  .lead .sum { font-size: 9.8px; line-height: 1.24; color: #3d4650; margin-top: 4px; }
+  .srcrow { display: flex; align-items: center; gap: 4px; margin-top: auto; padding-top: 5px; }
+  .src { font-size: 8.2px; font-weight: 700; color: #55606c; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 175px; }
+  .st { font-size: 7.2px; font-weight: 800; letter-spacing: .05em; color: #fff; padding: 1.5px 3.5px; white-space: nowrap; }
+  .st.OFFICIAL { background: #1f7a3d; }
+  .st.CONFIRMED { background: #0f7c8a; }
+  .st.REPORTED { background: #b8860b; }
+  .st.CLAIM { background: #a6267e; }
+
+  /* ---------- small cards ---------- */
+  .grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+  .card { border: 1px solid #ccd3da; background: #fff; padding: 0 0 4px; overflow: hidden; display: flex; flex-direction: column; }
+  .card .rule { height: 4px; }
+  .card .head { display: flex; align-items: center; gap: 5px; padding: 4px 5px 2px; }
+  .ico { width: 24px; height: 24px; flex: 0 0 24px; }
+  .card .stat { flex: 1; text-align: right; }
+  .card .stat .v { font-size: 14px; font-weight: 800; line-height: 1; letter-spacing: -.02em; }
+  .card .stat .l { font-size: 7px; font-weight: 700; color: #6a7480; }
+  .card .kick { font-size: 7.4px; font-weight: 800; letter-spacing: .03em; padding: 0 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .card .title { font-size: 11.3px; font-weight: 800; line-height: 1.12; padding: 2px 5px 0; }
+  .card .sum { font-size: 9.6px; line-height: 1.16; color: #48525c; padding: 2px 5px 0; }
+  .card .srcrow { padding: 0 5px; margin-top: 2px; }
+  .card .src { font-size: 7.6px; max-width: 92px; }
+  .card .st { font-size: 6.6px; padding: 1.5px 3px; }
+
+  /* ---------- bottom ---------- */
+  .bottom { display: flex; gap: 7px; align-items: stretch; }
+  .mapbox { width: 290px; flex: 0 0 290px; border: 1px solid #ccd3da; padding: 4px 5px 5px; }
+  .mapbox h3, .also h3 { font-size: 9.6px; font-weight: 800; letter-spacing: .15em; margin-bottom: 3px; }
+  .mlegend { display: flex; flex-wrap: wrap; gap: 2px 6px; margin-top: 3px; }
+  .mlegend span { font-size: 7px; font-weight: 700; color: #4a5560; display: flex; align-items: center; gap: 2px; }
+  .mlegend i { width: 6px; height: 6px; display: inline-block; }
+  .also { flex: 1; }
+  .cols { display: flex; gap: 9px; }
+  .col { flex: 1; }
+  .brief { display: flex; gap: 4px; align-items: baseline; padding: 0; border-bottom: 1px solid #eef1f4; }
+  .brief .no { font-size: 7.4px; font-weight: 800; color: #fff; text-align: center; min-width: 15px; height: 9px;
+               line-height: 9px; flex: 0 0 15px; }
+  .brief .pl { font-size: 9.3px; font-weight: 800; letter-spacing: .01em; white-space: nowrap; }
+  .brief .tx { font-size: 9.5px; line-height: 1.08; color: #232a31; }
+  .brief .sr { font-size: 7.4px; font-weight: 700; color: #79838e; white-space: nowrap; }
+
+  /* ---------- footer ---------- */
+  .footer { display: flex; gap: 7px; }
+  .dcheck { flex: 1; border: 1px solid #ccd3da; padding: 4px 7px 5px; }
+  .dcheck h3, .legend h3 { font-size: 9.6px; font-weight: 800; letter-spacing: .14em; margin-bottom: 3px; }
+  .dcgrid { display: flex; gap: 12px; }
+  .dcgrid > div { flex: 1; }
+  .dc { display: flex; gap: 5px; align-items: baseline; padding: 0.5px 0; }
+  .dc .dt { font-size: 8px; font-weight: 800; color: #a6267e; white-space: nowrap; }
+  .dc .tx { font-size: 8.2px; line-height: 1.12; color: #38414a; }
+  .dc .sr { font-size: 7.2px; font-weight: 700; color: #79838e; white-space: nowrap; }
+  .legend { width: 296px; flex: 0 0 296px; border: 1px solid #ccd3da; padding: 4px 7px 5px; }
+  .lg { display: flex; gap: 4px; align-items: baseline; padding: 0.5px 0; }
+  .lg .c { font-size: 7.2px; font-weight: 800; color: #fff; padding: 1.5px 3.5px; white-space: nowrap; }
+  .lg .t { font-size: 8.2px; color: #38414a; }
+  .legend .note { font-size: 7.6px; line-height: 1.14; color: #55606c; margin-top: 2px; }
+</style>
+</head>
+<body>
+<div id="page"></div>
+<script id="data" type="application/json">{"date":"Wednesday 25 November 2026","dateShort":"25 NOVEMBER 2026","weekday":"WEDNESDAY","stats":"50 STORIES · 10 REGIONS · FIRST REPORTED ON WEDNESDAY 25 NOVEMBER 2026","dateline":"ONE DAY OF WORLD NEWS · DRAWN FROM 50 REPORTED ITEMS · 10 EARLIER STORIES IN THE DATE CHECK","subtitle":[{"text":"Trump's tariffs hit China, the EU, Brazil","region":"NORTH AMERICA"},{"text":"Kospi tumbles 6.2% as the AI rally fades","region":"EAST ASIA"},{"text":"Shenzhou-24 carries Pakistan's first astronaut","region":"EAST ASIA"}],"numbers":[{"value":"−6.2%","label":"Kospi's fall on the day;\nSK Hynix down 10.3%"},{"value":"31","label":"killed in the fuel-tanker\nfire on a Cairo highway"},{"value":"1M","label":"data-centre satellites the\nFCC clears for SpaceX"},{"value":"36%","label":"garment wage rise won by\nworkers in Bangladesh"},{"value":"4.3%","label":"US growth in the third\nquarter, inflation still hot"},{"value":"2°C+","label":"sixth straight day above\npre-industrial levels"}],"regions":[{"name":"EUROPE","color":"#2f5fa8"},{"name":"MIDDLE EAST","color":"#c0392b"},{"name":"AFRICA","color":"#e0940f"},{"name":"SOUTH ASIA","color":"#a6267e"},{"name":"EAST ASIA","color":"#12876d"},{"name":"SOUTHEAST ASIA","color":"#6b4fa0"},{"name":"NORTH AMERICA","color":"#0f7c8a"},{"name":"LATIN AMERICA","color":"#e2561f"},{"name":"OCEANIA","color":"#6fa30c"},{"name":"GLOBAL","color":"#2b3038"}],"legend":{"status":[{"code":"OFFICIAL","text":"official record or filing"},{"code":"CONFIRMED","text":"two or more outlets"},{"code":"REPORTED","text":"single outlet"},{"code":"CLAIM","text":"one side's account"}],"art":"Lead scenes: MiniMax image-01. Icons and map drawn in code.","sources":"Sources: Straits Times, BBC, The Hindu, Semafor, NYT, CNBC, SCMP, AP"},"leads":[{"id":1,"region":"NORTH AMERICA","field":"TRADE","kicker":"01 · WASHINGTON DC · TARIFFS","title":"Trump unveils sweeping tariffs on China, the EU and others","body":"New duties follow a US probe into excess factory capacity at 16 trading partners. The EU calls the premise \"strongly\" rejected; Brazil calls the plan \"unacceptable\".","source":"The Hindu","src2":"BBC News","url":"https://www.thehindu.com/news/international/trump-administration-set-to-unveil-new-tariffs-after-probeon-excess-factory-capacity-sources/article71740905.ece","url2":"https://www.euractiv.com/news/economy-us-unveils-proposed-tariffs-on-major-partners-including-eu-and-china/","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026","basis":"White House announcement on 25 Nov US time; BBC reported the tariffs on Wednesday 25 Nov.","scene":"cargo","stat":"16","statLabel":"partners probed"},{"id":2,"region":"EAST ASIA","field":"MARKETS","kicker":"02 · SEOUL & TAIPEI · MARKETS","title":"Asian chip markets tumble: Kospi falls 6.2%","body":"The AI rally fizzled as US tariff reports returned. SK Hynix lost 10.3% and Samsung 9.9%, Taiwan's Taiex fell 4.8% and the Nikkei 2.8%.","source":"Straits Times","src2":"Business Standard","url":"https://www.straitstimes.com/business/companies-markets/asian-stocks-tumble-as-ai-rally-fizzles-and-trump-tariff-fears-return","url2":"https://www.semafor.com/article/11/25/2026/asian-stocks-tanked-as-washington-tariff-plans-spook-investors","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (Asian session close, Seoul time)","basis":"Market wrap published 25 Nov 11:06 SGT with the closing figures; Semafor reported the Asian sell-off the same day.","scene":"chips","stat":"−10.3%","statLabel":"SK Hynix"},{"id":3,"region":"EAST ASIA","field":"SPACE","kicker":"03 · JIUQUAN · SPACE","title":"China launches Shenzhou-24 with Pakistan's first astronaut","body":"Muhammad Zeeshan Ali becomes the first foreigner to board a Chinese space station, on a crewed flight built over a decade.","source":"BBC News","src2":"SCMP","url":"https://www.bbc.co.uk/news/articles/c6x2e0j3kx28o","url2":"https://www.thehindu.com/sci-tech/science/chinas-shenzhou-24-space-flight-takes-off-with-pakistani-national-as-first-foreign-astronaut/article71740891.ece","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (launch, Beijing time)","basis":"BBC and The Hindu filed the launch on 25 Nov; SCMP reported the crew's handshake that day.","scene":"rocket","stat":"1st","statLabel":"foreign astronaut"}],"cards":[{"id":4,"region":"AFRICA","field":"DISASTER","kicker":"04 · CAIRO · DISASTER","title":"31 killed in Cairo highway fuel-tanker fire","body":"Tanker overturns; fuel ignites, 30 dead at first.","source":"BBC News","src2":"Straits Times","url":"https://www.bbc.co.uk/news/articles/cqy7rn30v314o","url2":"https://www.straitstimes.com/world/middle-east/at-least-30-killed-in-blaze-after-vehicle-overturns-in-egypt-health-ministry-says","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (Egypt time)","basis":"BBC and Straits Times reported the Cairo highway blaze on 25 Nov; Euronews filed it the same day.","icon":"fire","stat":"31","statLabel":"dead"},{"id":5,"region":"MIDDLE EAST","field":"CONFLICT","kicker":"05 · RIYADH · CONFLICT","title":"Houthis threaten Jeddah and Saudi Red Sea ports","body":"Missile hits a Riyadh tower; 11 wounded.","source":"The Hindu","src2":"New York Times","url":"https://www.thehindu.com/news/international/yemens-houthis-threaten-to-target-jeddah-and-other-saudi-red-sea-ports/article71741023.ece","url2":"https://www.nytimes.com/2026/11/24/world/middleeast/houthi-saudi-riyadh-tower.html","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (early hours, Riyadh time)","basis":"Strike on a Riyadh tower after midnight on 25 Nov AST; reported by The Hindu (25 Nov) and the New York Times (25 Nov Saudi time).","icon":"missile","stat":"11","statLabel":"wounded"},{"id":6,"region":"MIDDLE EAST","field":"SECURITY","kicker":"06 · STRAIT OF HORMUZ · SECURITY","title":"Iran says ships hit mines in Hormuz","body":"Tehran says two tankers hit naval mines.","source":"Arab News","src2":"The Hindu","url":"https://www.arabnews.com/middle-east/iran-claims-lng-tanker-ablaze-in-hormuz-after-hitting-mine-3013942","url2":"https://www.thehindu.com/news/international/iran-says-ships-hit-mines-in-hormuz-warns-vessels-to-coordinate-passage/article71743889.ece","status":"CLAIM","date":"25 November 2026","event_date":"25 November 2026 (as reported by Tehran)","basis":"IRGC Navy says tankers hit naval mines; Reuters and The Hindu carried that account on 25 Nov.","icon":"tanker","stat":"2","statLabel":"tankers hit"},{"id":7,"region":"MIDDLE EAST","field":"CONFLICT","kicker":"07 · GAZA · CONFLICT","title":"Israeli strike kills senior Hamas officials","body":"One official died with his wife and children.","source":"CBC News","src2":"The Hindu","url":"https://www.cbc.ca/news/world/gaza-hamas-israel-kills-two-hamas-officials-9.7435419","url2":"https://www.thehindu.com/news/international/israeli-strike-kills-hamas-official-his-wife-and-children/article71743893.ece","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (Gaza time)","basis":"CBC and The Hindu reported the strike and its casualties on 25 Nov.","icon":"strike","stat":"2","statLabel":"officials killed"},{"id":8,"region":"MIDDLE EAST","field":"LAW","kicker":"08 · JERUSALEM · COURTS","title":"Judges urge dropping a key Netanyahu case","body":"The panel points to a count they cannot prove.","source":"Straits Times","src2":"France 24","url":"https://www.straitstimes.com/world/middle-east/israeli-judges-recommend-prosecutors-drop-one-bribery-case-against-netanyahu","url2":"https://www.france24.com/en/in-boost-for-netanyahu-judges-question-corruption-trial-charges","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (Jerusalem time)","basis":"Judges' recommendation delivered on 25 Nov; Straits Times and France 24 reported it that day.","icon":"scales","stat":"Case 4000","statLabel":"drop recommended"},{"id":9,"region":"EUROPE","field":"CONFLICT","kicker":"09 · KYIV & SAMARA · WAR","title":"Ukraine hits two Samara oil refineries","body":"Two oil sites struck; seven wounded in Kyiv.","source":"The Hindu","src2":"BBC News","url":"https://www.thehindu.com/news/international/ukraine-says-it-struck-two-oil-refineries-in-russias-samara-region/article71743934.ece","url2":"https://www.straitstimes.com/world/europe/russian-forces-hit-kyiv-with-ballistic-missiles-mayor-says","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (Kyiv time)","basis":"Ukraine's General Staff reported the Samara strikes on 25 Nov; BBC reported the airfield hits the same day.","icon":"refinery","stat":"2","statLabel":"refineries hit"},{"id":10,"region":"OCEANIA","field":"DIPLOMACY","kicker":"10 · HONIARA · PACIFIC","title":"Solomon Islands names Australia its partner","body":"A treaty excludes China from the Pacific pact.","source":"The Hindu","src2":"New York Times","url":"https://www.thehindu.com/news/international/solomon-islands-names-australia-as-its-primary-security-partner-in-a-new-treaty-that-excludes-china/article71741038.ece","url2":"https://www.semafor.com/article/11/25/2026/solomon-islands-drops-china-pact-turns-to-australia","status":"OFFICIAL","date":"25 November 2026","event_date":"25 November 2026 (signed in Honiara)","basis":"Treaty signed on 25 Nov; The Hindu, Semafor and the New York Times reported the signing.","icon":"treaty","stat":"1st","statLabel":"China-free pact"},{"id":11,"region":"SOUTH ASIA","field":"LABOUR","kicker":"11 · DHAKA · LABOUR","title":"Bangladesh garment workers win 36% pay rise","body":"Minimum pay climbs after weeks of protests.","source":"The Hindu","src2":"El País","url":"https://www.thehindu.com/news/international/bangladesh-garment-workers-win-36-wage-rise/article71741049.ece","url2":"https://www.arabnews.com/world/bangladesh-raises-minimum-wage-for-garment-workers-after-weeks-of-protests-3014060","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (announced in Dhaka)","basis":"Wage decision announced on 25 Nov; The Hindu, Arab News and El País reported it that day.","icon":"wage","stat":"36%","statLabel":"pay rise"},{"id":12,"region":"NORTH AMERICA","field":"TECH","kicker":"12 · WASHINGTON DC · SPACE","title":"FCC clears SpaceX for 1 million satellites","body":"Orbital compute approved; cost questioned.","source":"Ars Technica","src2":"Straits Times","url":"https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/","url2":"https://www.straitstimes.com/world/united-states/us-clears-spacex-to-launch-up-to-one-million-orbital-data-centre-satellites","status":"OFFICIAL","date":"25 November 2026","event_date":"25 November 2026 (FCC order)","basis":"FCC authorisation granted on 25 Nov; Ars Technica and Straits Times reported it the same day.","icon":"satellite","stat":"1M","statLabel":"satellites"},{"id":13,"region":"NORTH AMERICA","field":"DEFENCE","kicker":"13 · IOWA · DEFENCE","title":"Army calls Iowa lead-azide blast a success","body":"Tons detonated; EPA finds no airborne lead.","source":"Ars Technica","src2":"Straits Times","url":"https://arstechnica.com/health/2026/11/army-detonates-tons-of-lead-azide-as-local-residents-brace-for-toxic-plume/","url2":"https://www.cbc.ca/news/world/us-army-detonation-lead-azide-iowa-9.7435246","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (Iowa time)","basis":"Controlled detonation carried out on 25 Nov; Army statement and EPA result reported that day.","icon":"blast","stat":"0","statLabel":"airborne lead found"},{"id":14,"region":"NORTH AMERICA","field":"ECONOMY","kicker":"14 · WASHINGTON DC · ECONOMY","title":"US growth hits 4.3% as inflation stays hot","body":"Q3 GDP grew 4.3%; core PCE hit 3.8%.","source":"CNBC","src2":"Semafor","url":"https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html","url2":"https://www.semafor.com/article/11/25/2026/us-economy-expands-at-a-rapid-43-in-third-quarter","status":"OFFICIAL","date":"25 November 2026","event_date":"25 November 2026 (BEA releases)","basis":"BEA published the Q3 GDP estimate and October PCE on 25 Nov; CNBC and Semafor reported both.","icon":"chart","stat":"3.8%","statLabel":"core PCE, October"},{"id":15,"region":"AFRICA","field":"CONFLICT","kicker":"15 · NIGER STATE · CONFLICT","title":"Militants kill 30+ in Nigeria's Niger state","body":"Called the deadliest attack in months.","source":"Straits Times","url":"https://www.straitstimes.com/world/suspected-militants-kill-at-least-30-in-nigerias-niger-state-residents-say","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (Nigeria time)","basis":"Residents' account reported by the Straits Times on 25 Nov; no official toll at the time.","icon":"village","stat":"30+","statLabel":"reported killed"}],"briefs":[{"id":16,"region":"EUROPE","field":"TRADE","place":"BRUSSELS","text":"EU rejects the premise of the US tariffs","source":"France 24","url":"https://www.france24.com/en/eu-says-strongly-rejects-premise-of-new-us-tariffs","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (Brussels time)","basis":"The EU's response was published by France 24 on 25 Nov."},{"id":17,"region":"EUROPE","field":"TECH","place":"BRUSSELS","text":"EU quantum law and a EUR 50bn tech fund","source":"RFI","src2":"Euractiv","url":"https://www.rfi.fr/en/international/20261125-eu-plans-%E2%82%AC50bn-tech-fund-to-compete-with-us-and-china-in-the-quantum-race","url2":"https://www.euractiv.com/news/tech-eu-joins-global-fight-for-relevance-in-quantum-race-with-new-law/","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (EU)","basis":"Law passed and fund announced on 25 Nov; RFI and Euractiv reported both."},{"id":18,"region":"EUROPE","field":"ECONOMY","place":"LONDON","text":"UK energy bills set to rise 26%","source":"BBC News","url":"https://www.bbc.co.uk/news/articles/cm20qnq33e90o","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (UK price cap set)","basis":"The quarterly price cap was set on 25 Nov; BBC reported it that day."},{"id":19,"region":"EUROPE","field":"SOCIETY","place":"ATHENS","text":"14,000 march in Athens over costs","source":"Euronews","src2":"Africanews","url":"https://www.euronews.com/video/2026/11/25/greece-14000-march-in-athens-against-rising-living-costs","url2":"http://www.africanews.com/2026/11/25/greece-14000-march-in-athens-against-rising-living-costs/","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (Athens)","basis":"Demonstration held on 25 Nov; Euronews and Africanews reported it."},{"id":20,"region":"MIDDLE EAST","field":"SECURITY","place":"JERUSALEM","text":"Minister says Iran is making chem arms","source":"The Hindu","url":"https://www.thehindu.com/news/international/israeli-defence-minister-says-iran-is-developing-chemical-weapons/article71740979.ece","status":"CLAIM","date":"25 November 2026","event_date":"25 November 2026 (statement)","basis":"Israel's defence minister said so on 25 Nov; one side's account."},{"id":21,"region":"AFRICA","field":"HEALTH","place":"BUNIA, DRC","text":"UN evacuates Ebola workers in Congo","source":"Straits Times","url":"https://www.straitstimes.com/world/un-peacekeepers-evacuate-ebola-response-workers-trapped-by-fighting-in-eastern-congo","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (eastern Congo)","basis":"Evacuation reported by the Straits Times on 25 Nov."},{"id":22,"region":"AFRICA","field":"LAW","place":"CAPE TOWN","text":"Ramaphosa's Farmgate case thrown out","source":"France 24","src2":"Africanews","url":"https://www.france24.com/en/cape-town-court-shuts-down-ramaphosa-s-farmgate-scandal","url2":"http://www.africanews.com/2026/11/25/south-africas-ramaphosa-wins-court-bid-over-impeachment-report/","status":"OFFICIAL","date":"25 November 2026","event_date":"25 November 2026 (Cape Town ruling)","basis":"Court ruling on 25 Nov; France 24 and Africanews reported it."},{"id":23,"region":"AFRICA","field":"CONFLICT","place":"LIBYA","text":"Libyan army: two officers died at sea","source":"CBC News","url":"https://www.cbc.ca/news/world/ukraine-russia-libya-attack-9.7435192","status":"CLAIM","date":"25 November 2026","event_date":"25 November 2026 (Libyan account)","basis":"Libyan army's account of a Ukrainian strike on a Russian ship; reported by CBC on 25 Nov."},{"id":24,"region":"AFRICA","field":"SPORT","place":"RABAT","text":"Morocco to appeal the AFCON ruling","source":"Africanews","url":"http://www.africanews.com/2026/11/25/morocco-to-challenge-ruling-reinstating-senegal-as-afcon-champions/","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (federation statement)","basis":"Morocco's federation said on 25 Nov it would challenge the ruling of the day before."},{"id":25,"region":"SOUTH ASIA","field":"DEFENCE","place":"RUPANDEHI","text":"India and Nepal open a joint exercise","source":"The Hindu","url":"https://www.thehindu.com/news/international/india-nepal-joint-military-exercise-begins-in-rupandehi/article71741260.ece","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (exercise opened in Nepal)","basis":"Exercise opened on 25 Nov; reported by The Hindu."},{"id":26,"region":"SOUTH ASIA","field":"POLITICS","place":"DHAKA","text":"Bangladesh tightens border for Hasina","source":"The Hindu","url":"https://www.thehindu.com/news/international/bangladesh-tightens-border-security-ahead-of-hasinas-planned-return-deploys-108-bgb-platoons/article71742554.ece","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (BGB deployment)","basis":"Deployment reported by The Hindu on 25 Nov."},{"id":27,"region":"EAST ASIA","field":"TRADE","place":"BEIJING","text":"Beijing calls the US tariffs baseless","source":"Africanews","src2":"SCMP","url":"http://www.africanews.com/2026/11/25/china-pushes-back-against-us-plans-for-new-tariffs/","url2":"https://www.scmp.com/news/china/diplomacy/article/3375773/china-promises-help-thailand-and-myanmar-fight-mekong-basin-pollution","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (Chinese response)","basis":"China's response published on 25 Nov by Africanews and SCMP."},{"id":28,"region":"EAST ASIA","field":"DIPLOMACY","place":"PYONGYANG","text":"North Korea expels a Swiss diplomat","source":"The Hindu","src2":"New York Times","url":"https://www.thehindu.com/news/international/north-korea-declares-a-swiss-diplomat-persona-non-grata-and-orders-him-to-leave/article71741084.ece","url2":"https://www.bbc.co.uk/news/articles/c0666rn4l5vo","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (declaration)","basis":"Declaration made on 25 Nov; The Hindu, BBC and the New York Times reported it."},{"id":29,"region":"EAST ASIA","field":"TECH","place":"TAIWAN","text":"Deepfake claims the US left Taiwan","source":"DW","url":"https://www.dw.com/en/fact-check-deepfakes-and-us-abandons-taiwan-claims-spread-ahead-of-vote/a-80004834","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (fact check published)","basis":"DW's fact check was published on 25 Nov."},{"id":30,"region":"EAST ASIA","field":"TECH","place":"SHANGHAI","text":"Nvidia sellers seek buyers after curbs","source":"CNBC","url":"https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (new US export rules)","basis":"CNBC reported on 25 Nov that sellers were seeking buyers after the rules tightened."},{"id":31,"region":"SOUTHEAST ASIA","field":"MIGRATION","place":"KUALA LUMPUR","text":"Malaysia to repatriate 6,803 Myanmar","source":"The Hindu","url":"https://www.thehindu.com/news/international/malaysia-to-repatriate-another-6803-myanmar-nationals-despite-icj-genocide-ruling/article71740198.ece","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (parliament told in Kuala Lumpur)","basis":"Anwar Ibrahim told parliament on 25 Nov; reported by The Hindu."},{"id":32,"region":"SOUTHEAST ASIA","field":"DISASTER","place":"BOMBANA","text":"Still searching for miners trapped in Indonesia","source":"The Hindu","url":"https://www.thehindu.com/news/international/indonesian-rescuers-searching-for-possibly-dozens-trapped-in-mine/article71741002.ece","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (search under way)","basis":"Rescuers were still at the flooded mine on 25 Nov; The Hindu reported the search that day."},{"id":33,"region":"SOUTHEAST ASIA","field":"CLIMATE","place":"MEKONG BASIN","text":"China pledges Mekong pollution help","source":"SCMP","url":"https://www.scmp.com/news/china/diplomacy/article/3375773/china-promises-help-thailand-and-myanmar-fight-mekong-basin-pollution","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (pledged in Beijing)","basis":"SCMP reported the pledge as made on Wednesday 25 Nov."},{"id":34,"region":"NORTH AMERICA","field":"MARKETS","place":"NEW YORK","text":"Global stocks fall on AI and tariffs","source":"BBC News","src2":"New York Times","url":"https://www.bbc.co.uk/news/articles/cq0md8g14zryo","url2":"https://www.nytimes.com/2026/11/25/business/stocks-sp500-nvidia-ai.html","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (US session close)","basis":"Nasdaq closed 0.6% lower and Nvidia 3.4% lower on 25 Nov; BBC, NYT and CBC reported the close."},{"id":35,"region":"NORTH AMERICA","field":"LAW","place":"BOSTON","text":"Second judge blocks birthright order","source":"Straits Times","src2":"SCMP","url":"https://www.straitstimes.com/world/united-states/trumps-newest-order-curtailing-birthright-citizenship-is-blocked-by-second-judge","url2":"https://www.scmp.com/news/us/article/3375780/us-federal-court-blocks-new-trump-birthright-citizenship-executive-order","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (ruling)","basis":"Ruling on 25 Nov; Straits Times and SCMP reported it that day."},{"id":36,"region":"NORTH AMERICA","field":"DISASTER","place":"MISSISSIPPI","text":"Six die in a plane crash off Mississippi","source":"Al Jazeera","src2":"The Hindu","url":"https://www.aljazeera.com/news/2026/11/26/six-killed-including-children-in-plane-crash-off-mississippi-coast","url2":"https://www.thehindu.com/news/national/plane-crash-off-coast-of-mississippi-kills-extended-family-of-six-on-fishing-trip/article71743965.ece","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (US time)","basis":"Crash on the evening of 25 Nov US time; Al Jazeera and The Hindu reported it."},{"id":37,"region":"NORTH AMERICA","field":"WEATHER","place":"NEW YORK","text":"Macy's parade postponed by the storm","source":"CNBC","src2":"BBC News","url":"https://www.cnbc.com/2026/11/25/macys-thanksgiving-day-parade-postponed.html","url2":"https://www.bbc.co.uk/news/articles/c0666rn4l5vo","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (announcement)","basis":"Postponement announced on 25 Nov; CNBC and BBC reported it."},{"id":38,"region":"NORTH AMERICA","field":"POLITICS","place":"WASHINGTON","text":"Giuliani gets the Medal of Freedom","source":"The Hindu","url":"https://www.thehindu.com/news/international/trump-awards-rudy-giuliani-the-medal-of-freedom/article71740971.ece","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (White House ceremony)","basis":"Award announced at the White House on 25 Nov; reported by The Hindu."},{"id":39,"region":"LATIN AMERICA","field":"LAW","place":"MEXICO CITY","text":"Mexico probes a CIA-aided prosecutor","source":"New York Times","url":"https://www.nytimes.com/2026/11/25/world/americas/mexico-prosecutor-cia-us.html","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (prosecutors move)","basis":"The New York Times reported the investigation on 25 Nov."},{"id":40,"region":"LATIN AMERICA","field":"CONFLICT","place":"COLOMBIA","text":"Colombia's leader blames an attack","source":"New York Times","url":"https://www.nytimes.com/2026/11/25/world/americas/colombia-blackout-terrorist-attack.html","status":"CLAIM","date":"25 November 2026","event_date":"25 November 2026 (blackouts; cause disputed)","basis":"The government's account of the blackouts, reported by the New York Times on 25 Nov."},{"id":41,"region":"LATIN AMERICA","field":"CRIME","place":"COLOMBIA","text":"76 hostages held in a Colombian siege","source":"Arab News","url":"https://www.arabnews.com/world/colombia-police-reveal-76-hostages-were-caught-in-supermarket-siege-3014058","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (police disclosure)","basis":"Police figures published by Arab News on 25 Nov."},{"id":42,"region":"LATIN AMERICA","field":"TRADE","place":"BRASILIA","text":"Brazil calls US tariffs \"unacceptable\"","source":"Arab News","url":"https://www.arabnews.com/world/brazil-says-proposed-new-us-tariffs-unacceptable-3014062","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (Brasilia statement)","basis":"Brazil's response published by Arab News on 25 Nov."},{"id":43,"region":"OCEANIA","field":"ECONOMY","place":"CANBERRA","text":"Australia's jobless rate rises","source":"The Conversation","url":"https://theconversation.com/as-australias-jobless-rate-rises-talk-of-a-recession-is-growing-but-thats-premature-297290","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (ABS labour force release)","basis":"Labour force data published in Australia on 25 Nov; The Conversation wrote it up the same day."},{"id":44,"region":"OCEANIA","field":"ECONOMY","place":"SYDNEY","text":"Australian inflation hits 4.9%","source":"Straits Times","url":"https://www.straitstimes.com/business/australian-inflation-hots-up-in-october-core-hits-two-year-high","status":"OFFICIAL","date":"25 November 2026","event_date":"25 November 2026 (ABS inflation data)","basis":"October consumer price index published on 25 Nov; Straits Times reported it that day."},{"id":45,"region":"OCEANIA","field":"SPORT","place":"AUCKLAND","text":"New Zealand's netball league collapses","source":"BBC Sport","url":"https://www.bbc.co.uk/sport/netball/articles/cq0k6gjgrzn4o","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (New Zealand time)","basis":"League collapse reported by BBC Sport on 25 Nov."},{"id":46,"region":"GLOBAL","field":"CLIMATE","place":"WORLDWIDE","text":"A sixth straight day above 2C, a first","source":"The Guardian","url":"https://www.theguardian.com/environment/2026/nov/25/world-six-consecutive-days-2c-above-preindustrial-levels-first-time","status":"REPORTED","date":"25 November 2026","event_date":"25 November 2026 (Copernicus data)","basis":"Copernicus Climate Change Service figures published on 25 Nov."},{"id":47,"region":"GLOBAL","field":"HEALTH","place":"GENEVA","text":"UN warns AIDS gains could unravel","source":"Semafor","src2":"UN News","url":"https://www.semafor.com/article/11/25/2026/un-warns-aids-is-on-the-rise-following-western-aid-cuts","url2":"http://www.africanews.com/2026/11/25/un-warns-funding-cuts-threaten-decades-of-gains-in-fight-against-aids/","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (UN report)","basis":"UNAIDS warning published on 25 Nov; Semafor, Africanews and UN News carried it."},{"id":48,"region":"GLOBAL","field":"SCIENCE","place":"SPACE","text":"Hera shows the crater DART carved","source":"BBC News","src2":"New York Times","url":"https://www.bbc.co.uk/news/articles/cw8dv112r5gmo","url2":"https://www.nytimes.com/2026/11/25/science/space/asteroid-dart-crater-esa-hera.html","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (images released)","basis":"ESA's Hera images were published on 25 Nov; BBC and the New York Times reported them."},{"id":49,"region":"GLOBAL","field":"CULTURE","place":"LONDON","text":"Guitarist Andy Taylor's death announced","source":"Straits Times","src2":"BBC News","url":"https://www.straitstimes.com/world/duran-duran-guitarist-and-songwriter-andy-taylor-dies-at-65","url2":"https://www.france24.com/en/culture/20261125-duran-duran-guitarist-andy-taylor-dies-aged-65","status":"CONFIRMED","date":"25 November 2026","event_date":"23 November 2026 (death); announced 25 November","basis":"His death came on Monday 23 Nov; the family and bandmates' statement was released on Wednesday 25 Nov and reported that day."},{"id":50,"region":"GLOBAL","field":"SPORT","place":"PARIS","text":"PSG's perfect run ends 2-2 with Roma","source":"France 24","src2":"BBC Sport","url":"https://www.france24.com/en/sport/20261125-psg-s-perfect-champions-league-record-ends-as-roma-snatch-2-2-draw-with-late-penalty","url2":"https://www.bbc.co.uk/sport/football/videos/cqvg28l0z8mro","status":"CONFIRMED","date":"25 November 2026","event_date":"25 November 2026 (match night)","basis":"Match played on the evening of 25 Nov; France 24 and BBC Sport reported the draw."}],"dateCheck":[{"text":"Democrats reach 259 House seats, the largest since 1990","date":"24 Nov","source":"AP via The Hindu"},{"text":"Court of Arbitration for Sport returns the AFCON title to Senegal","date":"24 Nov","source":"AP via NPR"},{"text":"Nvidia restores Jensen Huang as chief executive","date":"24 Nov","source":"Semafor"},{"text":"A US jury finds Huawei guilty of conspiracy to steal trade secrets","date":"24 Nov","source":"SCMP"},{"text":"China puts Shanghai party chief Chen Jining under investigation","date":"24 Nov","source":"SCMP"},{"text":"DR Congo reimposes a cobalt export ban as prices fall","date":"24 Nov","source":"Semafor"},{"text":"A strike on buses and trucks in Yemen kills 26","date":"24 Nov","source":"The Hindu"},{"text":"Iran rules out US talks until seven conditions are met","date":"24 Nov","source":"The Hindu"},{"text":"The UK and the EU link their carbon markets","date":"24 Nov","source":"Semafor"},{"text":"Duran Duran guitarist Andy Taylor dies aged 65","date":"23 Nov","source":"Straits Times"}],"map":[{"id":1,"lon":-77,"lat":38.9,"region":"NORTH AMERICA"},{"id":2,"lon":126.9,"lat":37.5,"region":"EAST ASIA"},{"id":3,"lon":100.3,"lat":40.9,"region":"EAST ASIA"},{"id":4,"lon":31.2,"lat":30.1,"region":"AFRICA"},{"id":5,"lon":46.7,"lat":24.7,"region":"MIDDLE EAST"},{"id":6,"lon":56.3,"lat":26.5,"region":"MIDDLE EAST"},{"id":7,"lon":34.3,"lat":31.4,"region":"MIDDLE EAST"},{"id":8,"lon":35.2,"lat":31.8,"region":"MIDDLE EAST"},{"id":9,"lon":47.5,"lat":50.4,"region":"EUROPE"},{"id":10,"lon":159.9,"lat":-9.4,"region":"OCEANIA"},{"id":11,"lon":90.4,"lat":23.8,"region":"SOUTH ASIA"},{"id":12,"lon":-77.4,"lat":38.9,"region":"NORTH AMERICA"},{"id":13,"lon":-93.6,"lat":41.6,"region":"NORTH AMERICA"},{"id":14,"lon":-77.6,"lat":38.7,"region":"NORTH AMERICA"},{"id":15,"lon":5.5,"lat":13.5,"region":"AFRICA"},{"id":16,"lon":4.3,"lat":50.8,"region":"EUROPE"},{"id":17,"lon":4.3,"lat":50.8,"region":"EUROPE"},{"id":18,"lon":-0.1,"lat":51.5,"region":"EUROPE"},{"id":19,"lon":23.7,"lat":38,"region":"EUROPE"},{"id":20,"lon":35.2,"lat":31.8,"region":"MIDDLE EAST"},{"id":21,"lon":29.2,"lat":1.4,"region":"AFRICA"},{"id":22,"lon":18.4,"lat":-33.9,"region":"AFRICA"},{"id":23,"lon":18.1,"lat":30.8,"region":"AFRICA"},{"id":24,"lon":-6.8,"lat":34,"region":"AFRICA"},{"id":25,"lon":83.7,"lat":27.6,"region":"SOUTH ASIA"},{"id":26,"lon":90.4,"lat":24,"region":"SOUTH ASIA"},{"id":27,"lon":116.4,"lat":39.9,"region":"EAST ASIA"},{"id":28,"lon":125.8,"lat":39,"region":"EAST ASIA"},{"id":29,"lon":121,"lat":23.7,"region":"EAST ASIA"},{"id":30,"lon":121.5,"lat":31.2,"region":"EAST ASIA"},{"id":31,"lon":101.7,"lat":3.1,"region":"SOUTHEAST ASIA"},{"id":32,"lon":119.4,"lat":-3.5,"region":"SOUTHEAST ASIA"},{"id":33,"lon":101.5,"lat":15.5,"region":"SOUTHEAST ASIA"},{"id":34,"lon":-74,"lat":40.7,"region":"NORTH AMERICA"},{"id":35,"lon":-71.1,"lat":42.4,"region":"NORTH AMERICA"},{"id":36,"lon":-88.5,"lat":30.2,"region":"NORTH AMERICA"},{"id":37,"lon":-73.9,"lat":40.8,"region":"NORTH AMERICA"},{"id":38,"lon":-77.2,"lat":38.8,"region":"NORTH AMERICA"},{"id":39,"lon":-99.1,"lat":19.4,"region":"LATIN AMERICA"},{"id":40,"lon":-74.1,"lat":4.7,"region":"LATIN AMERICA"},{"id":41,"lon":-74.4,"lat":4.9,"region":"LATIN AMERICA"},{"id":42,"lon":-47.9,"lat":-15.8,"region":"LATIN AMERICA"},{"id":43,"lon":149,"lat":-35.3,"region":"OCEANIA"},{"id":44,"lon":151.2,"lat":-33.9,"region":"OCEANIA"},{"id":45,"lon":174.8,"lat":-36.9,"region":"OCEANIA"},{"id":46,"lon":75,"lat":18,"region":"GLOBAL"},{"id":47,"lon":6.1,"lat":46.2,"region":"GLOBAL"},{"id":48,"lon":-45,"lat":12,"region":"GLOBAL"},{"id":49,"lon":-0.2,"lat":51.4,"region":"GLOBAL"},{"id":50,"lon":2.3,"lat":48.9,"region":"GLOBAL"}],"assets":{"cargo":"../assets/cargo.jpg","chips":"../assets/chips.jpg","rocket":"../assets/rocket.jpg"}}</script>
+<script>
+const DATA = JSON.parse(document.getElementById('data').textContent);
+const REG = Object.fromEntries(DATA.regions.map(r => [r.name, r.color]));
+const col = name => REG[name] || '#333';
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+// a CONFIRMED item always names two outlets; one outlet is shown on its own
+const sources = s => (s.src2 ? s.source + ' · ' + s.src2 : s.source);
+// short outlet names where the box is tight
+const SHORT = { 'New York Times': 'NYT', 'Ars Technica': 'Ars Tech', 'Straits Times': 'Straits', 'Business Standard': 'Bus. Standard' };
+const short = s => sources(s).replace(/New York Times|Ars Technica|Straits Times|Business Standard/g, m => SHORT[m]);
+
+/* ---- flat icons drawn in code (SVG) ---- */
+const ICONS = {
+  fire: '<path d="M13 2c1 4-2 5-2 8a4 4 0 0 0 8 0c0-2-1-3-2-4 0 2-1 3-2 2 1-3-1-4-2-6z" fill="#e2561f"/><path d="M13 12c-1 2-3 3-3 5a3 3 0 0 0 6 0c0-2-1-3-3-5z" fill="#e0940f"/>',
+  missile: '<path d="M4 22l6-2-4-4 2-6 8-6 2 2-6 8-6 2z" fill="#c0392b"/><circle cx="18" cy="6" r="1.6" fill="#fff"/>',
+  tanker: '<path d="M2 16h13v5H2z" fill="#0f7c8a"/><path d="M15 12h4l3 4v5h-7z" fill="#12876d"/><circle cx="6" cy="22" r="2" fill="#38414a"/><circle cx="19" cy="22" r="2" fill="#38414a"/><path d="M17 4l3 3-9 9-3-3z" fill="#c0392b"/>',
+  strike: '<circle cx="13" cy="13" r="5" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M13 2v5M13 19v5M2 13h5M19 13h5M5 5l3.5 3.5M17.5 17.5L21 21M21 5l-3.5 3.5M8.5 17.5L5 21" stroke="#e0940f" stroke-width="2" stroke-linecap="round"/>',
+  scales: '<path d="M13 3v18M6 21h14" stroke="#38414a" stroke-width="2" stroke-linecap="round"/><path d="M4 8h18" stroke="#38414a" stroke-width="2"/><path d="M4 8l-3 6a3 3 0 0 0 6 0z" fill="#c0392b"/><path d="M22 8l-3 6a3 3 0 0 0 6 0z" fill="#c0392b"/>',
+  refinery: '<path d="M4 22V9l6 4V9l6 4V6h4v16z" fill="#6b4fa0"/><path d="M2 22h22v2H2z" fill="#38414a"/><path d="M18 6V2h2v4z" fill="#e0940f"/>',
+  treaty: '<path d="M4 5h16v14H4z" fill="#6fa30c"/><path d="M7 9h10v2H7zM7 13h7v2H7z" fill="#fff"/><path d="M2 19h20v3H2z" fill="#38414a"/>',
+  wage: '<circle cx="13" cy="13" r="9" fill="#a6267e"/><path d="M13 7v12M9.5 10h5a2 2 0 0 1 0 4h-4a2 2 0 0 0 0 4h5" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>',
+  satellite: '<path d="M13 8l5 5-3 3-5-5z" fill="#0f7c8a"/><path d="M7 14l-3 3 5 5 3-3z" fill="#38414a"/><path d="M18 4l6-2-2 6-4-2z" fill="#e0940f"/><path d="M4 4l2 6 4-2-2-6z" fill="#e0940f"/><path d="M13 20a4 4 0 0 0 4-4" stroke="#fff" stroke-width="1.4" fill="none"/>',
+  blast: '<circle cx="13" cy="13" r="3" fill="#e0940f"/><path d="M13 2l2 5h-4zM13 24l-2-5h4zM2 13l5-2v4zM24 13l-5 2v-4zM5 5l4 3-3 1zM21 21l-4-3 3-1zM21 5l-3 4-1-3zM5 21l3-4 1 3z" fill="#c0392b"/>',
+  village: '<path d="M3 22v-8l6-4 6 4v8z" fill="#e0940f"/><path d="M15 22v-6l5-3 4 3v6z" fill="#c0392b"/><path d="M7 22v-4h3v4z" fill="#38414a"/>',
+  chart: '<path d="M3 3v18h20" stroke="#38414a" stroke-width="2" fill="none"/><path d="M6 16l4-7 4 4 6-9" stroke="#c0392b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="4" r="2" fill="#e0940f"/>'
+};
+function icon(name) {
+  return `<svg class="ico" viewBox="0 0 26 26">${ICONS[name] || ICONS.fire}</svg>`;
+}
+
+/* ---- lead scenes ---- */
+const SCENES = {
+  cargo: { bg: '#e9bf7d', pos: 'center 60%' },
+  chips: { bg: '#12304a', pos: 'center 55%' },
+  rocket: { bg: '#1d3a6b', pos: 'center 22%' }
+};
+function scene(s, stat, statLabel, region) {
+  const file = (DATA.assets || {})[s];
+  const art = file ? `<img src="${file}" style="object-position:${SCENES[s].pos}" onerror="this.remove()" alt="">` : '';
+  return `<div class="scene" style="background:${SCENES[s].bg}">
+    ${art}
+    <div class="badge" style="background:${col(region)}"><div class="v">${esc(stat)}</div><div class="l">${esc(statLabel)}</div></div>
+  </div>`;
+}
+
+const page = document.getElementById('page');
+const status = s => `<span class="st ${s.status}">${s.status}</span>`;
+
+/* ---- stat bar ---- */
+page.insertAdjacentHTML('beforeend', `<div class="statbar">${esc(DATA.stats)}</div>`);
+
+/* ---- date ---- */
+const subs = DATA.subtitle.map(s =>
+  `<span class="sub" style="color:${col(s.region)}"><i>${esc(s.region)}:</i> ${esc(s.text)}</span>`).join('');
+page.insertAdjacentHTML('beforeend', `<div class="dateblock">
+  <div class="dateline">${esc(DATA.dateline)}</div>
+  <div class="bigdate">Wednesday 25 November 2026</div>
+  <div class="subs">${subs}</div>
+</div>`);
+
+/* ---- numbers ---- */
+page.insertAdjacentHTML('beforeend', `<div class="numbers">${DATA.numbers.map(n =>
+  `<div class="num"><div class="v">${esc(n.value)}</div><div class="l">${esc(n.label)}</div></div>`).join('')}</div>`);
+
+/* ---- region chips ---- */
+const counts = {};
+[...DATA.leads, ...DATA.cards, ...DATA.briefs].forEach(s => { counts[s.region] = (counts[s.region] || 0) + 1; });
+page.insertAdjacentHTML('beforeend', `<div class="chips">${DATA.regions.map(r =>
+  `<div class="chip" style="background:${r.color};flex:${r.name.length > 8 ? 1.35 : 1}">
+     <div class="n">${esc(r.name)}</div><div class="c">${counts[r.name] || 0}</div></div>`).join('')}</div>`);
+
+/* ---- leads ---- */
+page.insertAdjacentHTML('beforeend', `<div class="leads">${DATA.leads.map(l => `
+  <div class="lead" data-id="${l.id}">
+    <div class="topbar" style="background:${col(l.region)}"><span>${esc(l.kicker)}</span><span>${esc(l.field)}</span></div>
+    ${scene(l.scene, l.stat, l.statLabel, l.region)}
+    <div class="body">
+      <div class="title">${esc(l.title)}</div>
+      <div class="sum">${esc(l.body)}</div>
+      <div class="srcrow"><span class="src">${esc(short(l))}</span>${status(l)}</div>
+    </div>
+  </div>`).join('')}</div>`);
+
+/* ---- small cards ---- */
+page.insertAdjacentHTML('beforeend', `<div class="grid">${DATA.cards.map(c => `
+  <div class="card" data-id="${c.id}">
+    <div class="rule" style="background:${col(c.region)}"></div>
+    <div class="head">${icon(c.icon)}
+      <div class="stat"><div class="v" style="color:${col(c.region)}">${esc(c.stat)}</div><div class="l">${esc(c.statLabel)}</div></div>
+    </div>
+    <div class="kick" style="color:${col(c.region)}">${esc(c.kicker)}</div>
+    <div class="title">${esc(c.title)}</div>
+    <div class="sum">${esc(c.body)}</div>
+    <div class="srcrow"><span class="src">${esc(short(c))}</span>${status(c)}</div>
+  </div>`).join('')}</div>`);
+
+/* ---- map (drawn in code) ---- */
+const LAND = [
+  // North America
+  [[-168,66],[-165,60],[-152,59],[-140,60],[-133,56],[-127,50],[-124,42],[-118,33],[-110,23],[-105,19],[-97,16],[-92,15],[-88,16],[-84,10],[-78,9],[-82,15],[-87,21],[-90,29],[-84,30],[-80,25],[-81,31],[-76,35],[-70,42],[-66,45],[-60,47],[-56,52],[-64,60],[-78,63],[-95,68],[-125,70],[-140,70],[-156,71],[-168,66]],
+  // Greenland
+  [[-45,60],[-52,64],[-53,68],[-45,72],[-25,78],[-20,82],[-40,84],[-58,82],[-70,76],[-60,68],[-50,64],[-45,60]],
+  // South America
+  [[-81,8],[-76,11],[-71,12],[-62,10],[-52,5],[-50,0],[-44,-2],[-35,-6],[-38,-13],[-39,-18],[-48,-25],[-53,-34],[-58,-38],[-62,-40],[-65,-45],[-68,-52],[-74,-53],[-73,-45],[-72,-33],[-71,-20],[-76,-14],[-80,-6],[-81,0],[-77,1],[-81,8]],
+  // Europe
+  [[-9,43],[-9,37],[-6,36],[0,39],[3,43],[8,44],[12,45],[14,41],[18,40],[16,38],[23,38],[26,40],[29,41],[33,45],[38,45],[40,48],[45,48],[50,52],[48,55],[40,56],[38,53],[30,52],[28,50],[22,50],[19,54],[14,54],[9,54],[4,52],[0,51],[-2,48],[-5,48],[-9,43]],
+  // Africa
+  [[-17,15],[-16,21],[-12,26],[-6,35],[0,36],[10,37],[11,33],[20,32],[25,32],[32,31],[35,23],[37,18],[43,12],[51,12],[48,5],[42,-1],[40,-8],[35,-18],[33,-26],[28,-33],[20,-34],[18,-28],[14,-22],[12,-16],[9,-1],[9,4],[3,6],[-8,4],[-13,8],[-17,15]],
+  // Asia
+  [[30,45],[35,48],[45,48],[52,55],[60,68],[70,73],[80,74],[90,76],[100,77],[110,74],[120,73],[130,71],[140,73],[160,70],[170,67],[180,65],[180,60],[170,60],[160,58],[150,59],[143,53],[135,48],[130,43],[127,40],[122,38],[120,32],[122,30],[118,24],[110,21],[108,15],[105,10],[103,1],[100,6],[98,10],[94,16],[90,22],[88,21],[80,15],[77,8],[73,15],[68,24],[62,25],[57,25],[50,30],[45,40],[38,38],[35,36],[30,36],[28,40],[30,45]],
+  // Australia
+  [[113,-22],[114,-26],[115,-32],[118,-35],[123,-34],[129,-32],[134,-33],[137,-35],[140,-38],[145,-39],[148,-38],[150,-35],[153,-28],[153,-25],[149,-21],[146,-19],[143,-14],[136,-12],[130,-12],[125,-14],[122,-18],[116,-21],[113,-22]],
+  // Japan
+  [[130,31],[133,34],[137,37],[141,42],[141,45],[138,38],[134,33],[131,33],[130,31]],
+  // United Kingdom
+  [[-5,50],[-6,55],[-3,58],[-2,57],[0,53],[1,51],[-5,50]],
+  // Indonesia
+  [[95,5],[100,2],[105,-2],[110,-7],[115,-8],[120,-9],[125,-8],[130,-8],[135,-4],[140,-8],[130,-3],[120,-2],[110,0],[103,1],[97,4],[95,5]],
+  // Philippines
+  [[120,18],[122,14],[126,10],[125,6],[121,13],[120,18]],
+  // New Zealand
+  [[166,-46],[171,-47],[175,-41],[178,-38],[174,-35],[172,-40],[166,-46]],
+  // Madagascar
+  [[43,-12],[48,-13],[50,-18],[47,-25],[44,-25],[43,-18],[43,-12]],
+  // Iceland
+  [[-24,65],[-18,66],[-14,64],[-18,62],[-22,63],[-24,65]],
+  // Sri Lanka
+  [[80,6],[82,7],[81,9],[80,6]]
+];
+function mapSvg(w, h) {
+  const project = (lon, lat) => [(lon + 180) / 360 * w, (90 - lat) / 180 * h];
+  const polys = LAND.map(p => {
+    const pts = p.map(([lo, la]) => project(lo, la).map(v => v.toFixed(1)).join(',')).join(' ');
+    return `<polygon points="${pts}" fill="#cbd6df" stroke="#8d9dad" stroke-width="0.7"/>`;
+  }).join('');
+  const offsets = [[0, 0], [8, 0], [-8, 0], [0, 8], [0, -8], [6, 6], [-6, -6], [6, -6], [-6, 6], [11, 5], [-11, -5], [11, -5], [-11, 5]];
+  const placed = [];
+  const pins = DATA.map.map(m => {
+    const [px, py] = project(m.lon, m.lat);
+    let x = px, y = py;
+    for (const [dx, dy] of offsets) {
+      const cx = px + dx, cy = py + dy;
+      const clash = placed.some(q => Math.abs(q[0] - cx) < 11 && Math.abs(q[1] - cy) < 11);
+      if (!clash) { x = cx; y = cy; break; }
+    }
+    x = Math.min(Math.max(x, 7), w - 7);
+    y = Math.min(Math.max(y, 7), h - 7);
+    placed.push([x, y]);
+    const c = col(m.region);
+    return `<g><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6.2" fill="${c}" stroke="#fff" stroke-width="1.1"/>` +
+           `<text x="${x.toFixed(1)}" y="${(y + 2.5).toFixed(1)}" text-anchor="middle" font-size="7.4" font-weight="800" fill="#fff" font-family="Helvetica,Arial">${m.id}</text></g>`;
+  }).join('');
+  return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
+    <rect x="0" y="0" width="${w}" height="${h}" fill="#eaf2f8"/>${polys}${pins}</svg>`;
+}
+
+/* ---- briefs ---- */
+const half = Math.ceil(DATA.briefs.length / 2);
+const briefCol = arr => arr.map(b => `
+  <div class="brief">
+    <span class="no" style="background:${col(b.region)}">${b.id}</span>
+    <span class="pl" style="color:${col(b.region)}">${esc(b.place)}</span>
+    <span class="tx">${esc(b.text)}</span>
+    <span class="sr">${esc(short(b))}</span>
+  </div>`).join('');
+page.insertAdjacentHTML('beforeend', `<div class="bottom">
+  <div class="mapbox"><h3>WHERE IT HAPPENED</h3>${mapSvg(278, 186)}
+    <div class="mlegend">${DATA.regions.map(r => `<span><i style="background:${r.color}"></i>${esc(r.name)}</span>`).join('')}</div>
+  </div>
+  <div class="also"><h3>ALSO ON · ${DATA.briefs.length} MORE REPORTED ON THE DAY</h3>
+    <div class="cols"><div class="col">${briefCol(DATA.briefs.slice(0, half))}</div>
+    <div class="col">${briefCol(DATA.briefs.slice(half))}</div></div>
+  </div>
+</div>`);
+
+/* ---- footer: date check + legend ---- */
+const st = DATA.legend.status.map(s => `<div class="lg"><span class="c" style="background:${
+  s.code === 'OFFICIAL' ? '#1f7a3d' : s.code === 'CONFIRMED' ? '#0f7c8a' : s.code === 'REPORTED' ? '#b8860b' : '#a6267e'}">${s.code}</span><span class="t">${esc(s.text)}</span></div>`).join('');
+const dcHalf = Math.ceil(DATA.dateCheck.length / 2);
+const dcCol = arr => arr.map(d => `<div class="dc"><span class="dt">${esc(d.date)}</span><span class="tx">${esc(d.text)}</span><span class="sr">${esc(d.source)}</span></div>`).join('');
+page.insertAdjacentHTML('beforeend', `<div class="footer">
+  <div class="dcheck"><h3>DATE CHECK · ALSO IN THE NEWS, BUT EARLIER</h3>
+    <div class="dcgrid"><div>${dcCol(DATA.dateCheck.slice(0, dcHalf))}</div><div>${dcCol(DATA.dateCheck.slice(dcHalf))}</div></div>
+  </div>
+  <div class="legend"><h3>LEGEND</h3>${st}
+    <div class="note">${esc(DATA.legend.art)}</div>
+    <div class="note">${esc(DATA.legend.sources)}</div>
+  </div>
+</div>`);
+
+/* ================= layout measurement ================= */
+function fitDate() {
+  // the date is the biggest type on the page: use the largest size that still
+  // fits on one line across the full width
+  const bd = document.querySelector('.bigdate');
+  let size = 58;
+  bd.style.fontSize = size + 'px';
+  while (size > 34 && bd.scrollWidth > bd.clientWidth) {
+    size -= 0.5;
+    bd.style.fontSize = size + 'px';
+  }
+  return size;
+}
+const dateSize = fitDate();
+
+function measure() {
+  const fail = [];
+  const pageEl = document.getElementById('page');
+  const R = el => el.getBoundingClientRect();
+  if (document.documentElement.scrollHeight > 1024) fail.push(`page scrollHeight ${document.documentElement.scrollHeight} > 1024`);
+  if (document.documentElement.scrollWidth > 1024) fail.push(`page scrollWidth ${document.documentElement.scrollWidth} > 1024`);
+  if (pageEl.scrollHeight > 1024) fail.push(`#page scrollHeight ${pageEl.scrollHeight} > 1024`);
+  if (pageEl.scrollWidth > 1024) fail.push(`#page scrollWidth ${pageEl.scrollWidth} > 1024`);
+
+  const inside = (child, parent, label) => {
+    const a = R(child), b = R(parent);
+    if (a.left < b.left - 0.6 || a.right > b.right + 0.6 || a.top < b.top - 0.6 || a.bottom > b.bottom + 0.6)
+      fail.push(`${label}: element escapes its box`);
+  };
+  const lines = el => Math.round(el.scrollHeight / parseFloat(getComputedStyle(el).lineHeight));
+
+  // date
+  const bd = document.querySelector('.bigdate');
+  if (bd.scrollWidth > bd.clientWidth + 1) fail.push('the date line does not fit its box');
+  if (Math.round(bd.scrollHeight / parseFloat(getComputedStyle(bd).lineHeight)) > 1) fail.push('the date line wraps to more than one line');
+  document.querySelectorAll('.subs .sub').forEach(s => {
+    if (s.scrollWidth > s.clientWidth + 1) fail.push(`subtitle "${s.textContent.slice(0, 20)}" overflows`);
+  });
+
+  // lead cards
+  document.querySelectorAll('.lead').forEach(lead => {
+    const id = lead.dataset.id;
+    const t = lead.querySelector('.title'), s = lead.querySelector('.sum');
+    inside(t, lead, `lead ${id} title`); inside(s, lead, `lead ${id} summary`);
+    inside(lead.querySelector('.srcrow'), lead, `lead ${id} source`);
+    if (lines(t) > 2) fail.push(`lead ${id} title over 2 lines (${lines(t)})`);
+    if (lines(s) > 3) fail.push(`lead ${id} summary over 3 lines (${lines(s)})`);
+    if (t.getBoundingClientRect().bottom > s.getBoundingClientRect().top + 0.6) fail.push(`lead ${id} title overlaps summary`);
+    if (!lead.querySelector('.src').textContent.trim()) fail.push(`lead ${id} has empty source`);
+  });
+
+  // small cards
+  document.querySelectorAll('.card').forEach(card => {
+    const id = card.dataset.id;
+    for (const [k, sel] of Object.entries({ kick: '.kick', title: '.title', sum: '.sum', src: '.srcrow' }))
+      inside(card.querySelector(sel), card, `card ${id} ${k}`);
+    const t = card.querySelector('.title'), s = card.querySelector('.sum');
+    if (lines(t) > 2) fail.push(`card ${id} title over 2 lines (${lines(t)})`);
+    if (lines(s) > 2) fail.push(`card ${id} summary over 2 lines (${lines(s)})`);
+    if (t.getBoundingClientRect().bottom > s.getBoundingClientRect().top + 0.6) fail.push(`card ${id} title overlaps summary`);
+    if (!card.querySelector('.src').textContent.trim()) fail.push(`card ${id} has empty source`);
+    if (card.scrollWidth > card.clientWidth + 1) fail.push(`card ${id} horizontal overflow`);
+  });
+
+  // briefs
+  document.querySelectorAll('.brief').forEach(b => {
+    const txt = b.querySelector('.tx'), pl = b.querySelector('.pl'), sr = b.querySelector('.sr');
+    if (!txt.textContent.trim()) fail.push('brief with empty text');
+    if (b.scrollWidth > b.clientWidth + 1) fail.push(`brief "${txt.textContent.slice(0, 26)}" overflows (${b.scrollWidth} > ${b.clientWidth})`);
+    if (!sr.textContent.trim()) fail.push('brief with empty source');
+    if (pl.scrollWidth > pl.clientWidth + 1) fail.push(`brief place "${pl.textContent}" overflows`);
+    if (sr.scrollWidth > sr.clientWidth + 1) fail.push(`brief source "${sr.textContent}" overflows`);
+    if (lines(txt) > 1) fail.push(`brief "${txt.textContent.slice(0, 26)}" runs onto ${lines(txt)} lines`);
+  });
+
+  // chips, numbers, legend, date check, map
+  document.querySelectorAll('.chip').forEach(c => {
+    const n = c.querySelector('.n');
+    if (n.scrollWidth > n.clientWidth + 1) fail.push(`chip "${n.textContent}" overflows`);
+    if (c.scrollHeight > c.clientHeight + 1) fail.push(`chip "${n.textContent}" vertical overflow`);
+  });
+  document.querySelectorAll('.num').forEach(n => {
+    const v = n.querySelector('.v'), l = n.querySelector('.l');
+    if (v.scrollWidth > v.clientWidth + 1) fail.push(`number "${v.textContent}" overflows`);
+    if (l.scrollWidth > l.clientWidth + 1) fail.push(`number label "${v.textContent}" overflows`);
+  });
+  const sb = document.querySelector('.statbar');
+  if (sb.scrollWidth > sb.clientWidth + 1) fail.push('stat bar text overflows');
+  document.querySelectorAll('.lg').forEach(l => {
+    if (l.scrollWidth > l.clientWidth + 1) fail.push('legend row overflows');
+  });
+  document.querySelectorAll('.dc').forEach(d => {
+    const t = d.querySelector('.tx');
+    if (t.scrollWidth > t.clientWidth + 1) fail.push(`date-check "${t.textContent.slice(0, 22)}" overflows`);
+    if (d.scrollWidth > d.clientWidth + 1) fail.push(`date-check row "${t.textContent.slice(0, 22)}" overflows its column`);
+  });
+  const svg = document.querySelector('.mapbox svg');
+  const mapbox = document.querySelector('.mapbox');
+  if (svg && mapbox) {
+    const s = svg.getBoundingClientRect(), m = R(mapbox);
+    if (s.bottom > m.bottom + 0.6 || s.right > m.right - 0.6 || s.left < m.left + 0.6)
+      fail.push('map drawing overflows the map box');
+  }
+  const mlegend = document.querySelector('.mlegend');
+  if (mlegend && mlegend.scrollWidth > mlegend.clientWidth + 1) fail.push('map colour legend overflows');
+  if (mlegend && mapbox && mlegend.getBoundingClientRect().bottom > R(mapbox).bottom + 0.6) fail.push('map colour legend runs past the map box');
+  return fail;
+}
+
+const failures = measure();
+const out = document.createElement('pre');
+out.id = '__report';
+const MARK_A = 'REPORT' + '_START', MARK_B = 'REPORT' + '_END';
+out.textContent = MARK_A + JSON.stringify({ failures, dateSize, pageHeight: document.getElementById('page').scrollHeight, sections: [...document.getElementById('page').children].map(c => c.className + ':' + Math.round(c.getBoundingClientRect().height)) }) + MARK_B;
+document.body.appendChild(out);
+</script>
+</body>
+</html>

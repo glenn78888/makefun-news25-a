@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?><feed
+	xmlns="http://www.w3.org/2005/Atom"
+	xmlns:thr="http://purl.org/syndication/thread/1.0"
+	xml:lang="en-US"
+	>
+	<title type="text">The Verge</title>
+	<subtitle type="text">The Verge is about technology and how it makes us feel. Founded in 2011, we offer our audience everything from breaking news to reviews to award-winning features and investigations, on our site, in video, and in podcasts.</subtitle>
+
+	<updated>2026-11-26T09:54:40+00:00</updated>
+
+	<link rel="alternate" type="text/html" href="https://www.theverge.com" />
+	<id>https://www.theverge.com/rss/index.xml</id>
+	<link rel="self" type="application/atom+xml" href="https://www.theverge.com/rss/index.xml" />
+
+	<icon>https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&amp;h=150&amp;crop=1</icon>
+		<entry>
+			
+			<author>
+				<name>Terrence O’Brien</name>
+			</author>
+			
+			<title type="html"><![CDATA[42 state AGs are trying to stop Character.AI from selling users’ chats]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats" />
+			<id>https://www.theverge.com/?p=1042620</id>
+			<updated>2026-11-26T04:54:40-05:00</updated>
+			<published>2026-11-26T04:54:40-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Law" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Policy" />
+							<summary type="html"><![CDATA[A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off "the private chat histories of more than 21 million U.S. accounts - [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Vector illustration of the Character.ai logo." data-caption="" data-portal-copyright="Image: Cath Virginia / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25557391/STK278_character_ai_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">A coalition of <a href="https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/">42 state attorneys general </a>is <a href="https://oag.ca.gov/system/files/attachments/press-docs/characterai.pdf">trying to prevent</a> Character.AI from <a href="https://www.theverge.com/policy/1011417/new-york-ag-characterai-bankruptcy">selling off user data</a> as it navigates Chapter 11 bankruptcy proceedings. In a <a href="https://oag.maryland.gov/News/pages/Attorney-General-Brown-Challenges-Plan-to-Auction-Off-Character.AI-Users%E2%80%99-Private-Chats%2C-Including-Kids%E2%80%99-Data%2C-to-Highest-B.aspx">deluge</a> of <a href="https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-plan-to-auction-off-character-ai-private-chats">nearly</a> <a href="https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns">identical</a> <a href="https://www.ag.state.mn.us/Office/Communications/2026/11/23_CharacterAI.asp">press</a> releases, the various AGs accuse the company of planning to auction off "the private chat histories of more than 21 million U.S. accounts - more than 2.1 million of them registered to minors - with no safeguards for the people whose conversations are being sold."</p>
+<p class="wp-block-paragraph">In October, Character.AI <a href="https://www.theverge.com/ai-artificial-intelligence/1009802/character-ai-files-for-bankruptcy-disney">filed for bankruptcy </a>following <a href="https://www.theverge.com/report/841610/ai-chatbot-suicide-safety-failure">years</a> of <a href="https://www.theverge.com/ai-artificial-intelligence/1009463/character-ai-chats-encouraging-self-harm-detailed-in-unredacted-kentucky-lawsuit">scandals</a> and <a href="https://www.theverge.com/news/858102/characterai-google-teen-suicide-settlement">legal challenges</a>, including from <a href="https://www.theverge.com/news/789451/its-curtains-for-ai-elsa-spider-man-and-darth-vader">Disney</a>. Disney ended up buying some of the company's assets and <a href="https://www.theverge.com/entertainment/997555/karandeep-anand-disney-character-ai">hiring its CEO</a>, K …</p>
+<p><a href="https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Stevie Bonifield</name>
+			</author>
+			
+			<title type="html"><![CDATA[Now Google’s Familiar Faces AI feature works on Walmart’s $35 smart home camera too]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1042938/google-home-familiar-faces-onn-cameras" />
+			<id>https://www.theverge.com/?p=1042938</id>
+			<updated>2026-11-25T19:04:34-05:00</updated>
+			<published>2026-11-25T19:04:34-05:00</published>
+			<category scheme="https://www.theverge.com" term="Google" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Smart Home" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[A couple of Walmart's budget-friendly smart home cameras will be able to recognize people around your house now using Google's familiar face detection feature. A new Google Home update brings Familiar Faces support to the $35 Onn Outdoor Camera Plug-In and $77 Onn Floodlight Camera Hardwired. However, a Google Home Premium subscription is still required [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="A Google Home logo on a blue and white illustration with the Matter logo." data-caption="" data-portal-copyright="Illustration by Alex Castro / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23451196/acastro_220510_STK123_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">A couple of Walmart's budget-friendly smart home cameras will be able to recognize people around your house now using Google's <a href="https://www.theverge.com/tech/955385/google-home-familiar-faces-clothing">familiar face detection</a> feature. A new <a href="https://support.google.com/googlehome/answer/15962877?hl=en#zippy=%2Cnovember">Google Home update</a> brings Familiar Faces support to the $35 <a href="https://www.theverge.com/tech/970468/more-budget-google-home-cameras-arrive-at-walmart">Onn Outdoor Camera Plug-In</a> and $77 Onn Floodlight Camera Hardwired. However, a Google Home Premium subscription is still required to access the feature.</p>
+<p class="wp-block-paragraph">Both cameras and Google's Nest Cam Outdoor (wired, 2nd gen) also have a new remote control in the Google Home app you can use to start or stop a 30-second security siren while watching the camera's live video feed.</p>
+<p class="wp-block-paragraph">Earlier this month, Google <a href="https://support.google.com/googlehome/blog/477105366">announced</a> that Gemini Live …</p>
+<p><a href="https://www.theverge.com/tech/1042938/google-home-familiar-faces-onn-cameras">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Emma Roth</name>
+			</author>
+			
+			<title type="html"><![CDATA[Amazon loses its latest attempt to get out of handling more recall notices]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1042870/amazon-recall-order-cpsc" />
+			<id>https://www.theverge.com/?p=1042870</id>
+			<updated>2026-11-25T21:53:40-05:00</updated>
+			<published>2026-11-25T18:56:44-05:00</published>
+			<category scheme="https://www.theverge.com" term="Amazon" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Online Shopping" /><category scheme="https://www.theverge.com" term="Policy" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[Amazon is on the hook to recall more than 400,000 hazardous products after losing its legal battle against the US Consumer Product Safety Commission (CPSC). The US District Court for the District of Maryland ruled in favor of the CPSC, which argued that Amazon is a distributor of goods, not a logistics provider, making it [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Illustration of Amazon’s logo on a black, orange, and tan background." data-caption="" data-portal-copyright="Illustration by Alex Castro / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23935558/acastro_STK103__01.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Amazon is on the hook to recall more than 400,000 hazardous products after losing its legal battle against the US Consumer Product Safety Commission (CPSC). The US District Court for the District of Maryland <a href="https://www.cpsc.gov/Newsroom/News-Releases/2027/Federal-Court-Rules-in-Favor-of-CPSC-in-Landmark-E-Commerce-Product-Safety-Case">ruled in favor</a> of the CPSC, <a href="https://www.theverge.com/2024/7/30/24209953/amazon-notify-customers-recalled-items-cpsc">which argued that Amazon is a distributor of goods</a>, not a logistics provider, making it responsible for carrying out recalls of third-party products.</p>
+<p class="wp-block-paragraph"><a href="https://www.theverge.com/news/631435/amazon-cpsc-lawsuit-recall-third-party-products">Amazon sued the CPSC in March 2025</a> after the agency ordered Amazon to recall over 400,000 "Fulfilled by Amazon" products that pose a "substantial product hazard," including faulty carbon monoxide detectors, hair dryers without electrocution protection, and child …</p>
+<p><a href="https://www.theverge.com/tech/1042870/amazon-recall-order-cpsc">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Charles Pulliam-Moore</name>
+			</author>
+			
+			<title type="html"><![CDATA[Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent" />
+			<id>https://www.theverge.com/?p=1042221</id>
+			<updated>2026-11-25T16:51:26-05:00</updated>
+			<published>2026-11-25T16:51:26-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Entertainment" /><category scheme="https://www.theverge.com" term="Film" /><category scheme="https://www.theverge.com" term="Google" /><category scheme="https://www.theverge.com" term="Streaming" /><category scheme="https://www.theverge.com" term="Tech" /><category scheme="https://www.theverge.com" term="TV Shows" />
+							<summary type="html"><![CDATA[Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="A patent illustration depicting a man standing in a room with a large television screen displaying the home page of a streaming service." data-caption="" data-portal-copyright="Image: Google" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Screenshot-2026-11-25-at-11.34.07-AM.png?quality=90&#038;strip=all&#038;crop=2.859375,3.7218027238494,93.788122558594,91.658221639303" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Last year, <a href="https://www.digitaltrends.com/movies/google-filed-a-patent-for-an-ai-channel-that-casts-you-as-the-lead/">Google filed a patent</a> for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come to market.</p>
+<p class="wp-block-paragraph">First <a href="https://patentlyze.com/patent/google-ai-made-tv-channel-built-around-you/">spotted by Patentlyze</a>, the patent - which was filed last May and published last week - describes how My Channel would use a person's demographic data and viewing history to create its own prompts that would then be fed into an LLM to help generate AI videos tailored to that …</p>
+<p><a href="https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Ryan Waniata</name>
+			</author>
+			
+			<title type="html"><![CDATA[The Verge’s 2026 holiday gift guide for travelers]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026" />
+			<id>https://www.theverge.com/?p=1021917</id>
+			<updated>2026-11-25T17:14:12-05:00</updated>
+			<published>2026-11-25T16:48:00-05:00</published>
+			<category scheme="https://www.theverge.com" term="Gadgets" /><category scheme="https://www.theverge.com" term="Gift Guides" /><category scheme="https://www.theverge.com" term="Verge Shopping" />
+							<summary type="html"><![CDATA[Everyone has that traveler in their life. That person who feels more at home on a 14-hour train ride than a quiet Sunday on the couch. They speak multiple languages, have a gut like a goat, and make friends wherever they go. Whether they're your kindred spirit or the person you live vicariously through, one [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Gift guide products in front of a graphic background." data-caption="" data-portal-copyright="Image: Cath Virginia / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_TRAVEL.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="has-drop-cap wp-block-paragraph">Everyone has that traveler in their life. That person who feels more at home on a 14-hour train ride than a quiet Sunday on the couch. They speak multiple languages, have a gut like a goat, and make friends wherever they go. Whether they're your kindred spirit or the person you live vicariously through, one thing never changes: They always need new gear.</p>
+<p class="wp-block-paragraph">That's what makes travelers so fun to buy for. But you don't want to get them just anything. The key is to find that clever gift even they didn't know they needed, and that's where we come in. From <a href="https://www.amazon.com/XREAL-Pro-Glasses-X-Prism-Display/dp/B0FDPGHVCB/">streaming gadgets for the hotel</a> to <a href="https://www.amazon.com/Portable-Espresso-Wacaco-Minipresso-Travel/dp/B0D52XSWKB">portable espresso makers</a> and <a href="https://www.amazon.com/dp/B0H61KHJ1X/">high-capacity c …</a></p>
+<p><a href="https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Stevie Bonifield</name>
+			</author>
+			
+			<title type="html"><![CDATA[WhatsApp’s new scheduled messages let you choose the right time to send]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1042532/whatsapp-scheduled-messages" />
+			<id>https://www.theverge.com/?p=1042532</id>
+			<updated>2026-11-25T15:31:48-05:00</updated>
+			<published>2026-11-25T15:31:48-05:00</published>
+			<category scheme="https://www.theverge.com" term="Apps" /><category scheme="https://www.theverge.com" term="Meta" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[WhatsApp's 3 billion users are getting an option that Meta says is one of the most requested features, with the ability to schedule messages in advance for both private conversations and group chats. Most messaging platforms have had this for a very long time, but now it's on WhatsApp too. If you think of a [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Promotional screenshots of scheduled messages on WhatsApp" data-caption="" data-portal-copyright="Image: Meta" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/whatsapp-scheduled-messages-launch.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">WhatsApp's 3 billion users are getting an option that Meta says is one of the most requested features, with the ability to <a href="https://blog.whatsapp.com/say-it-at-the-right-time-with-scheduled-messages">schedule messages</a> in advance for both private conversations and group chats. Most messaging platforms have had this for a very long time, but now it's on WhatsApp too.</p>
+<p class="wp-block-paragraph">If you think of a text at an inconvenient time or don't want to forget to fire off a birthday message at 4AM, you can draft it and set it to send anywhere from 10 minutes to two weeks later. The feature works with photos and videos, too.</p>
+<p class="wp-block-paragraph">Meta:</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">To schedule a message, press and hold the send button and pick the date and time you want it to arrive. It …</p></blockquote>
+<p><a href="https://www.theverge.com/tech/1042532/whatsapp-scheduled-messages">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Andrew Liszewski</name>
+			</author>
+			
+			<title type="html"><![CDATA[EPA reports ‘zero’ airborne lead following controlled Army detonation in Iowa]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/science/1042109/us-army-detonation-lead-azide-explosives-iowa-ammunition-plant" />
+			<id>https://www.theverge.com/?p=1042109</id>
+			<updated>2026-11-25T14:47:46-05:00</updated>
+			<published>2026-11-25T14:45:51-05:00</published>
+			<category scheme="https://www.theverge.com" term="Environment" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Policy" /><category scheme="https://www.theverge.com" term="Science" />
+							<summary type="html"><![CDATA[Saying it was necessary to prevent the possible spontaneous explosion of a stockpile of material used in igniters and blasting caps, the US Army conducted a controlled detonation of over 9,700 pounds of lead azide today at the Iowa Army Ammunition Plant (IAAAP) in Middletown, Iowa. Videos of the detonation showed plumes of smoke several [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="An explosion throwing debris and smoke behind a tree line." data-caption="Debris flies into the air after the Army detonated several tons of highly-volatile, degraded lead azide on the grounds of the Iowa Army Ammunition Plant on November 25th, 2026. | Photo: Getty Images" data-portal-copyright="Photo: Getty Images" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2306835116.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+	Debris flies into the air after the Army detonated several tons of highly-volatile, degraded lead azide on the grounds of the Iowa Army Ammunition Plant on November 25th, 2026. | Photo: Getty Images	</figcaption>
+</figure>
+<p class="wp-block-paragraph">Saying it was necessary to prevent the possible spontaneous explosion of a stockpile of material used in igniters and blasting caps, the US Army conducted a controlled detonation of over 9,700 pounds of lead azide today at the Iowa Army Ammunition Plant (IAAAP) in Middletown, Iowa. <a href="https://www.youtube.com/watch?v=6rGQCQ1qXYs" data-type="link" data-id="https://www.youtube.com/watch?v=6rGQCQ1qXYs">Videos of the detonation</a> showed plumes of smoke several hundred feet high drifting south before quickly dissipating.</p>
+<p class="wp-block-paragraph">Following the explosion, the Army confirmed that all of the barrels at the plant had been destroyed without any secondary explosions or infrastructure damage. "I believe, absolutely, that we reduced, as close to zero as it's absolutely humanly poss …</p>
+<p><a href="https://www.theverge.com/science/1042109/us-army-detonation-lead-azide-explosives-iowa-ammunition-plant">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Emma Roth</name>
+			</author>
+			
+			<title type="html"><![CDATA[1Password breach leaked customer names and emails, but not passwords]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1042409/1password-data-breach-leak" />
+			<id>https://www.theverge.com/?p=1042409</id>
+			<updated>2026-11-25T14:10:15-05:00</updated>
+			<published>2026-11-25T14:10:15-05:00</published>
+			<category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Security" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[1Password says a hacker stole customer names and email addresses after gaining access to its backend systems. The breach didn't expose passwords or other information stored in customer vaults, but could put users at risk of phishing attempts, according to a post disclosing the incident. It's unclear how many users are affected. The password manager [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Vector illustration of the 1Password logo." data-caption="" data-portal-copyright="Image: Cath Virginia / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKB339_1PASSWORD.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">1Password says a hacker stole customer names and email addresses after gaining access to its backend systems. The breach didn't expose passwords or other information stored in customer vaults, but could put users at risk of phishing attempts, according to a <a href="https://1password.com/blog/update-on-nov-2026-security-incident">post disclosing the incident</a>. It's unclear how many users are affected.</p>
+<p class="wp-block-paragraph">The password manager began investigating the incident on November 19th, after an attacker gained access to an employee's corporate GitHub account. Using the compromised account, the hacker accessed 1Password's source code and pushed malicious code to backend services to download customer data. Along with customer nam …</p>
+<p><a href="https://www.theverge.com/tech/1042409/1password-data-breach-leak">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Sheena Vasani</name>
+			</author>
+			
+			<title type="html"><![CDATA[The Fairphone 6 Plus is modular, repairable, and $100 off right now]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/gadgets/1041460/fairphone-6-plus-repairable-phone-black-friday-2026-deal-sale" />
+			<id>https://www.theverge.com/?p=1041460</id>
+			<updated>2026-11-24T18:03:54-05:00</updated>
+			<published>2026-11-25T13:00:00-05:00</published>
+			<category scheme="https://www.theverge.com" term="Black Friday" /><category scheme="https://www.theverge.com" term="Cyber Monday" /><category scheme="https://www.theverge.com" term="Deals" /><category scheme="https://www.theverge.com" term="Gadgets" /><category scheme="https://www.theverge.com" term="Verge Shopping" />
+							<summary type="html"><![CDATA[Unlike most smartphones, the Fairphone 6 Plus is designed for home repair, with easily replaceable parts that could help extend its lifespan well into the future. That makes its midrange price point easier to justify, especially now that it&#8217;s dropped to a new low of $552.49 (about $98 off) at Amazon as part of the [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="The Fairphone 6 Plus" data-caption="The Fairphone 6 Plus comes with 12 replaceable parts. | Photo: Dominic Preston / The Verge" data-portal-copyright="Photo: Dominic Preston / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/fairphone-6-plus-4.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+	The Fairphone 6 Plus comes with 12 replaceable parts. | Photo: Dominic Preston / The Verge	</figcaption>
+</figure>
+<p class="wp-block-paragraph">Unlike most smartphones, the <strong>Fairphone 6 Plus</strong> is designed for home repair, with easily replaceable parts that could help extend its lifespan well into the future. That makes its midrange price point easier to justify, especially now that it&#8217;s dropped to a new low of $552.49 (about $98 off) at <a href="https://www.amazon.com/dp/B0H9M1V2BK/">Amazon</a> as part of the retailer’s ongoing Black Friday sale.</p>
+<div class="product-block"><h3>Fairphone 6 Plus</h3>
+<figure class="product-image"><img loading="lazy" width="300" height="200" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268725_Fairphone_6_Plus_review_AJohnson_0002.jpg?w=300" class="attachment-medium size-medium" alt="Fairphone 6 Plus shown with two back plate options" /></figure>
+<h3>Where to Buy:</h3><ul><li><a href="https://www.amazon.com/dp/B0H9M62FV3/"> <strike>$649.99</strike> $552.49 at <strong>Amazon (black)</strong></a></li><li><a href="https://www.amazon.com/dp/B0H9M1V2BK/"> <strike>$649.99</strike> $552.49 at <strong>Amazon (green)</strong></a></li><li><a href="https://www.amazon.com/dp/B0H9M8M79X/"> <strike>$649.99</strike> $552.49 at <strong>Amazon (blue)</strong></a></li></ul></div>
+<p class="wp-block-paragraph">The 6.3-inch Fairphone 6 Plus features 12 user-replaceable parts, including the battery, screen, USB-C port, and cameras, all of which you can swap out with the included screwdriver. Replacement parts are relatively affordable, too; a new battery costs $39.99, which helps offset its middling battery life and lack of wireless charging. It also comes with a five-year warranty and up to six Android OS upgrades, making it a good option if you want a phone you can keep using for years.</p>
+
+
+
+
+
+<p class="wp-block-paragraph">Although repairability is its marquee feature, the 6 Plus is also a solid midrange Android device. Fairphone prioritizes <a href="https://www.fairphone.com/hub/en/impact/fair-materials/">ethically sourced materials</a>, making it a strong choice for environmentally conscious buyers who don’t want to sacrifice performance. Its Snapdragon 7s Gen 4 processor handles everyday tasks well, and its cameras take decent photos, though they’re not quite on par with those of pricier phones.</p>
+
+<p class="wp-block-paragraph">What’s more, it offers a clean, bloatware-free Android experience and modular back panels, which you can swap for optional accessories like a card holder or crossbody strap. Our own Allison Johnson particularly liked the phone’s dedicated switch for turning on customizable focus modes called Moments, which can simplify your homescreen and limit access to distracting apps — something we could all use a little less of.</p>
+
+<h5 class="wp-block-heading"><a href="https://www.theverge.com/tech/990436/fairphone-6-plus-review">Read our full Fairphone 6 Plus review</a>.</h5>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Victoria Song</name>
+			</author>
+			
+			<title type="html"><![CDATA[The loneliest peptide party in New York]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/column/1041761/optimizer-peptide-parties-afterglow" />
+			<id>https://www.theverge.com/?p=1041761</id>
+			<updated>2026-11-25T07:37:55-05:00</updated>
+			<published>2026-11-25T13:00:00-05:00</published>
+			<category scheme="https://www.theverge.com" term="Column" /><category scheme="https://www.theverge.com" term="Health" /><category scheme="https://www.theverge.com" term="Optimizer" /><category scheme="https://www.theverge.com" term="Science" />
+							<summary type="html"><![CDATA[This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for Optimizer here. On a rainy fall evening, an experimental art venue in Chelsea Market had a small line out the door. There [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Sparse room with a column in the middle and projections on the wall. In the background, someone is posing, while another man draped in a ghost sheet stands to the side. A few other people sit on bean bag chairs." data-caption="" data-portal-copyright="" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268815_Peptide_Party_JCalifano_0019.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph"><em>This is</em> <a href="https://www.theverge.com/optimizer-newsletter" target="_blank" rel="noopener">Optimizer</a><em>, a weekly newsletter sent from</em> Verge <em>senior reviewer</em> <a href="https://www.theverge.com/authors/victoria-song" target="_blank" rel="noopener"><em>Victoria Song</em></a> <em>that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for</em> Optimizer <em><a href="https://www.theverge.com/newsletters" target="_blank" rel="noopener">here</a>.</em></p>
+<p class="has-drop-cap wp-block-paragraph">On a rainy fall evening, an experimental art venue in Chelsea Market had a small line out the door. There are always lines in New York City. Viral food trends, gallery exhibitions, pop-ups, and parties. The folks in line looked like your average joe, ready for a Friday night on the town. You wouldn't look twice - except, perhaps, for a man with a wizard beard and a laser sword strapped to his back.</p>
+<p class="wp-block-paragraph">Inside, the man with a laser  …</p>
+<p><a href="https://www.theverge.com/column/1041761/optimizer-peptide-parties-afterglow">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+	</feed>

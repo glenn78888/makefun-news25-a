@@ -1,0 +1,624 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:media="http://search.yahoo.com/mrss/"
+        xmlns:jto="http://www.japantimes.co.jp/rss/1.0/jto">
+        
+    <channel>
+        <title>Latest articles - The Japan Times</title>
+	<link>https://www.japantimes.co.jp/</link>
+	<atom:link href="https://www.japantimes.co.jp/feed/" rel="self" type="application/rss+xml" />
+	<description>News on Japan, Business News, Opinion, Sports, Entertainment and More</description>
+	<category>Newspaper</category>
+	<language>en-US</language>
+	<sy:updatePeriod>hourly</sy:updatePeriod>
+	<sy:updateFrequency>1</sy:updateFrequency>
+	<pubDate>Thu, 26 Nov 2026 19:29:10 +0900</pubDate>
+	<lastBuildDate>Thu, 26 Nov 2026 19:29:10 +0900</lastBuildDate>
+	<managingEditor>webmaster@japantimes.co.jp (Web Master)</managingEditor>
+        
+        <item>
+            <title><![CDATA[ Starbucks Korea sees profit return after ‘Tank Day’ backlash ]]></title>
+            <link>https://www.japantimes.co.jp/business/2026/11/26/companies/starbucks-south-korea-profit/</link>
+            <category>BUSINESS</category>
+            <pubDate>Thu, 26 Nov 2026 18:29:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Bloomberg ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ Starbucks, South Korea, Asia, East Asia ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649592/</guid>
+            <description><![CDATA[The campaign coincided with the anniversary of a 1980 pro-democracy uprising that saw troops deployed and tanks used to crush protests. ]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576205.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576205.jpg" medium="image">
+                <media:credit><![CDATA[REUTERS]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ U.S. chip curbs and distillation crackdown to impact Chinese AI model progress ]]></title>
+            <link>https://www.japantimes.co.jp/business/2026/11/26/companies/china-ai-development-hurdles/</link>
+            <category>BUSINESS</category>
+            <pubDate>Thu, 26 Nov 2026 18:21:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Reuters ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ AI, tech, China, U.S., chipmakers, Moonshot, Z.AI ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649591/</guid>
+            <description><![CDATA[American firms have made efforts to prevent use of their models to train others, while Washington has set out new rules for access to computing power.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576203.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576203.JPG" medium="image">
+                <media:credit><![CDATA[REUTERS]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Hawkish Bank of Japan member seeks quick rate hikes on inflation ]]></title>
+            <link>https://www.japantimes.co.jp/business/2026/11/26/economy/boj-member-rate-hikes/</link>
+            <category>BUSINESS</category>
+            <pubDate>Thu, 26 Nov 2026 18:16:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Bloomberg ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ BOJ, japanese economy, inflation ]]></jto:tag>
+                
+            <jto:author>Toru Fujioka</jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649593/</guid>
+            <description><![CDATA["I believe that the bank needs to bring the policy rate to the neutral level soon," Naoki Tamura said in a speech to local business leaders.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576206.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576206.JPG" medium="image">
+                <media:credit><![CDATA[REUTERS]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Australia set to pass law for LNG exporters to reserve more gas for domestic use ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/australia-lng-exporters-curb/</link>
+            <category>ASIA PACIFIC</category>
+            <pubDate>Thu, 26 Nov 2026 17:49:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Reuters ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ LNG, energy, Australia ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649589/</guid>
+            <description><![CDATA[The world's second-largest LNG supplier since the Iran war, Australia exports far more gas than it consumes domestically.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576204.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576204.jpg" medium="image">
+                <media:credit><![CDATA[REUTERS]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ At the Japan Prize, screenings are just the beginning of the conversation ]]></title>
+            <link>https://www.japantimes.co.jp/culture/2026/11/26/film/japan-prize-2026-nhk/</link>
+            <category>CULTURE</category>
+            <pubDate>Thu, 26 Nov 2026 16:58:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Staff writer ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ japan prize, nhk, taiwan, awards, short film, animation, education ]]></jto:tag>
+                
+            <jto:author>Alyssa I. Smith</jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649590/</guid>
+            <description><![CDATA[From animated preschool series to hard-hitting documentaries, the event celebrates educational content and the conversation it inspires.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/575994.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/575994.jpg" medium="image">
+                <media:credit><![CDATA[COURTESY OF NHK]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ ANA sets up pilot training firm ahead of expected rise in retirements ]]></title>
+            <link>https://www.japantimes.co.jp/business/2026/11/26/companies/ana-pilot-training-firm/</link>
+            <category>BUSINESS</category>
+            <pubDate>Thu, 26 Nov 2026 16:56:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Jiji ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ ANA, airlines, aviation ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649586/</guid>
+            <description><![CDATA[A large number of pilots hired during Japan's economic bubble of the late 1980s and early 1990s are expected to retire starting around 2030.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576191.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576191.jpg" medium="image">
+                <media:credit><![CDATA[JIJI]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Opposition parties submit censure motion against education minister to Senate ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/japan/politics/censure-motion-submission/</link>
+            <category>JAPAN</category>
+            <pubDate>Thu, 26 Nov 2026 16:42:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ STAFF WRITER ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ YOSHIHIRO SEKI, LDP, NIPPON ISHIN NO KAI, CDP, KOMEITO, SANSEITO, DPP, JCP, DIET ]]></jto:tag>
+                
+            <jto:author>Eric Johnston</jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649587/</guid>
+            <description><![CDATA[Yoshihiro Seki will not be required to resign should the censure pass.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576197.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576197.jpg" medium="image">
+                <media:credit><![CDATA[JIJI]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Man, 70, stabbed to death at Fukuoka bicycle parking lot ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/japan/crime-legal/fukuoka-bicycle-parking-lot-stabbing/</link>
+            <category>JAPAN</category>
+            <pubDate>Thu, 26 Nov 2026 16:03:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Jiji ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ Fukuoka, stabbings ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649588/</guid>
+            <description><![CDATA[Security camera footage showed the suspect running away inside a nearby shopping mall, and a knife was found near the scene.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576192.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576192.jpg" medium="image">
+                <media:credit><![CDATA[JIJI]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ North Korea’s Kim makes rare show of progress with nuclear program ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/north-korea-kim-tactical-nukes-us-japan/</link>
+            <category>ASIA PACIFIC</category>
+            <pubDate>Thu, 26 Nov 2026 15:50:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ STAFF WRITER ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ nuclear weapons, North Korea, Kim Jong Un, defense, U.S., U.S. military, Indo-Pacific, South Korea, Donald Trump ]]></jto:tag>
+                
+            <jto:author>Jesse Johnson</jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649585/</guid>
+            <description><![CDATA[Kim urged the deployment of tactical nuclear weapons for a variety of missions and domains amid growing threats from the U.S. and its allies.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576190.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576190.jpg" medium="image">
+                <media:credit><![CDATA[KCNA / KNS / VIA AFP-JIJI]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Pep Guardiola says next coaching job will be with national team ]]></title>
+            <link>https://www.japantimes.co.jp/sports/2026/11/26/soccer/pep-guardiola-italy-break/</link>
+            <category>SOCCER</category>
+            <pubDate>Thu, 26 Nov 2026 14:56:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Reuters ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ Pep Guardiola, Manchester City, Italy ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649583/</guid>
+            <description><![CDATA[Guardiola held talks with the Italian Football Federation but said the offer arrived when he felt it was the right time to take a break from management.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576178.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576178.jpg" medium="image">
+                <media:credit><![CDATA[REUTERS]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Myanmar won’t comply with ‘inappropriate’ parts of genocide ruling, leader says ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/politics/myanmar-comply-genocide-ruling/</link>
+            <category>ASIA PACIFIC</category>
+            <pubDate>Thu, 26 Nov 2026 14:47:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ AFP-Jiji ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ ICJ, MYanmar, southeast asia, Min Aung Hlaing, genocide, rohingya, refugees ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649581/</guid>
+            <description><![CDATA[The International Court of Justice last week laid out evidence of Myanmar's atrocities against the mostly Muslim Rohingya during a 2017 crackdown.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576153.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576153.jpg" medium="image">
+                <media:credit><![CDATA[AFP-JIJI]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Japan protests new U.S. tariff rate and allegation of excess capacity ]]></title>
+            <link>https://www.japantimes.co.jp/business/2026/11/26/economy/japan-protests-trump-new-tariff/</link>
+            <category>BUSINESS</category>
+            <pubDate>Thu, 26 Nov 2026 14:28:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Bloomberg ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ U.S.-Japan relations, Donald Trump, tariffs, Minoru Kihara ]]></jto:tag>
+                
+            <jto:author>Yoshiaki Nohara</jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649579/</guid>
+            <description><![CDATA[The U.S. announced plans to impose a 15% levy on imports from Japan in response to alleged excess manufacturing capacity.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576158.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576158.jpg" medium="image">
+                <media:credit><![CDATA[JIJI]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Trump and NATO chief urge Russia to avoid actions that widen Ukraine war ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/world/politics/trump-nato-chief-russia-ukraine-war/</link>
+            <category>WORLD</category>
+            <pubDate>Thu, 26 Nov 2026 14:24:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Reuters ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ Ukraine, Russia, Russia-Ukraine war, Vladimir Putin, Volodymyr Zelenskyy, NATO, Mark Rutte, U.S., Donald Trump ]]></jto:tag>
+                
+            <jto:author>Kanishka Singh</jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649578/</guid>
+            <description><![CDATA[The message comes after the U.S. leader met Russian President Vladimir Putin last week in Asia, referring to him as a "friend."]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576152.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576152.JPG" medium="image">
+                <media:credit><![CDATA[REUTERS]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Two-time champion Jannik Sinner out of Australian Open after knee surgery ]]></title>
+            <link>https://www.japantimes.co.jp/sports/2026/11/26/tennis/sinner-out-australian-open/</link>
+            <category>TENNIS</category>
+            <pubDate>Thu, 26 Nov 2026 14:22:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ AFP-Jiji ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ Jannik Sinner, Australian Open ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649582/</guid>
+            <description><![CDATA[Sinner has not played a match since winning Wimbledon for the second time in July, with his appearance at Melbourne Park always in doubt.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576177.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576177.jpg" medium="image">
+                <media:credit><![CDATA[REUTERS]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Osaka governments approve draft document on design for proposed metropolis ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/japan/society/osaka-metropolis-draft-design-approve/</link>
+            <category>JAPAN</category>
+            <pubDate>Thu, 26 Nov 2026 14:05:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Jiji ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ Osaka, cities, Hirofumi Yoshimura ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649584/</guid>
+            <description><![CDATA[The draft calls for reorganizing the city of Osaka into four special wards, like Tokyo's 23 wards, on Jan. 1, 2031.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576155.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576155.jpg" medium="image">
+                <media:credit><![CDATA[BLOOMBERG]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Wife of Hokkaido Shimbun journalist detained in Russia pleads for his return ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/japan/yuki-imai-wife-letter/</link>
+            <category>JAPAN</category>
+            <pubDate>Thu, 26 Nov 2026 14:04:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ STAFF WRITER ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ Russia, Russia-Japan relations, Yuki Imai, Hokkaido, Hokkaido Shimbun ]]></jto:tag>
+                
+            <jto:author>Eric Johnston</jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649576/</guid>
+            <description><![CDATA["Please return this precious papa to his little daughter," Nozomi Imai wrote in letters that were handwritten in Japanese, Russian and English.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576006.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576006.jpg" medium="image">
+                <media:credit><![CDATA[COURTESY OF NOZOMI IMAI]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ U.S. officials divided over China spying allegations after Jensen Huang’s return ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/world/politics/us-officials-chinese-spying-huang/</link>
+            <category>WORLD</category>
+            <pubDate>Thu, 26 Nov 2026 13:44:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Reuters ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ U.S., tech, Jensen Huang, Nvidia, semiconductors, chipmakers, AI, China, espionage, singapore, alice huang ]]></jto:tag>
+                
+            <jto:author>Erin Banco</jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649580/</guid>
+            <description><![CDATA[A central question remains unanswered: Was the woman Huang was having an affair with a Chinese spy?]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576151.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576151.JPG" medium="image">
+                <media:credit><![CDATA[REUTERS]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Sources corroborate Aaron Rodgers’ accusations against Steelers coach Mike McCarthy ]]></title>
+            <link>https://www.japantimes.co.jp/sports/2026/11/26/more-sports/sources-backs-aaron-rodgers-claims/</link>
+            <category>MORE SPORTS</category>
+            <pubDate>Thu, 26 Nov 2026 12:43:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Reuters ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ Pittsburgh Steelers, Aaron Rodgers, Mike McCarthy ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649577/</guid>
+            <description><![CDATA["It's all true," one source told ESPN.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576141.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576141.jpg" medium="image">
+                <media:credit><![CDATA[IMAGN IMAGES / VIA REUTERS]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ African insurgents take war to the skies with off-the-shelf drones ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/world/africa-insurgents-war-drones/</link>
+            <category>WORLD</category>
+            <pubDate>Thu, 26 Nov 2026 12:39:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Reuters ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ drones, ukraine, africa, terrorism, mali, ethiopia, sudan, russia ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649574/</guid>
+            <description><![CDATA[Armed with drones, insurgents in Mali and beyond have robbed government forces of the air superiority they once commanded.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576084.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576084.JPG" medium="image">
+                <media:credit><![CDATA[REUTERS]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Trump’s newest order curtailing birthright citizenship is blocked by second judge ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/world/trump-birthright-citizenship-judge-block/</link>
+            <category>WORLD</category>
+            <pubDate>Thu, 26 Nov 2026 12:21:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Reuters ]]></jto:credit>
+                                
+            <jto:author>Nate Raymond</jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649572/</guid>
+            <description><![CDATA[The U.S. president had signed the executive order after the U.S. Supreme Court rejected his initial effort to impose restrictions.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576081.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576081.JPG" medium="image">
+                <media:credit><![CDATA[REUTERS]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Japan may designate secondary capitals in fall 2027, sources say ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/japan/society/secondary-capitals-designation/</link>
+            <category>JAPAN</category>
+            <pubDate>Thu, 26 Nov 2026 12:13:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Jiji ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ Hokkaido, Aichi, Osaka, Fukuoka, cities ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649575/</guid>
+            <description><![CDATA[The government is expected to start accepting applications from June next year, aiming to launch the secondary capital system in spring 2028.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576101.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576101.jpg" medium="image">
+                <media:credit><![CDATA[BLOOMBERG]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ MLB sues players’ union to block possibility of antitrust suit ]]></title>
+            <link>https://www.japantimes.co.jp/sports/2026/11/26/baseball/mlb/mlb-sues-players-union/</link>
+            <category>BASEBALL</category>
+            <pubDate>Thu, 26 Nov 2026 12:03:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Reuters ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ MLB, MLBPA ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649573/</guid>
+            <description><![CDATA[The legal maneuver comes as negotiations for a new CBA remain deadlocked. Club owners are pushing for a salary cap, and the union is strongly opposed to the proposal.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576110.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576110.jpg" medium="image">
+                <media:credit><![CDATA[USA TODAY / VIA REUTERS]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Japan to extend tax break for inherited home sales by four years ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/japan/japan-inherited-home-sale-tax-break/</link>
+            <category>JAPAN</category>
+            <pubDate>Thu, 26 Nov 2026 12:03:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Jiji ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ taxes, housing, LDP ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649559/</guid>
+            <description><![CDATA[The envisaged extension is aimed at boosting the supply of homes amid soaring housing prices while reducing the number of vacant homes.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576057.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576057.jpg" medium="image">
+                <media:credit><![CDATA[GETTY IMAGES]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Community cafeterias for kids in Japan hit record 13,800 ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/japan/society/children-cafeteria-record-high/</link>
+            <category>JAPAN</category>
+            <pubDate>Thu, 26 Nov 2026 11:57:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Jiji ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ food, poverty, social welfare, children, surveys ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649569/</guid>
+            <description><![CDATA[A survey found over 40% of the elementary school districts in the nation have at least one such cafeteria.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576082.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576082.jpg" medium="image">
+                <media:credit><![CDATA[BLOOMBERG]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Young Kumamoto officials use 2016 quake lessons in current relief efforts ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/japan/young-kumamoto-officials-quake-lessons/</link>
+            <category>JAPAN</category>
+            <pubDate>Thu, 26 Nov 2026 11:47:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Jiji ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ Kumamoto, earthquakes, 2026 Kumamoto quake, local government ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649568/</guid>
+            <description><![CDATA[Drawing on their own experiences as disaster survivors, they are determined to support people facing hardships similar to those they endured.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576071.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576071.jpg" medium="image">
+                <media:credit><![CDATA[JIJI]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ U.S. famine monitor to halt reporting as funding shortfall hits staff, sources say ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/world/politics/us-famine-monitor-funding-staff/</link>
+            <category>WORLD</category>
+            <pubDate>Thu, 26 Nov 2026 11:33:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ REUTERS ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ somalia, famine, u.s., Donald Trump, Famine Early Warning Systems Network ]]></jto:tag>
+                
+            <jto:author>Ammu KANNAMPILLY</jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649565/</guid>
+            <description><![CDATA[More than half the field workers at the Famine Early Warning Systems Network will lose their jobs by the end of the year.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576067.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576067.JPG" medium="image">
+                <media:credit><![CDATA[REUTERS]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ SpaceX wins U.S. government approval to launch space data centers ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/world/spacex-space-data-centers/</link>
+            <category>WORLD</category>
+            <pubDate>Thu, 26 Nov 2026 11:24:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Bloomberg ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ SpaceX, elon musk, satellites, data centers ]]></jto:tag>
+                
+            <jto:author>Sana Pashankar</jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649566/</guid>
+            <description><![CDATA[SpaceX's plans to launch as many as 1 million satellites have raised concerns from scientists and others in the space industry.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576080.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576080.jpg" medium="image">
+                <media:credit><![CDATA[BLOOMBERG]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Mauricio Pochettino still waiting for first win with United after Champions League draw ]]></title>
+            <link>https://www.japantimes.co.jp/sports/2026/11/26/soccer/manchester-united-lisbon-draw/</link>
+            <category>SOCCER</category>
+            <pubDate>Thu, 26 Nov 2026 11:16:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ AFP-Jiji ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ Manchester United, Sporting Lisbon, Champions League, Mauricio Pochettino, Luis Suarez, Bruno Fernandes ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649571/</guid>
+            <description><![CDATA[United is 19th in the Champions League and on course to reach the playoff round.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576083.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576083.jpg" medium="image">
+                <media:credit><![CDATA[AFP-JIJI]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Mizuho extends global banking push to India with Avendus deal ]]></title>
+            <link>https://www.japantimes.co.jp/business/2026/11/26/companies/mizuho-avendus-deal-banking-india/</link>
+            <category>BUSINESS</category>
+            <pubDate>Thu, 26 Nov 2026 11:06:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ Bloomberg ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ Mizuho, banks, Avendus, India, acquisitions ]]></jto:tag>
+                
+            <jto:author>Anto Antony</jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649563/</guid>
+            <description><![CDATA[Avendus' autonomy was key to the deal valued at as much as $510 million, allowing it to maintain its own brand and identity.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576060.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576060.jpg" medium="image">
+                <media:credit><![CDATA[BLOOMBERG]]></media:credit>
+            </media:content>
+        </item>
+    
+        <item>
+            <title><![CDATA[ Hong Kong remembers victims of housing complex fire that killed 168 people ]]></title>
+            <link>https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/society/hong-kong-fire-victims/</link>
+            <category>ASIA PACIFIC</category>
+            <pubDate>Thu, 26 Nov 2026 10:42:00 +0900</pubDate>
+                        
+            <jto:credit><![CDATA[ AFP-Jiji ]]></jto:credit>
+                        
+            <jto:tag><![CDATA[ Hong Kong, china ]]></jto:tag>
+                
+            <jto:author></jto:author>
+            <guid isPermaLink="false">https://www.japantimes.co.jp/article/649567/</guid>
+            <description><![CDATA[Authorities appear wary of commemorations taking on a political tone and plan no official memorial.]]></description>
+                
+            <media:thumbnail url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/thumbs/400x400/576063.jpg" />
+            <media:content url="https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576063.JPG" medium="image">
+                <media:credit><![CDATA[REUTERS]]></media:credit>
+            </media:content>
+        </item>
+
+    </channel>
+</rss>

@@ -1,0 +1,1231 @@
+0001 11-24T10:00 npr | The human cost of the electric vehicle boom is at the center of a lawsuit in Congo
+0002 11-24T10:00 npr | Meet Colombia&apos;s fuzzy &apos;water guardians&apos;
+0003 11-24T10:00 scmp-china | China’s carrier-based JL-15 fighter trainer to make public debut at Zhuhai air show
+0004 11-24T10:01 nyt-world | A U.N. Leader Focuses on the Deadly Problem of Road Safety
+0005 11-24T10:01 nyt-sci | Ancient Egyptian Cats Lived Squalid Lives Before Mummification
+0006 11-24T10:03 semafor | Huang’s reinstatement at Nvidia shows Lutnick is dug in
+0007 11-24T10:03 nyt-bus | More (and More) Black Friday Travel Deals
+0008 11-24T10:03 nyt-bus | Phone Reservations Are Back at Restaurants. Humans May Not Be Included.
+0009 11-24T10:03 semafor | Thune prepares to navigate the minority — and an unpredictable Trump
+0010 11-24T10:04 nyt-bus | Young New Yorkers Are Losing on Kalshi, City Council Says
+0011 11-24T10:05 semafor | More Americans back childhood vaccinations
+0012 11-24T10:10 rfi-en | France to establish 'strategic stockpiles' of critical minerals
+0013 11-24T10:24 sciencedaily | Ancient rocks from the Moon’s far side rewrite the Solar System’s violent past
+0014 11-24T10:31 euractiv | EU capitals seek to end deadlock over cleaner fuel-only cars
+0015 11-24T10:33 semafor | Huang’s return shows Vance’s influence as Rubio stays mum
+0016 11-24T10:49 semafor | DR Congo sets deadline for local mine ownership decree
+0017 11-24T10:59 dw-world | How cautious investors are struggling to avoid the AI bubble
+0018 11-24T10:59 euractiv | BUDGET BRIEF: Costa’s first stab (at a deal)
+0019 11-24T11:00 mit-tr | Data centers are getting their own natural gas power plants
+0020 11-24T11:04 bbc-sci | Delia Smith joins opponents of £1.2bn data centre
+0021 11-24T11:09 sciencedaily | 2,200-year-old Roman shipwreck reveals an ingenious waterproofing trick
+0022 11-24T11:21 rfi-en | Gisèle Pelicot to file legal complaint against publisher over nude photo use
+0023 11-24T11:22 semafor | We’re entering a Chinese world
+0024 11-24T11:25 guardian-intl | Do you enjoy playing board games as an adult? We’d like to hear from you
+0025 11-24T11:27 euractiv | Irish privacy regulator in talks with Meta over EU launch of Muse
+0026 11-24T11:30 globes | Embecta Announces Quarterly Cash Dividend
+0027 11-24T11:37 scmp-china | Shanghai Communist Party chief Chen Jining placed under investigation
+0028 11-24T11:44 euractiv | &#8216;This COP did not fail because of climate finance&#8217;
+0029 11-24T11:46 euractiv | Midterms: European Parliament infighting derails nature deregulation
+0030 11-24T11:51 el-pais | El colegio Decroly anuncia ahora su cierre y una inmobiliaria publicitó sus instalaciones por 16 millones de euros
+0031 11-24T11:55 bbc-health | 'Life is not infinite': Princess Catherine in new documentary
+0032 11-24T11:55 nyt-world | For China, Jensen Huang’s Return to Nvidia Is a Mixed Blessing
+0033 11-24T11:57 semafor | Oil prices near three-month low
+0034 11-24T11:59 semafor | Chinese authorities look to halt stock market sell-off
+0035 11-24T12:00 globes | Gaming and Leisure Properties, Inc. Declares Fourth Quarter 2026 Cash Dividend of $0.82 Per Share
+0036 11-24T12:00 globes | G-III Apparel Group Declares Quarterly Dividend
+0037 11-24T12:00 un-news | World News in Brief: Vaccine crisis in Yemen, aid for Ukraine, another UNRWA staffer killed
+0038 11-24T12:00 un-news | Decades of gains against AIDS could unravel as HIV funding dries up
+0039 11-24T12:00 un-news | ‘Far too much failure’: UN deputy chief’s final call to end violence against women
+0040 11-24T12:00 un-news | Security Council LIVE: Can conflict resolution keep pace as AI and drones reshape war?
+0041 11-24T12:00 un-news | DR Congo: Concern for trapped Ebola workers as violence against women and girls deepens
+0042 11-24T12:00 un-news | Colombia: Guterres urges renewed commitment to landmark peace deal
+0043 11-24T12:00 un-news | Five women killed every hour by partners or family members
+0044 11-24T12:00 scmp-china | Why did China choose a retired diplomat to welcome Sanae Takaichi to Apec?
+0045 11-24T12:00 semafor | The DRC reimposes cobalt export ban as prices drop
+0046 11-24T12:00 guardian-intl | I don’t have children. A stranger decided I was ruining my life
+0047 11-24T12:01 semafor | Russia reportedly to launch a nuclear weapon into space
+0048 11-24T12:03 euractiv | Hungary drops controversial supermarket margin caps
+0049 11-24T12:04 semafor | Jensen Huang’s Nvidia return shakes Washington
+0050 11-24T12:05 semafor | Asian stocks soar after Jensen Huang’s return as Nvidia CEO
+0051 11-24T12:12 npr | Jensen Huang returns to Nvidia. And, Rep. Gomez resigns amid alleged sexual misconduct
+0052 11-24T12:20 semafor | Saudi Arabia asks allies from America to Asia for help restocking missile defenses
+0053 11-24T12:34 nyt-world | Iranian Singer Receives 74 Lashes for Performing With No Hijab
+0054 11-24T12:38 euractiv | Farm ministers urge Ribera to loosen state aid rules
+0055 11-24T12:41 semafor | UAE launches AI assistant to track children’s learning
+0056 11-24T12:42 africanews | Haiti gang suppression force says it has killed multiple gang members
+0057 11-24T12:43 euractiv | EU capitals mull ‘made with Europe’ options for foreign automotive sector
+0058 11-24T12:44 guardian-intl | Have you downloaded Meta’s AI assistant Muse or do you plan to?
+0059 11-24T12:51 dw-world | Is North Korea holding back on sending Russia more troops?
+0060 11-24T12:54 scmp-china | Mathematicians of Asia unite: new union brings the continent’s brightest minds together
+0061 11-24T13:00 africanews | Madagascar seeks arrest warrants for former president Rajoelina and ex-premier
+0062 11-24T13:00 scmp-china | Chinese Texans hope Democratic wins will overturn Senate Bill 17 property restrictions
+0063 11-24T13:04 euractiv | INTERVIEW: How ready is Europe for wartime health emergencies?
+0064 11-24T13:06 euractiv | UK to brief defence chiefs on Russian sabotage threat
+0065 11-24T13:10 mit-tr | The Download: AI’s gas power boom and a consciousness reality check
+0066 11-24T13:12 nyt-world | Death Toll From Indonesia Factory Fire Rises to 26 With Dozens Unaccounted for
+0067 11-24T13:19 jpost | From fighting cancer to targeting aging: The science driving Dr. Sharon Shacham
+0068 11-24T13:21 africanews | In Abidjan, Africa wants to shape its own demographic future
+0069 11-24T13:39 semafor | Small traders reap the reward from buying Nvidia dip
+0070 11-24T13:46 semafor | Jensen Huang's Nvidia comeback leaves him unfireable and indebted to Trump
+0071 11-24T14:00 scmp-china | How Jensen Huang’s Nvidia return could deepen US rift over China chip curbs
+0072 11-24T14:00 guardian-intl | Caffeine has crept into everything. With all the buzz, are we at risk of too much of a high?
+0073 11-24T14:05 bbc-sport | Commanders fight back to claim late win against Bengals
+0074 11-24T14:05 rfi-en | Zambia formally indicts opposition leader on treason charges
+0075 11-24T14:10 nyt-bus | Top Aviation Officials Were Traveling When F.A.A.’s Nationwide Ground Stop Halted Flights
+0076 11-24T14:12 africanews | France: Chefs compete for the world egg mayonnaise championship
+0077 11-24T14:13 nyt-world | Murder Charge Reinstated for French Police Officer in Teen’s Shooting
+0078 11-24T14:14 africanews | Nvidia staff cheer Jensen Huang's return as CEO after spy scandal
+0079 11-24T14:17 nyt-bus | Trump Administration Imposes Sanctions on Megaspeed, Singaporean Firm at Center of Nvidia Scandal
+0080 11-24T14:24 npr | Who really owns the Albanian land Jared Kushner wants to turn into a 5-star resort?
+0081 11-24T14:33 euractiv | Germany, France warned against breaching EU fiscal rules
+0082 11-24T14:36 dw-world | Why Iran&apos;s medicine supply chain is failing
+0083 11-24T14:40 globes | WeTouch Technology Inc. Confirms December 4 Payment Date for Special Cash Dividend
+0084 11-24T14:42 nyt-world | China Investigates Chen Jining, Shanghai’s Party Leader, as Xi’s Purges Expand
+0085 11-24T14:49 dw-world | EU enlargement: Why do some EU member states use their vetoes to block the accession of certain candidate countries?
+0086 11-24T14:50 euractiv | Visegrád four seek fuel carbon price delay to 2030
+0087 11-24T14:52 rfi-en | Police officer to stand trial for murder over shooting of French teenager Nahel
+0088 11-24T15:00 euractiv | EU egg labelling should not stop at the shell [Promoted Content]
+0089 11-24T15:22 africanews | Senegal reinstated as AFCON winners after CAS rules against Morocco
+0090 11-24T15:32 semafor | A 'properly indignant' history of US elitism
+0091 11-24T15:40 nyt-bus | With Jensen Huang’s Return as C.E.O., Trump Effectively Overrode Nvidia’s Board
+0092 11-24T15:55 africanews | Colombia: At least 25 injured in bombing as armed violence resurges
+0093 11-24T16:18 dw-world | Ukraine&apos;s bid for NATO membership and more air defense remains controversial
+0094 11-24T16:25 guardian-intl | Nvidia staff: what do you think of Jensen Huang’s return as chief executive?
+0095 11-24T16:27 nyt-world | Radio Offers Russian Troops Classic Rock, Nostalgia — and Pleas to Surrender
+0096 11-24T16:31 nyt-world | Prince William and Kate’s Country Home Is Broken Into; 2 Men Arrested
+0097 11-24T16:32 africanews | DR Congo halts cobalt exports again amid drop in prices
+0098 11-24T16:33 semafor | Climate action doesn't need consensus
+0099 11-24T16:41 semafor | The outlook for the bipartisan reform bill darkens
+0100 11-24T16:42 semafor | The UK and EU link their carbon markets
+0101 11-24T16:47 bbc-sci | Mass badger cull ruled out by Welsh government after speculation
+0102 11-24T16:50 euractiv | MEPs seek €93bn boost for EU farm subsidies
+0103 11-24T17:00 euractiv | Which way, Weber Manfred?
+0104 11-24T17:08 semafor | USDA has no plans to probe death of hippo Fiona
+0105 11-24T17:08 thehindu | Yemen officials say strike on buses, trucks kills 26
+0106 11-24T17:14 thehindu | A Russian strike on Ukraine kills two, wounds 48 as Kyiv explains its attack in Libya
+0107 11-24T17:14 africanews | DRC president says mineral wealth must benefit its people
+0108 11-24T17:21 espn | MMA divisional rankings: Navajo Stirling punching his way toward top
+0109 11-24T17:24 africanews | Pix of the Day, 24th November, 2026 - Senegal has officially been reinstated as the 2025 Africa Cup of Nations
+0110 11-24T17:29 globes | QNB Corp. Declares Q4 2026 Dividend
+0111 11-24T17:30 africanews | Amnesty calls for probe into possible war crimes in Ethiopia's Tigray
+0112 11-24T17:31 nyt-sci | This Danish Man Was a Rare Witness to the Agricultural Revolution
+0113 11-24T17:34 arstechnica | Tidal announces ban on AI-generated music; 27 million tracks will be deleted
+0114 11-24T17:36 thehindu | Iran rules out talks with U.S. until its seven conditions are met
+0115 11-24T17:59 toi | Bezos’ ex-wife gave $62M landmark gift to meet 2030 goals of coastal communities
+0116 11-24T18:03 arstechnica | Kalshi makes “difficult decision” to halt Utah trading after losing court fights
+0117 11-24T18:06 nyt-bus | Pressure Builds at American Airlines as It Lags Delta and United
+0118 11-24T18:18 arstechnica | How brewers can protect beers from smoke-tainted hops
+0119 11-24T18:21 el-pais | El Gobierno exige a la Comunidad de Madrid que retire las instrucciones de “neutralidad ideológica” por señalar al profesorado y poner en riesgo derechos fundamentales
+0120 11-24T18:21 bbc-business,bbc-tech | Faisal Islam: Fears over the AI boom haven't gone away
+0121 11-24T18:24 globes | Vanguard Announces Cash Distributions for the Vanguard ETFs
+0122 11-24T18:24 globes | Vanguard annonce les distributions de bénéfices en espèces pour les FNB Vanguard
+0123 11-24T18:25 nyt-world | A Lion on the Loose Near Istanbul? Not So Fast.
+0124 11-24T18:30 arstechnica | Amazon discovers Falcon 9 and Ariane 6 can deliver when nobody else can
+0125 11-24T18:47 arstechnica | Amazon drone crashes on garage after delivering shampoo, draws FAA probe
+0126 11-24T19:03 bbc-health | Weak and immature management putting patients at risk at failing health board, review finds
+0127 11-24T19:06 africanews | Mauritania and European Union reach new fisheries agreement
+0128 11-24T19:18 nyt-world | Houthi Attack on Skyscraper in Saudi Capital Wounds 11, Officials Say
+0129 11-24T19:19 nyt-bus | From Chinese Factory Town to the Nvidia Scandal: The Rise of Alice Huang
+0130 11-24T19:29 nyt-bus | Putting Socially Conscious Investments in 401(k) Plans Could Get Harder
+0131 11-24T19:36 nyt-bus | How Huang’s Return Rewrote Corporate America’s Rules
+0132 11-24T19:54 nyt-bus,nyt-world | Trump’s Nvidia Push Shows Companies’ Importance in Global Economic War
+0133 11-24T19:58 euractiv | Magyar offers Ukraine aid but holds firm on EU budget dispute
+0134 11-24T20:00 arstechnica | Back-to-back measles deaths is our new reality; US tally now at 14
+0135 11-24T20:00 africanews | Tanzania fall to Brazil in Under-17 World Cup Group I
+0136 11-24T20:01 africanews | IMF approves $425 million economic and financial programme for Guinea
+0137 11-24T20:03 africanews | Cameroon crushed 4-0 by Mexico after second-half collapse
+0138 11-24T20:06 bbc-health | How can we better understand neurodiversity and diagnoses?
+0139 11-24T20:11 nyt-sci | Iowa’s Toxic Explosion
+0140 11-24T20:34 arstechnica | What&#039;s going on with the Riemann hypothesis?
+0141 11-24T20:36 scmp-china | Huawei guilty on 10 of 12 counts after months-long battle in US courtroom
+0142 11-24T20:44 semafor | Trump to double down on tariffs after midterms defeat
+0143 11-24T20:58 sciencedaily | A black hole the size of an atom could destroy an entire star
+0144 11-24T21:00 bbc-tech | Tech Life
+0145 11-24T21:12 nyt-bus,nyt-world | Stock Markets Slip as Nvidia and A.I. Stocks Erase Some of Monday’s Rally
+0146 11-24T21:13 nyt-world | ‘Saturday Night Live’ Is Coming to France
+0147 11-24T21:14 nasa | NASA+ Content Coming to Big Screen at Greenbelt, Maryland Cinema
+0148 11-24T21:26 africanews | Cameroon separatist leader pleads not guilty at Norway war crimes trial
+0149 11-24T21:30 bbc-business | Business Daily
+0150 11-24T21:39 scmp-china | Brazil’s ‘Lithium Valley’ makes its play for BYD as three states fight over new EV plant
+0151 11-24T21:54 nyt-bus | Black Friday Deals Starting Earlier This Year? It’s Not Just in Your Head.
+0152 11-24T22:03 nyt-world | Pope Francis Diary Excerpts Published in New Book
+0153 11-24T22:07 bbc-world | Watch: Flock of turkeys chases woman on Massachusetts pavement
+0154 11-24T22:17 semafor | Anthropic shares plunge as AI trade wobbles
+0155 11-24T22:23 semafor | China investigates Politburo member as corruption purge deepens
+0156 11-24T22:27 techcrunch | Jensen Huang still thinks a succession plan creates unnecessary hierarchy
+0157 11-24T22:36 arstechnica | Microsoft&#039;s historic cloud outage exposed an engineering “fog of war”
+0158 11-24T22:36 thehindu | Malaysia to repatriate another 6,803 Myanmar nationals despite ICJ genocide ruling
+0159 11-24T22:50 arstechnica | Half of NASA&#039;s aging Mars fleet knocked offline by technical issues
+0160 11-24T22:55 thehindu | Chinese tech giant Huawei is guilty of conspiracy to steal trade secrets, U.S. jury finds
+0161 11-24T22:56 nyt-bus | 25 Years of DealBook Moments
+0162 11-24T22:56 thehindu | Israel’s Eisenkot clinches first coalition agreement in bid to form government
+0163 11-24T22:57 nyt-bus | DealBook Summit 2026: Groundbreakers Tell What Is On Their Minds
+0164 11-24T22:59 nyt-bus | DealBook Summit 2026: Rein in A.I., but Don’t Pause It
+0165 11-24T23:00 nyt-bus | DealBook Summit 2026: After the Upheaval From the Midterm Elections, Who Has the Edge in 2028?
+0166 11-24T23:01 nyt-bus | DealBook Summit 2026: Help Wanted to Succeed in an A.I. World
+0167 11-24T23:03 nyt-bus | DealBook Summit 2026: The Cost of Being Pragmatic in a Chaotic World
+0168 11-24T23:06 nyt-bus | ‘Carthage Resident Al Gore’ Buys His Hometown Tennessee Newspaper
+0169 11-24T23:27 nyt-bus | Blanche Downplays Questions Over Nvidia as Investigators Examine Company’s Customers
+0170 11-24T23:31 sciencedaily | New nose drops restore youthful memory and fight Alzheimer’s in aging mice
+0171 11-24T23:38 bbc-health | Third of young Brits have never had sex, but many are sexting and watching porn
+0172 11-24T23:47 guardian-intl | Why is France fighting Vanuatu over two uninhabited islands in the Pacific?
+0173 11-25T00:10 techcrunch | Trump reportedly says pardoning Jensen Huang is &#8216;an option&#8217;
+0174 11-25T00:12 techcrunch | Yale&#8217;s Sonnenfeld: Nvidia is a &#8216;detriment&#8217; to US industrial might — not a champion
+0175 11-25T00:18 thehindu | Radar issue delaying flights at Chicago O’Hare airport
+0176 11-25T00:26 scmp-china | Shenzhou-24: Chinese astronauts greet first foreign crew member with historic handshake
+0177 11-25T00:34 bbc-business,bbc-tech | Why tiny cars are taking off across Europe
+0178 11-25T00:42 nyt-world | Trump Administration Pauses Joint Operations With Ecuador
+0179 11-25T01:00 scmp-china | China enlists builders of world’s highest bridge to repair runways in wartime
+0180 11-25T01:02 bbc-sci,bbc-sci | The rising cost of putting food on the table in India
+0181 11-25T01:03 bbc-business | Trump's rescue of Nvidia's Huang brings political risks
+0182 11-25T01:03 bbc-sci | Will there be a white Christmas this year?
+0183 11-25T01:03 thehindu | Daily Quiz: On Portuguese military campaigns and personalities
+0184 11-25T01:23 semafor | Saudi crown prince will come to US for G20 summit
+0185 11-25T01:24 nyt-bus | DealBook Summit 2026: It’s Time to Fix Health Care
+0186 11-25T01:30 scmp-china | 2 warlords and a peace-seeker in Shenzhen
+0187 11-25T01:35 sciencedaily | Einstein’s 120-year-old theory may be missing something big about the Big Bang
+0188 11-25T02:16 semafor | Pentagon eyes GM for drone production: WSJ
+0189 11-25T02:29 sciencedaily | Physicists just sent an unblockable message through a brick wall using gravity
+0190 11-25T02:55 nyt-world | Thomas Markle Indicted in US on Charges of Possession of Child Sexual Abuse Materials
+0191 11-25T03:00 euractiv | Alberto Núñez Feijóo: Spain’s anti-Sánchez in waiting
+0192 11-25T03:00 scmp-china | Soybean scientist ‘critical’ for China’s food security dies at 61 after illness
+0193 11-25T03:00 euractiv | MEPs back longer spectrum licences for telecoms operators
+0194 11-25T03:00 euractiv | EXCLUSIVE: EU budget set to shrink amid inflation surge
+0195 11-25T03:00 euractiv | What the Pacific region can teach Europe about managing alliances
+0196 11-25T03:00 euractiv | &#8216;Buy European&#8217; ambition collides with defence targets
+0197 11-25T03:00 euractiv | Funding questions linger over EU biotech ambitions
+0198 11-25T03:03 thehindu | Thomas Markle charged in U.S. on second count of possessing child sexual abuse material
+0199 11-25T03:16 thehindu | Israeli Defence Minister says Iran is developing chemical weapons
+0200 11-25T03:25 thehindu | Democrats clinch a historic House majority of at least 259 seats, the largest since 1990
+0201 11-25T03:28 bbc-world | Moment Chinese space mission lifts off with first Pakistan astronaut aboard
+0202 11-25T03:38 thehindu | Indonesian rescuers searching for possibly ‘dozens’ trapped in mine
+0203 11-25T03:44 bbc-business,bbc-tech | US attorney general dodges questions about Nvidia investigation
+0204 11-25T04:04 allafrica | Africa: COP31 - Is Article 6 Delivering Climate Finance?
+0205 11-25T04:05 thehindu | Yemen's Houthis threaten to target Jeddah and other Saudi Red Sea ports
+0206 11-25T04:15 thehindu | Solomon Islands names Australia as its primary security partner in a new treaty that excludes China
+0207 11-25T04:17 thehindu | Bangladesh garment workers win 36% wage rise
+0208 11-25T04:28 thehindu | Huawei says U.S. conviction 'without legal or factual merit'
+0209 11-25T04:30 el-pais | ‘Sbrisolona’, la tarta lombarda ‘desmigada’ de almendras y avellanas
+0210 11-25T04:30 el-pais | Comparador de los programas electorales para las elecciones generales del 29-N
+0211 11-25T04:30 el-pais | Tara Davis-Woodhall, medallista olímpica: “Hay gente a la que no le parece ‘sexy’ tener músculos, pero no podría hacer lo que hago sin estas formas”
+0212 11-25T04:30 el-pais | Robert Macfarlane, escritor: “Los magnates tecnológicos sueñan con un planeta B”
+0213 11-25T04:30 el-pais | El declive del azafrán de La Mancha: un cultivo “romántico” que mengua cada año
+0214 11-25T04:30 el-pais | El secreto de la wolbachia, la bacteria que convierte a los insectos macho en hembras
+0215 11-25T04:30 el-pais | “¿Y si todo ha sido un sueño?“: la visibilidad de las mujeres en la cultura se estanca
+0216 11-25T04:30 el-pais | David Fincher, cineasta: “El debate de la IA esconde una guerra de culturas, no tiene nada que ver con las películas”
+0217 11-25T04:30 el-pais | Movimiento Viernes Rojo, la lucha de las mujeres de Camerún contra los feminicidios: “Mi marido me perseguía con un machete”
+0218 11-25T04:30 el-pais | Nirosta Steel, de conductor de Uber a estrella musical con 69: “Pensé que esto me pasaría cuando era joven, pero no pasó”
+0219 11-25T04:42 thehindu | Three Fort Hood shooting survivors lose final appeal to witness Nidal Hasan’s execution
+0220 11-25T04:42 thehindu | Trump awards Rudy Giuliani the Medal of Freedom
+0221 11-25T04:45 el-pais | Múltiples investigaciones, rebelión interna y financiación circular: los riesgos del regreso de Huang a Nvidia
+0222 11-25T04:46 bbc-sci | China's Shenzhou-24 carries Pakistan's first astronaut into space
+0223 11-25T04:51 thehindu | Former members say EPG report was ‘highly positive’ for India-Nepal ties
+0224 11-25T05:00 nasa | Georgia’s Pecan Belt
+0225 11-25T05:00 guardian-intl | ‘I was physically beating myself up before a take’: Rory Culkin on anxiety, fatherhood and his famous brothers
+0226 11-25T05:00 guardian-intl | ‘Working with Kanye West? Talk about intractable egos!’ Caroline Shaw: the Pulitzer-winning composer everyone wants to work with
+0227 11-25T05:00 euractiv | Supermarkets fear power shift under new EU food rules
+0228 11-25T05:01 nyt-world | Hungary Threw Open Its Secret Police Files. Let the Finger Pointing Begin.
+0229 11-25T05:02 thehindu | Crews search for six aboard a small plane that crashed into the Gulf of Mexico, Coast Guard says
+0230 11-25T05:05 nasa | APOD: 2026 November 25 – SPHEREx Seeing Through Dust
+0231 11-25T05:19 thehindu | China to launch Shenzhou-20 spaceflight on April 24
+0232 11-25T05:24 nyt-world | Solomon Islands Enters Security Treaty With Australia, in a Blow to China
+0233 11-25T05:41 thehindu | U.S. shelves proposals to use business deals with Russia to end Ukraine war, FT reports
+0234 11-25T05:43 thehindu | North Korea declares a Swiss diplomat persona non grata and orders him to leave
+0235 11-25T05:45 nyt-world | National Security vs. the Stock Market
+0236 11-25T06:00 guardian-intl | Ghost strikes: the new drone superpowers raining death from above
+0237 11-25T06:01 africanews | Morocco to challenge ruling reinstating Senegal as AFCON champions
+0238 11-25T06:08 bbc-health | Asian women 'never heard' on health, says director
+0239 11-25T06:08 euractiv | Gone with the Russian visas
+0240 11-25T06:11 thehindu | China launches crewed spaceship carrying first Pakistani astronaut to its space station
+0241 11-25T06:14 bbc-sci | Huge fly-tip grew undetected over several months
+0242 11-25T06:17 bbc-health | A question of trust in the NHS could be Swinney's most dangerous political moment
+0243 11-25T06:17 thehindu | India-Nepal joint military exercise begins in Rupandehi
+0244 11-25T06:22 bbc-sport | Are Man Utd this season's Tottenham?
+0245 11-25T06:23 euractiv | HARVEST: Animal welfare day
+0246 11-25T06:24 thehindu | U.S. CIA, ODNI suffer cybersecurity breach of some unclassified information, NYT reports
+0247 11-25T06:28 euractiv | FIRST AID: How much for Europe&#8217;s biotech ambitions?
+0248 11-25T06:31 euractiv | VOLTAGE: Which way, COP31?
+0249 11-25T06:36 euractiv | THE HACK: EU&#8217;s quantum grab
+0250 11-25T06:41 thehindu | Why are landmine casualties rising as the global ban comes under threat?
+0251 11-25T06:41 euractiv | FIREPOWER: Commission postpones defence package again
+0252 11-25T06:43 npr | Africa Cup title given back to Senegal after sports court rules against Morocco
+0253 11-25T06:44 africanews | South African court convicts Zimbabwean man of trying to join Russian war
+0254 11-25T07:00 guardian-intl | Secrets by Bob Woodward review – the world’s most famous reporter reveals all
+0255 11-25T07:03 rfi-en | France urged to put women's safety at heart of migration policies
+0256 11-25T07:11 scmp-china | China-Pakistan crewed space mission was a decade in the making: minister
+0257 11-25T07:14 thehindu | WHO chief calls on U.S. to lift oil blockade on Cuba, citing health impact
+0258 11-25T07:17 bbc-sport | Players in limbo after NZ netball league collapses
+0259 11-25T07:22 bbc-sport | How to unearth young stars, the Bayern Munich way
+0260 11-25T07:25 thehindu | At least two Indians among 11 injured in Houthi attack in Riyadh; New Delhi condemns strike
+0261 11-25T07:28 thehindu | Microsoft declares ‘Code Red’ after historic outage, internal memos show
+0262 11-25T07:34 jpost | US lawmakers press for answers on Israel's suspected nuclear weapons arsenal
+0263 11-25T07:36 nyt-world | Iraq’s Prime Minister Aims to Wrest More Power From Kurdistan Region
+0264 11-25T07:38 thehindu | Nvidia's Jensen Huang says he is in therapy as comeback rally fades
+0265 11-25T08:05 nyt-world | Colombia’s Leader Blames ‘Terrorist Attack’ for Power Outages
+0266 11-25T08:27 rfi-en | Women in France face financial hurdles to escaping domestic abuse, report finds
+0267 11-25T08:30 euractiv | Greek cardiologists call for long-term funding to deliver Safe Hearts ambitions [Partner Content]
+0268 11-25T08:45 euractiv | Replace animal testing, turn EU collaboration into action, says EPAA [Partner Content]
+0269 11-25T08:49 theconversation | Jumping at shadows? The new defence bill may give good reason to do so
+0270 11-25T08:54 jpost | Netanyahu trial judges suggest dropping Case 4000, reconsider Case 2000 as A-G attends hearing
+0271 11-25T08:55 nyt-world | Harry and Meghan’s Life as ‘Nonroyal Royals’ in the UK
+0272 11-25T09:00 cbc-world | Suspected North Korean computer programmers did contract work for B.C. government
+0273 11-25T09:00 euractiv | Europe&#8217;s Life Sciences Competitiveness Agenda &#8211; Innovation, investment and global leadership in a changing world
+0274 11-25T09:03 scmp-china | EU’s quantum sovereignty push shuts out China but welcomes US firms
+0275 11-25T09:13 euractiv | EU joins global fight for relevance in quantum race with new law
+0276 11-25T09:19 africanews | The house that fell on its head: Crazy sculptures trick the eye in Marrakesh
+0277 11-25T09:30 sciencedaily | What is a thought made of? Why human consciousness may be beyond AI’s reach
+0278 11-25T09:33 scmp-china | US-China trade war stuck in limbo as Trump nears new tariffs
+0279 11-25T09:42 el-pais | El profesor que enseña cocina tradicional a través de las recetas familiares de sus alumnos
+0280 11-25T09:43 semafor | Chinese manufacturers are making bigger bets on Africa
+0281 11-25T09:44 npr | China investigates Politburo member and Shanghai party chief Chen Jining
+0282 11-25T09:48 africanews | A day without news: Media outlets in CAR go dark to protest 'intimidation'
+0283 11-25T09:54 bbc-business | What will the energy cap changes mean for my bills?
+0284 11-25T09:56 theconversation | Voting rights for AI? The research behind an unsettling idea
+0285 11-25T09:56 bbc-business | Interest rate affect on Guernsey's housing market
+0286 11-25T10:00 mit-tr | AI is straining America’s open records systems
+0287 11-25T10:00 politico | Alex Bores on whether Congress can regulate AI before it’s too late
+0288 11-25T10:00 guardian-intl | ‘Half price!’ ‘Only two left!’ How to resist the bargains you just don’t need – this Black Friday and beyond
+0289 11-25T10:00 guardian-intl | Sali Hughes on beauty: lactonic scents will have you smelling like cream soda – in a good way
+0290 11-25T10:01 africanews | Ex-French president and wife to face trial in witness tampering case
+0291 11-25T10:02 nyt-bus | As Bob Iger Exits Disney for Good, an Unwelcome Biography Arrives
+0292 11-25T10:03 bbc-business,bbc-tech | Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang
+0293 11-25T10:03 nyt-bus | Trapped on the Tarmac: 3-Hour Flight Delays Spike Under Trump
+0294 11-25T10:03 nyt-bus | How to Use Your Apps With Fewer Taps
+0295 11-25T10:06 sciencedaily | Physicists trap antimatter in a breakthrough that could explain why the universe exists
+0296 11-25T10:09 thehindu | U.S. set to slap tariffs on China, EU and others after probe on excess industrial capacity: report
+0297 11-25T10:11 bbc-tech | EA adds AI-generated John Motson to FC 27 video game
+0298 11-25T10:11 semafor | Miller’s AI task force involvement still taking shape
+0299 11-25T10:13 semafor | Thanksgiving dinner costs spotlight persistent US inflation
+0300 11-25T10:21 el-pais | Aún queda el puente de diciembre: recomendaciones viajeras según tus gustos
+0301 11-25T10:25 euractiv | Commission failed to meet cage phase-out promise, says EU top court
+0302 11-25T10:26 bbc-sci | Why has China sent the first Pakistani astronaut to space?
+0303 11-25T10:33 semafor | Democratic test looms on US-Israel policy
+0304 11-25T10:35 dw-world | Fact check: Deepfakes and &apos;US abandons Taiwan&apos; claims spread ahead of vote
+0305 11-25T10:35 sciencedaily | A space telescope hunting for dark matter just discovered something unexpected
+0306 11-25T10:37 el-pais | Marcos Llorente desata la polémica por mostrar en redes a su hija comiendo caviar: de las críticas de Gabriel Rufián o Alberto Garzón a la respuesta del futbolista
+0307 11-25T10:42 bbc-business | Energy bills will soar - here's how you can ease the pain
+0308 11-25T10:45 politico | Moderates want a Medicare for All rebrand
+0309 11-25T10:45 politico | Republicans’ midterm reckoning comes for the RNC
+0310 11-25T10:45 rfi-en | Israel accused of preventing births in Gaza as Amnesty seeks genocide probe
+0311 11-25T10:45 euractiv | Virkkunen eyes €50 billion to kick start ‘sovereign tech equity fund’
+0312 11-25T10:47 el-pais | Recetas navideñas imprescindibles para endulzar las fiestas
+0313 11-25T10:51 scmp-china | China promises to help Thailand and Myanmar fight Mekong basin pollution
+0314 11-25T10:52 bbc-tech | Huawei found guilty of stealing US trade secrets but acquitted of racketeering
+0315 11-25T11:00 npr | Greetings from Mount Kilimanjaro, Africa&apos;s highest point in all its splendor
+0316 11-25T11:00 scmp-china | ‘I don’t know what world will be like’ when AI understands physics, Edward Witten says
+0317 11-25T11:00 guardian-intl | Our ‘Paris manifesto’ proposes how to deal with extreme wealth in the AI age
+0318 11-25T11:01 nyt-bus | Watch the Task Force Panel Discussions From the DealBook Summit
+0319 11-25T11:09 africanews | Zimbabwe court issues arrest warrant for Robert Mugabe’s son
+0320 11-25T11:26 euractiv | ‘Less is really less’, EU budget commissioner warns
+0321 11-25T11:27 semafor | Africa's clothing industry opportunity is bigger than AGOA
+0322 11-25T11:27 el-pais | ¿Merece la pena el Dyson Airwrap i.d.? Lo he probado y esta es mi experiencia con el moldeador más deseado (ahora con más de 150€ de descuento)
+0323 11-25T11:30 skysports | Sterling given suspended jail sentence for dangerous driving
+0324 11-25T11:32 semafor | Generation MBS has closed ranks
+0325 11-25T11:50 npr | Republican wants FBI and CIA answers before questioning Nvidia chief
+0326 11-25T11:53 guardian-intl | Reeling in the years: how Hollywood fell for its own vanishing glories
+0327 11-25T12:00 un-news | Türk warns of widening risk of atrocity crimes against Palestinians
+0328 11-25T12:00 un-news | Governments and experts gather in Nairobi to tackle the global housing crisis
+0329 11-25T12:00 un-news | Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’
+0330 11-25T12:00 un-news | Gisèle Pelicot’s son: ‘Not being violent is the bare minimum’
+0331 11-25T12:00 un-news | Somalia: Famine risk decreases in Baidoa – but millions still going hungry
+0332 11-25T12:00 un-news | Yemen war: Emergency aid chief calls for access to war-hit communities
+0333 11-25T12:00 scmp-china | As Taiwan’s local elections loom, voters want an end to ‘constant confrontation’
+0334 11-25T12:00 arstechnica | AI may soon change what it means to be a theoretical physicist
+0335 11-25T12:00 guardian-intl | ‘I said no thanks to the casting couch. But other actresses had problems’: Jane Alexander on 50 years of stardom
+0336 11-25T12:02 semafor | Analysts raise concerns over impending US chip glut
+0337 11-25T12:02 semafor | US court finds Chinese tech giant Huawei guilty of fraud
+0338 11-25T12:03 allafrica | Ghana: Ghana Protests to Iraq Over Assault On Ghanaian Domestic Worker
+0339 11-25T12:03 guardian-intl | Caitlin Moran on Radiohead, anxiety and the perfect baked potato
+0340 11-25T12:04 semafor | UN warns AIDS is on the rise following Western aid cuts
+0341 11-25T12:05 semafor | Asian stocks tank as US tariff reports spook investors
+0342 11-25T12:05 semafor | Solomon Islands drops China pact, turns to Australia
+0343 11-25T12:12 bbc-business | 'I only use the washing machine on a Sunday' - how we're keeping our energy bills down
+0344 11-25T12:13 semafor | Saudi Arabia can fund a ‘prolonged’ war, Finance Minister says
+0345 11-25T12:16 guardian-intl | Steal a chopper listening to Liszt! I love how Grand Theft Auto VI went crazy for classical
+0346 11-25T12:18 npr | Army to detonate tons of lead azide after delays. And, Abrego Garcia leaves U.S.
+0347 11-25T12:20 africanews | Iran warns of destructive response if key facilities are attacked
+0348 11-25T12:20 euractiv | Council loses patience with Parliament&#8217;s stance on child abuse law
+0349 11-25T12:28 euractiv | US pushes to kill shipping CO2 levy despite EU pressure
+0350 11-25T12:29 allafrica | Uganda: Uganda, Somalia Agree to Intensify Military Offensive Against Al-Shabaab
+0351 11-25T12:31 dw-world | In Afghanistan, no female doctor often means no treatment for women
+0352 11-25T12:34 euractiv | Bulk and tramp shipping seek fair EU carbon rules deal to stay competitive [Partner Content]
+0353 11-25T12:34 bbc-sport | Dottin out to 'free ball' after historic WBBL decision
+0354 11-25T12:35 el-pais | El salario medio mensual roza los 2.500 euros brutos, tras avanzar un 4,7% en 2025
+0355 11-25T12:38 semafor | Africa’s cashless revolution faces AI challenge
+0356 11-25T12:41 guardian-intl | Senegal regaining Afcon title is the right end to fiasco but issues do not stop there
+0357 11-25T12:42 el-pais | Un equipo de arqueólogos investiga el adoctrinamiento ideológico y militar de un campamento juvenil de la Falange
+0358 11-25T12:42 bbc-sport | Sterling - from England icon to suspended jail sentence
+0359 11-25T12:42 allafrica | Ethiopia: Ethiopia, Pakistan Agree to Deepen Defence and Aviation Cooperation
+0360 11-25T12:44 allafrica | Kenya: IEBC Denies Clearing Gachagua for 2027 Presidential Race
+0361 11-25T12:46 allafrica | Nigeria: Babachir Accuses Atiku of Seeking Subsidy Return to Loot Public Funds, Slams Adc Takeover
+0362 11-25T12:49 espn | How to take advantage when LeBron, Embiid or Brown sit
+0363 11-25T12:53 theconversation | Why are people listening to train journeys to fall asleep?
+0364 11-25T12:53 nyt-bus | Why the Nvidia Rally Fizzled
+0365 11-25T13:00 globes | LyondellBasell to address 2026 Goldman Sachs Industrials and Materials Conference
+0366 11-25T13:00 skysports | Khawaja &apos;hurt&apos; by &apos;personal attacks&apos; from Cummins in sandpaper denials
+0367 11-25T13:00 techcrunch | The questions Jensen Huang and Nvidia will still have to answer about Megaspeed
+0368 11-25T13:00 scmp-china | A new era of pragmatism? China and Britain look for ways to get along
+0369 11-25T13:00 guardian-intl | How datacentres are driving an illegal mining rush in the Amazon ‘more devastating than gold’
+0370 11-25T13:00 guardian-intl | The 4thWrite short story prize winner – a tale of teenage girlhood
+0371 11-25T13:00 guardian-intl | How to turn leftover porridge into brilliant cookies – recipe
+0372 11-25T13:04 el-pais | El Gobierno de Ayuso interpondrá un recurso de inconstitucionalidad contra el decreto de vivienda
+0373 11-25T13:05 globes | Standard BioTools Announces 1-for-35 Reverse Stock Split and Special Dividend of Contingent Value Rights in Connection with Proposed Merger with Treeline Biosciences
+0374 11-25T13:08 techcrunch | Flipkart CEO Kalyan Krishnamurthy to step down next week amid IPO uncertainty
+0375 11-25T13:08 euractiv | EPP and far right push through nature law deregulation
+0376 11-25T13:09 bbc-sport | Fury v Joshua fight to go ahead despite objections over 3am finish
+0377 11-25T13:09 allafrica | Nigeria: Fabricated Newspaper Front Page Falsely Claims Nigerian President Bola Tinubu Promised Petrol At N200 Per Litre If Re-Elected
+0378 11-25T13:09 allafrica | Kenya: What Does It Mean to Be 'On SHA'? a Guide to Kenya's New Health System
+0379 11-25T13:10 mit-tr | The Download: AI swamping open records, and firefighting for permafrost
+0380 11-25T13:11 euractiv | Enforce AI nudifier ban, MEPs warn
+0381 11-25T13:12 euractiv | ‘Putin escalates, EU cuts’: Kubilius warns over defence MFF reduction
+0382 11-25T13:13 semafor | Nigeria holds interest rate before January elections
+0383 11-25T13:15 africanews | China pushes back against US plans for new tariffs
+0384 11-25T13:17 dw-world | Why Indian nationals are still ending up in Russia&apos;s war on Ukraine
+0385 11-25T13:17 thehindu | UK police charge two men over a break-in at Prince William and Princess Catherine’s country home
+0386 11-25T13:19 semafor | MTN and Telkom talks draw South Africa union fire
+0387 11-25T13:21 semafor | Senegal restored as AFCON champions
+0388 11-25T13:23 thehindu | Bangladesh tightens border security ahead of Hasina's planned return; deploys 108 BGB platoons
+0389 11-25T13:26 semafor | South Africa baobab trees replanted after smuggling attempt
+0390 11-25T13:27 semafor | Anthropic stock tumble shows IPO gamesmanship
+0391 11-25T13:27 scmp-china | China calls on Netherlands to help safeguard industrial and supply chains
+0392 11-25T13:28 el-pais | Halle Berry reclama al juez que le devuelva la custodia compartida de su hijo con Olivier Martinez para que no se destruya su vínculo
+0393 11-25T13:29 bbc-sport | All Blacks great Beauden Barrett close to Bristol move
+0394 11-25T13:35 theconversation | Solving the Neet crisis may come with a price tag the government can’t afford
+0395 11-25T13:35 semafor | The dopamine hit in markets from Jensen Huang's comeback has already faded
+0396 11-25T13:36 semafor | Gaza group to air defund Israel ad during SNL
+0397 11-25T13:36 theconversation | Creatine is popular with bodybuilders – could it help older adults stay independent?
+0398 11-25T13:37 espn | Agit Kabayel, Andy Cruz and Kenshiro Teraji headline six-fight title weekend
+0399 11-25T13:37 theconversation | Why American consumers are still spending and powering the US economy – and why this could soon fizzle
+0400 11-25T13:37 theconversation | Why expect holiday traditions to stay the same, even as life continually changes?
+0401 11-25T13:38 theconversation | Immersive shopping has survived the demise of the metaverse – but its appeal depends on how it’s designed and who is using it
+0402 11-25T13:38 theconversation | Columbia is keeping its gates closed, raising the question of what universities owe their neighborhoods
+0403 11-25T13:38 theconversation | Alzheimer’s drug targets tau protein in promising clinical trial
+0404 11-25T13:38 theconversation | Georgians mark 2 years of pro-EU demonstrations – defying campaign to wear protesters down
+0405 11-25T13:39 theconversation | Sewing an infinity of phalluses – how Japanese artist Yayoi Kusama confronted the male-dominated art world by mocking it
+0406 11-25T13:39 nyt-world | Defending Aden, Yemen’s Holdout Against the Houthis
+0407 11-25T13:39 theconversation | Ancient Cahokia was transformed amid droughts and flooding – climate change is reshaping modern communities in similar ways
+0408 11-25T13:42 bbc-business | Energy bills to rise by 26% from January after gas prices surge
+0409 11-25T13:42 el-pais | Los dos hombres que entraron en la casa de campo del príncipe Guillermo y Kate Middleton robaron seis pares de gemelos y un reloj
+0410 11-25T13:45 rfi-en | French FM defends Ukraine's attacks on Russian ships in Libya
+0411 11-25T13:45 euractiv | Catalan separatist leader to return to Spain next month
+0412 11-25T13:48 allafrica | Africa: Push for Safer Surgery to Reduce Maternal Deaths
+0413 11-25T13:48 semafor | US proposes sweeping new tariffs on China, others
+0414 11-25T13:49 cbc-world | Libyan army says 2 officers were killed in Ukraine's attack on Russian warship
+0415 11-25T13:57 euractiv | US unveils proposed tariffs on major partners, including EU and China
+0416 11-25T13:59 nyt-world | How an Iranian Ally Gained the Upper Hand in Yemen’s War
+0417 11-25T14:00 globes | AI OKTO Announces Shareholder Election Results and Payment of Special Dividend
+0418 11-25T14:00 scmp-china | China embeds ‘loyal wingman’ drone simulations in fighter pilot training
+0419 11-25T14:00 guardian-intl | Indelible art: the punk tattoo artist preserving an ancient Thai tradition – in pictures
+0420 11-25T14:00 guardian-intl | The Fox review – talking animals are the least weird thing in this delightfully peculiar comedy
+0421 11-25T14:00 guardian-intl | ‘Nobody showed up but me’: will Friendsgiving survive gen Z?
+0422 11-25T14:01 nyt-bus | Luxury Water Is Luring Drinkers Who Have Lost Their Thirst for Alcohol
+0423 11-25T14:02 africanews | Memorial service honours late South African deputy president
+0424 11-25T14:03 scmp-china | US proposes new tariffs on China a week after Trump-Xi summit
+0425 11-25T14:04 el-pais | España concede más de la mitad de las ayudas a empresas en la UE por la crisis energética
+0426 11-25T14:07 theconversation | Climate adaptation: South African teams show why better solutions start with understanding local problems
+0427 11-25T14:08 theconversation | Tanzania’s herders don’t trust state vets: how scarce skills and neglect have led to risky antibiotic use
+0428 11-25T14:10 techcrunch | Amazon and Meta reportedly in talks to lift blockade on AI agent Muse
+0429 11-25T14:12 el-pais | El salario mínimo en Bangladés por fabricar la ropa de las grandes marcas aumenta a 124 euros pero no aplaca las protestas
+0430 11-25T14:14 theconversation | GTA 6: four surprising ways playing video games could benefit your health
+0431 11-25T14:14 npr | How American Thanksgiving took root -- and evolved -- in Liberia
+0432 11-25T14:15 euractiv | Parliament adopts pharma overhaul amid industry warnings
+0433 11-25T14:17 el-pais | Del ‘smartphone’ al hogar conectado, tecnología para aprovechar el Black Friday
+0434 11-25T14:17 euractiv | MEPs confirm opposition to ‘unlawful’ approval of Indian shipbreakers
+0435 11-25T14:18 theconversation | Myanmar genocide ruling presents China with a dilemma
+0436 11-25T14:20 techcrunch | Todoist confirms 6% of customers&#8217; details were stolen in data breach
+0437 11-25T14:24 theconversation | Black Friday: consumer behaviour expert on what’s really behind our need to chase bargains
+0438 11-25T14:24 africanews | Zimbabwe preacher Uebert Angel appears in court in handcuffs over assault allegations
+0439 11-25T14:29 arstechnica | A familiar Iranian hacking group has found a new way to cause chaos
+0440 11-25T14:30 theconversation | Nicotine-free vaping may still harm blood vessels – small MRI study
+0441 11-25T14:31 theconversation | Grand Theft Auto 6: how gaming technology is helping everyone from scientists to filmmakers
+0442 11-25T14:40 africanews | Nigeria's Borgu district grapples with aftermath of deadly communal attacks
+0443 11-25T14:41 bbc-sci | New York's annual Thanksgiving Parade threatened by approaching storm
+0444 11-25T14:45 nyt-bus,nyt-world | 6 Craft Retreats Offer Knitting, Pottery and More for All Skill Levels
+0445 11-25T14:46 bbc-world | Five Russian military jets hit in airfield strike, says Ukraine
+0446 11-25T14:52 euractiv | Slovenia presses Serbia for spy archives in Kos row
+0447 11-25T14:52 guardian-intl | World has six consecutive days 2C above preindustrial levels for first time
+0448 11-25T14:56 nasa | NASA’s Hubble Views Ocean of Stars in Groundwork for Roman
+0449 11-25T14:59 guardian-intl | Fishing in Goa before tourism made taxi-drivers of everyone: Karan Kapoor’s best photograph
+0450 11-25T15:00 euractiv | From steel to coffee: why Europe needs an integrated climate-trade strategy [Promoted Content]
+0451 11-25T15:00 cbc-world | Wall Street recovers most early losses as pullback in AI stocks eases
+0452 11-25T15:00 guardian-intl | The unexpected joy hiding in Grand Theft Auto VI’s chaos? A little routine
+0453 11-25T15:01 guardian-intl | Bill Bailey is an absolute master of musical mischief – this crowd hangs on every twang
+0454 11-25T15:05 thehindu | Execution of proclamation orders against Hafiz Saeed, five other 26/11 accused still awaited
+0455 11-25T15:07 guardian-intl | Batter out in wild dismissal as Brisbane bowler strikes at unattended stumps
+0456 11-25T15:07 theconversation | Eminem and Damien Hirst collaboration shows the relationship between art and music is alive and well
+0457 11-25T15:08 techcrunch | Allstate suffers multiday tech outage ahead of Thanksgiving
+0458 11-25T15:11 el-pais | Los sindicatos docentes rechazan la subida salarial “trampa” difundida por Ayuso en plena huelga educativa: “Es propaganda barata”
+0459 11-25T15:13 rfi-en | EU plans €50bn tech fund to compete with US and China in the quantum race
+0460 11-25T15:20 straitstimes | British PM Burnham defends influencer engagement after criticism of Downing Street videos
+0461 11-25T15:21 guardian-intl | Is grandma asking rude questions at the dinner table again? This Instagram account can help
+0462 11-25T15:28 dw-world | Nigeria&apos;s upcoming election marred by rising AI disinformation
+0463 11-25T15:34 africanews | UN warns funding cuts threaten decades of gains in fight against AIDS
+0464 11-25T15:35 theconversation | Recruiting new trustees for The Conversation UK
+0465 11-25T15:35 arstechnica | Lead azide detonation sends clouds over Iowa as questions of health risks swirl
+0466 11-25T15:35 rfi-en | Shredder-wielding Cannes mayor surges into French presidential race
+0467 11-25T15:36 guardian-intl | Saudi Arabia’s PIF looking to sell 25% of Newcastle through share issue
+0468 11-25T15:38 guardian-intl | Beatles attraction at 3 Savile Row approved – with ban on rooftop gigs
+0469 11-25T15:41 bbc-sci,bbc-sci | Canadian astronaut welcomes baby girl from space station
+0470 11-25T15:41 cbc-world | U.S. army says detonation of bomb chemicals in Iowa a success despite toxic plume concerns
+0471 11-25T15:49 theconversation | Canada’s December forecast: A ‘super’ El Niño and the polar vortex could mean a cold West and mild North
+0472 11-25T15:50 theconversation | What is Instagram poetry, and why are people arguing about who owns it?
+0473 11-25T15:52 euractiv | Can multilateralism be reinvigorated for the world’s complex crises? [Partner Content]
+0474 11-25T15:55 el-pais | El horror revelado de Ximena Santaolalla: “Fui abusada a diario durante nueve años por mi padrastro Francisco Aguirre”
+0475 11-25T15:58 globes | TowneBank Announces Quarterly Cash Dividend
+0476 11-25T15:58 nyt-bus | Trump Administration Unveils New Tariffs for China, EU and More, Citing Unfair Practices
+0477 11-25T16:00 globes | Brookfield Property Partners Declares Quarterly Dividends on Listed Preferred Units
+0478 11-25T16:00 skysports | Why do teams mark man-to-man? Watch Affengruber&apos;s masterclass against Haaland
+0479 11-25T16:00 nyt-sci | Bizarre Material May Herald the Future of Computer Chips
+0480 11-25T16:00 el-pais | Dos policías de Benidorm, condenados a prisión por “humillar y menospreciar” a una mujer trans
+0481 11-25T16:00 bbc-sport | Fisilau starts as England change five for All Blacks rematch
+0482 11-25T16:04 cbc-world | Israeli strike kills 2 senior Hamas officials
+0483 11-25T16:05 euractiv | Proposed Global Europe cuts put EU’s external partnerships under pressure [Partner Content]
+0484 11-25T16:08 semafor | Patent expiration cliffs spur drugmaker M&amp;A
+0485 11-25T16:11 semafor | Biden’s enduring win
+0486 11-25T16:12 espn | Facts vs. Feelings: The facts you need to feel right about your flex decisions
+0487 11-25T16:12 espn | The Playbook: Shadow Reports, lineup locks and projected scores for Week 12
+0488 11-25T16:13 bbc-health | NHS Grampian surgeon was ready to operate while recovering from medical procedure
+0489 11-25T16:18 theconversation | Is AI-assisted thinking devaluing business degrees?
+0490 11-25T16:18 nyt-bus | Martha Firestone Ford, Owner of Detroit Lions, Dies at 101
+0491 11-25T16:21 nasa | Eye of the Sahara
+0492 11-25T16:21 straitstimes | Nigeria seizes more than $200 million of meth, arrests five Mexicans
+0493 11-25T16:22 nyt-world | South African President Wins Reprieve From ‘Farmgate’ Impeachment Investigation
+0494 11-25T16:23 bbc-sport,bbc-world | Greatest catch ever? Man on motorbike takes incredible grab
+0495 11-25T16:24 bbc-business | Why has Poundland collapsed and what happens next?
+0496 11-25T16:28 bbc-sport | Confusion and anger - Yoro red card rescinded, but row goes on
+0497 11-25T16:28 guardian-intl | They belong to Jerusalem’s past and present: meet the African Palestinians
+0498 11-25T16:29 theconversation | The efficiency paradox: why greener AI means more waste
+0499 11-25T16:31 theconversation | Climate diplomacy is stuck – these three big changes would get it moving again
+0500 11-25T16:32 physorg,theconversation | Five reasons why we should still make things with our hands
+0501 11-25T16:33 euractiv | MEPs back an exposome moonshot, now national capitals must decide [Partner Content]
+0502 11-25T16:33 theconversation | The Hillsborough Law requires public servants to be honest – but what does honesty actually mean?
+0503 11-25T16:33 arstechnica | Guilty: Huawei faces steep penalties for stealing T-Mobile, Cisco trade secrets
+0504 11-25T16:42 bbc-business,bbc-world | Trump's accounts traded Nvidia shares 44 times this year, records show
+0505 11-25T16:45 theconversation | Microdramas are transforming streaming entertainment. But can the business model last?
+0506 11-25T16:45 africanews | South Africa's Ramaphosa says talks ongoing with US over AGOA exclusion
+0507 11-25T16:46 el-pais | Con Alcaraz, todo pinta mucho mejor: “Estoy preparado, me siento bien; la confianza es alta”
+0508 11-25T16:46 bbc-sport | 'Best midfielder in the world' - where does Bellingham rank?
+0509 11-25T16:47 arstechnica | Ars Live recap: Don’t expect military attacks on data centers to stop
+0510 11-25T16:47 nyt-world | Norway Has Closed Its Last Coal Mine, Ending a Way of Life in the Arctic
+0511 11-25T16:47 nasa | Childhood, Career Come Full Circle for Budget Analyst at NASA Goddard
+0512 11-25T16:48 theconversation | Who is Pedro Sánchez – and what has eight years of ‘sanchismo’ meant for Spanish politics?
+0513 11-25T16:53 semafor | Democrats’ long 2016 primary is finally over — and Sanders won
+0514 11-25T16:56 bbc-business,bbc-business | Scots react to news of rising energy prices
+0515 11-25T16:57 techcrunch | WhatsApp now lets you schedule messages in group and individual chats
+0516 11-25T17:00 mit-tr | How data centers are driving a US natural-gas boom
+0517 11-25T17:00 skysports | London Broncos confirmed as Super League&apos;s 15th team for 2027 season
+0518 11-25T17:00 euractiv | Kosovo&#8217;s Kurti wants EU to open up
+0519 11-25T17:00 nyt-world | North Korea Kicks Out Swiss Diplomats in Spat Linked to Ukraine War
+0520 11-25T17:04 theconversation | Recent sinking of Russian vessels abroad shows the Russia-Ukraine war has officially gone global
+0521 11-25T17:07 euractiv | EU delays planned AI gigafactories again
+0522 11-25T17:10 guardian-intl | Is Vanity Fair’s takedown of Taylor Swift illuminating – or just a lot of hot air?
+0523 11-25T17:12 arstechnica | Etsy clarifies AI terms after seller backlash
+0524 11-25T17:14 africanews | Pakistan: Emergency teams search for survivors beneath collapsed building
+0525 11-25T17:15 guardian-intl | Top Gear to return with Gordon Ramsay as lead host
+0526 11-25T17:19 el-pais | Una víctima de violencia machista, en un acto del Ayuntamiento de Madrid: “Vuestras políticas no me representan y menos aún vuestros aliados”
+0527 11-25T17:26 bbc-business | Energy price increase 'could put me in hospital'
+0528 11-25T17:28 techcrunch | X’s latest update for creators focuses on vertical video
+0529 11-25T17:30 nyt-sci | Europe’s Hera Mission Releases Close-Up Images of the Asteroid Hit by a NASA Spacecraft
+0530 11-25T17:30 el-pais | Así es el cráter del tamaño de un estadio que formó la primera misión que desvió un asteroide
+0531 11-25T17:30 bbc-sci,bbc-sci,bbc-sci | Images of asteroid targeted to test Earth's defences reveal stadium-sized crater
+0532 11-25T17:30 bbc-sport | 'It was ruthless' - GB's Patten on ending top-ranked doubles partnership
+0533 11-25T17:30 semafor | Huang's return to Nvidia complicates open-source model race
+0534 11-25T17:31 semafor | Powerful but unpredictable AI is a product no one will buy
+0535 11-25T17:33 arstechnica | Ladybird browser&#039;s first downloadable alpha is surprisingly capable
+0536 11-25T17:33 nyt-world | 2 Men Charged After Break-In at Prince William and Kate’s Country Home
+0537 11-25T17:35 semafor | Jensen Huang to face questioning on Capitol Hill
+0538 11-25T17:35 techcrunch | Character.AI’s plan to auction off users’ private chats challenged by state AGs
+0539 11-25T17:36 techcrunch | DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers
+0540 11-25T17:37 bbc-sport | Williams exceeded F1 cost cap by £627,000
+0541 11-25T17:40 thehindu | Trump’s tariff plan explained: Which countries could be hit and why?
+0542 11-25T17:41 nyt-world | Japan’s Leader, in Break With U.S., Defends International Criminal Court
+0543 11-25T17:41 straitstimes | How the Trump administration determined Jensen Huang is not a national security threat
+0544 11-25T17:43 euronews | Community care: Former Jewish school becomes Iraq's first Jewish museum
+0545 11-25T17:44 euractiv | Midterms: Metsola&#8217;s fate uncertain as pro-EU coalition cracks
+0546 11-25T17:46 jpost | Eisenkot, UTJ move toward government as Yashar, Likud team meet for unity talks
+0547 11-25T17:48 semafor | ASML's CEO makes the case for selling chips to China
+0548 11-25T17:50 guardian-intl | Grand Theft Auto VI: The Album review – even GTA sceptics will warm to this zeitgeisty, star-packed soundtrack
+0549 11-25T17:53 euractiv | LIVE: EU leaders to kick off budget battle royale
+0550 11-25T17:53 nasa | NASA Eyes Crop Candidates for Future Menus
+0551 11-25T17:55 euronews | US Army detonates toxic explosives in Iowa despite contamination fears
+0552 11-25T17:56 straitstimes | Former Nazi guest house Eagle’s Nest being renovated after blaze
+0553 11-25T17:58 thehindu | Iran says ships hit mines in Hormuz, warns vessels to coordinate passage
+0554 11-25T17:59 bbc-business | Martin Lewis' tips on staying warm this winter
+0555 11-25T17:59 thehindu | Israeli strike kills Hamas official, his wife and children
+0556 11-25T17:59 euronews | Socialists and Liberals suspend coalition talks after EPP again sides with far right
+0557 11-25T18:00 verge | The Fairphone 6 Plus is modular, repairable, and $100 off right now
+0558 11-25T18:00 verge | The loneliest peptide party in New York
+0559 11-25T18:01 euronews | Bring the noise: Meet the young Italians ringing church bells to protect the past
+0560 11-25T18:01 straitstimes | Belgian court orders electronic monitoring for Canadian NATO intern in espionage case
+0561 11-25T18:03 theconversation | A bigger parliament would fix the overhang problem: the case for more MPs
+0562 11-25T18:09 thehindu | Kremlin rejects ex-U.K. PM Johnson's call for a token Western force in Ukraine as unacceptable
+0563 11-25T18:09 thehindu | Ukraine says it struck two oil refineries in Russia's Samara region
+0564 11-25T18:11 techcrunch | Want to buy your kid an AI toy this Christmas? Not in New York
+0565 11-25T18:12 nyt-world | Opposition Makes Progress Toward Ousting Netanyahu, Party Leader Says
+0566 11-25T18:20 africanews,euronews | Greece: 14,000 march in Athens against rising living costs
+0567 11-25T18:21 straitstimes | Dozens of countries call on Russia to halt alleged use of riot agent in Ukraine war
+0568 11-25T18:22 arstechnica | The FCC has authorized SpaceX to deploy 1 million satellites
+0569 11-25T18:25 guardian-intl | Ina Garten’s secret to better cranberry sauce in 15 minutes? Start with a can
+0570 11-25T18:26 straitstimes | UN peacekeepers evacuate Ebola response workers trapped by fighting in eastern Congo
+0571 11-25T18:27 cbc-world | Major League Baseball sues players' union, asking court to declare lockout legal
+0572 11-25T18:32 guardian-intl | The Guardian view on the next UN secretary general: sacrificing principles will damn the institution, not save it
+0573 11-25T18:32 bbc-sport | Glasner criticises Forest players yet to learn English
+0574 11-25T18:37 jpost | UK university kept a 1,465-page file on a pro-Israel student, records show
+0575 11-25T18:38 arstechnica | Backblaze explains why it&#039;s sharing customer information with advertisers
+0576 11-25T18:41 straitstimes | Suspected militants kill at least 30 in Nigeria's Niger state, residents say
+0577 11-25T18:42 straitstimes | France’s navy intercepts semi-submersible suspected of drug trafficking
+0578 11-25T18:46 straitstimes | 31 killed and 21 injured in blaze after vehicle overturns in Egypt, health ministry says
+0579 11-25T18:47 el-pais | La UME se desplegará en El Hierro tras declarar Canarias la emergencia por la crisis migratoria
+0580 11-25T18:48 guardian-intl | Nasa knocked an asteroid off course. New closeup photos shed light on aftermath
+0581 11-25T18:49 techcrunch | 1Password said hackers broke into its internal systems, but customer passwords are safe
+0582 11-25T18:52 dw-world | Peter Magyar meets Volodymyr Zelenskyy: Hungary and Ukraine make a fresh start after the icy relations of the Viktor Orban era
+0583 11-25T18:57 straitstimes | Trump to hold talks with NATO chief in Florida, amid push to end Ukraine war
+0584 11-25T19:00 el-pais | Aves marinas actúan como ‘espías’ grabando sonidos de barcos pesqueros
+0585 11-25T19:02 nyt-world | Libyan Forces Threaten Retaliation Over Ukraine’s Attack on Russian Ships
+0586 11-25T19:06 theconversation | As Australia’s jobless rate rises, talk of a recession is growing. But that’s premature
+0587 11-25T19:06 nasa | NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement
+0588 11-25T19:06 theconversation | One Nation is promising a school voucher program to give parents more ‘choice’. Is it that simple?
+0589 11-25T19:07 theconversation | No, eating celery won’t make you lose weight. How we fell for the myth of negative calories
+0590 11-25T19:07 theconversation | 50 years of the Sex Pistols: not agents of chaos, but dreamers of a utopia
+0591 11-25T19:07 theconversation | Memoir of a troubled Jew: the ghosts of the Holocaust and the Nakba haunt David Leser’s book
+0592 11-25T19:08 theconversation | Seeing Sea Country: how Traditional Owners are leading the way in caring for our oceans
+0593 11-25T19:08 euronews | French judo legend and Olympic medalist Teddy Riner says Ukraine is not France's war
+0594 11-25T19:10 verge | 1Password breach leaked customer names and emails, but not passwords
+0595 11-25T19:13 nyt-bus | Another Hot Inflation Reading Keeps Fed on Track to Raise Rates Again
+0596 11-25T19:20 euronews | Europe Tonight: Russia reportedly prepares nuclear satellite launch
+0597 11-25T19:26 jpost | Israel opposes French troops in Lebanon after UN peacekeepers leave, envoy says - interview
+0598 11-25T19:27 semafor | House Democrats chart path on trading bans
+0599 11-25T19:28 france24 | In boost for Netanyahu, judges question corruption trial charges
+0600 11-25T19:29 el-pais | Una medalla honorífica para todos los vocales abre una nueva brecha en el Poder Judicial
+0601 11-25T19:31 guardian-intl | Greg Fisilau to make England debut start in blockbuster All Blacks rematch
+0602 11-25T19:33 theconversation | Canada’s new immigration points system rewards experience, but not for skills gained abroad
+0603 11-25T19:34 nyt-bus | Traveling to Bhutan in 2026: Wood-Fired Pizzas and Monks With Cellphones
+0604 11-25T19:35 nyt-bus | Medicare Hospice Caps Leave Patients Without Care
+0605 11-25T19:38 bbc-business,bbc-world | What we know about Trump's Thanksgiving tariffs
+0606 11-25T19:40 physorg | Simulations reveal how a solar vortex and reconnecting magnetic fields can launch a rotating jet
+0607 11-25T19:40 theconversation | New study reveals a close‑up of NZ’s Alpine Fault – and how the next big quake might unfold
+0608 11-25T19:42 africanews | Uganda storm into U-17 World Cup round of 32 with 6-0 win
+0609 11-25T19:44 techcrunch | Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’
+0610 11-25T19:45 verge | EPA reports ‘zero’ airborne lead following controlled Army detonation in Iowa
+0611 11-25T19:48 france24 | EU says 'strongly' rejects premise of new US tariffs
+0612 11-25T19:50 physorg | Using lunar craters as free radiation shields for moon base nuclear reactors
+0613 11-25T19:50 cbc-world | British show Top Gear revived with Gordon Ramsay as new host
+0614 11-25T19:52 scmp-china | Colombia quiet as Beijing says lawmakers’ Taiwan trip crossed its ‘first red line’
+0615 11-25T19:54 techcrunch | The canceled Tesla Cybertruck is the fastest-selling used truck in America
+0616 11-25T19:54 techcrunch | Jensen Huang broke Nvidia&#8217;s code of conduct, and his employees may not forget it
+0617 11-25T19:55 france24 | Campaign rules for influencers? French regulator targets content creators
+0618 11-25T19:56 euronews | At least 30 killed in highway fire in Cairo district
+0619 11-25T19:57 guardian-intl | Lululemon founder stuns Canadian women’s leadership conference with sexist comments
+0620 11-25T19:59 cbc-world | NATO's No. 2 commander strikes different tone on Canada than Pentagon
+0621 11-25T20:00 physorg | Heaven scent: Study shows link between a partner&#039;s body odor and sexual intimacy
+0622 11-25T20:00 physorg | Sustainable procurement in multinational corporations depends on people and the operating environment
+0623 11-25T20:00 guardian-intl | High levels of salmonella found in some products from nation’s biggest turkey producer
+0624 11-25T20:03 techcrunch | OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work
+0625 11-25T20:06 guardian-intl | Judge orders transfer of Thomas Markle to face formal charges in California
+0626 11-25T20:07 africanews | South Africa's Ramaphosa wins court bid over impeachment report
+0627 11-25T20:11 rfi-en | Moroccan football federation vows to continue legal fight over 2025 AFCON win
+0628 11-25T20:11 bbc-sci,bbc-sci,bbc-world | Moment Nasa spacecraft hit asteroid - and what happened next
+0629 11-25T20:15 euronews | Wrongly deported Salvadoran arrives in Spain after US legal battle
+0630 11-25T20:16 jpost | Judges’ stunning intervention raises questions about decade-long Netanyahu prosecution - analysis
+0631 11-25T20:16 straitstimes | Israeli judges recommend prosecutors drop one bribery case against Netanyahu
+0632 11-25T20:18 el-pais | Moisés Laguardia abandona por sorpresa ‘Pasapalabra’ tras 54 días y explica sus motivos: “Es momento de despedirse”
+0633 11-25T20:20 physorg | Giant lambda-shaped stellar nursery found in the Milky Way&#039;s outskirts
+0634 11-25T20:21 rfi-en | Digital tax and farm aid at stake as EU budget talks resume
+0635 11-25T20:30 physorg | Shopping as a &#039;collector&#039; makes us want to buy more, new research shows
+0636 11-25T20:31 verge | WhatsApp’s new scheduled messages let you choose the right time to send
+0637 11-25T20:34 el-pais | El Villarreal suma tres puntos en Praga y se gana el derecho a soñar con el ‘play-off’
+0638 11-25T20:36 straitstimes | Head of Russia's Murmansk region placed in pre-trial detention on corruption charges
+0639 11-25T20:37 bbc-sport | Dubois to defend title against Parker in Manchester
+0640 11-25T20:38 el-pais | Muere Miki Espuma, cofundador y creador del universo sonoro de La Fura dels Baus, a los 67 años
+0641 11-25T20:38 france24 | Did GTA 6 really recreate Charlie Kirk's assassination?
+0642 11-25T20:40 physorg | NASA&#039;s Europa Clipper zooming by Earth on way to Jupiter&#039;s icy moon
+0643 11-25T20:40 physorg | New inhibitor restores antibiotic activity against drug-resistant bacteria
+0644 11-25T20:40 nyt-world | Island Paradise of Mauritius Has Sun, Beaches and Too Many Dogs
+0645 11-25T20:42 euronews | One EU budget. Too many priorities? MEPs join The Ring in Strasbourg
+0646 11-25T20:45 nyt-world | Judges in Israel Suggest Dropping Key Corruption Case Against Netanyahu
+0647 11-25T20:46 el-pais | El Barcelona gana con la gorra al Sabah en Bakú
+0648 11-25T20:52 straitstimes | US travellers facing long airport lines, bad weather in the run up to Thanksgiving
+0649 11-25T20:56 techcrunch | FCC approves SpaceX plan to put AI data centers in space
+0650 11-25T20:57 skysports | Rodgers released after claiming Steelers coach was &apos;sleeping in meetings&apos;
+0651 11-25T20:57 arstechnica | Google search alternative Kagi launches Gmail rival
+0652 11-25T20:57 bbc-sport | Liverpool mull Quansah return - Thursday's gossip
+0653 11-25T21:00 physorg | Carbon nanotube measurements reveal quantum model better explains collective electron behavior
+0654 11-25T21:00 arabnews | Cartoon by Amjad Rasmi. (Courtesy of Asharq Al-Awsat)
+0655 11-25T21:02 arabnews | How the Houthi siege of Taiz is leaving Yemen’s children vulnerable to preventable diseases
+0656 11-25T21:02 arabnews | Colombia police reveal 76 hostages were caught in supermarket siege
+0657 11-25T21:05 straitstimes | US clears SpaceX to launch up to one million orbital data centre satellites
+0658 11-25T21:06 straitstimes | Islamic State attack kills two Syrian security personnel in Hasaka, state media says
+0659 11-25T21:09 globes | Commercial National Financial Corporation Announces Quarterly Dividend &amp; Share Repurchase Program
+0660 11-25T21:09 cbc-world | Canada partners with Qatar for consular services to Canadians in Afghanistan
+0661 11-25T21:11 africanews | Egypt says 30 dead in Cairo fire after fuel truck crashes on highway
+0662 11-25T21:11 straitstimes | US proposes surprise new tariffs on Brazil imports, including 10% duty on aircraft
+0663 11-25T21:11 el-pais | Decenas de miles de personas llenan las calles en un 25-N marcado por la campaña: “Hay que salir. Hay políticos que niegan la violencia de género”
+0664 11-25T21:14 cbc-world | Final Avengers: Doomsday trailer racks up over 500 million views in 1st day
+0665 11-25T21:15 globes | ARMOUR Residential REIT, Inc. Announces December 2026 Dividend Rate Per Common Share
+0666 11-25T21:18 africanews | Egypt advance to U-17 World Cup knockout stage as Haiti eliminated
+0667 11-25T21:20 physorg | Certain fungi turn specialized plant cells into water-carrying cells using one protein
+0668 11-25T21:21 arabnews | Daesh attack kills two Syrian security personnel in Hasaka, state media says
+0669 11-25T21:21 guardian-intl | Mamdani wins against landlords in New York rent freeze lawsuit: ‘Housing is not a luxury’
+0670 11-25T21:21 arabnews | Iran claims LNG tanker ablaze in Hormuz after hitting mine
+0671 11-25T21:27 bbc-sport | Regulator chief 'has stomach' to face Man City
+0672 11-25T21:28 arabnews | Bangladesh raises minimum wage for garment workers after weeks of protests
+0673 11-25T21:30 cbc-world | IN PHOTOS
+0674 11-25T21:30 globes | Japan Smaller Capitalization Fund, Inc. Announces Monthly Distributions for January, February, and March 2027 Under Its Level Distribution Plan
+0675 11-25T21:30 physorg | Smartphone app uses AI to identify illegal wildlife products
+0676 11-25T21:30 scmp-china | Grand gestures at Apec in Shenzhen. But what about the small things?
+0677 11-25T21:30 straitstimes | Macy’s Thanksgiving Day Parade in New York City postponed due to storm projections
+0678 11-25T21:30 nyt-bus | Anthropic’s Stock Debut Could Hurt Tech Start-Ups
+0679 11-25T21:31 arabnews,japantimes,straitstimes | Trump’s newest order curtailing birthright citizenship is blocked by second judge
+0680 11-25T21:32 nyt-bus | Stocks Slump Again as Investors Fret About A.I., Tariffs and Inflation
+0681 11-25T21:36 nyt-bus | A Rumored $300 Million Score on Nvidia’s Stock Surge Isn’t Backed by Trading Records
+0682 11-25T21:36 nyt-bus | A Man in Denver Has Been Throwing Eggs at Waymo Vehicles
+0683 11-25T21:37 nyt-world | Road Fire Near Cairo Kills Dozens After Petroleum-Laden Truck Crashes
+0684 11-25T21:40 physorg | Stabilizing atomically thin metals with sandwich structures: Machine learning expands the search
+0685 11-25T21:40 arabnews | Jordanian crown prince discusses bilateral ties with Irish president in Dublin
+0686 11-25T21:41 france24 | Cape Town court shuts down Ramaphosa's Farmgate scandal
+0687 11-25T21:41 guardian-intl | Andy Taylor, guitarist in Duran Duran, dies aged 65
+0688 11-25T21:41 arabnews | Brazil says proposed new US tariffs ‘unacceptable’
+0689 11-25T21:43 bbc-business | US stocks fall further as fears over AI intensify
+0690 11-25T21:48 verge | The Verge’s 2026 holiday gift guide for travelers
+0691 11-25T21:51 bbc-world | North Korea expels Swiss diplomat in sanctions row
+0692 11-25T21:51 verge | Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future
+0693 11-25T21:53 africanews | Mozambique advance to Round of 32 after 2-2 draw with Australia
+0694 11-25T22:00 physorg | Draining peatlands leaves a long legacy of warming
+0695 11-25T22:00 scmp-china | As US and China battle for AI dominance, small fry figure out what works
+0696 11-25T22:01 arabnews | Madinah’s mountains blend natural beauty with rich Islamic heritage
+0697 11-25T22:04 guardian-intl | Isak and Wirtz on target as resurgent Liverpool sweep aside Club Brugge
+0698 11-25T22:04 thehill | Huawei found guilty in trade secrets theft case
+0699 11-25T22:04 straitstimes | While You Were Sleeping: 5 stories you might have missed, Nov 26, 2026
+0700 11-25T22:05 cbc-world | At least 31 dead after fuel tanker fire in Egypt
+0701 11-25T22:05 bbc-sport | Real Madrid put in five-star second half to win against PSV
+0702 11-25T22:05 bbc-sport | Cherki rescues point for Man City against Napoli
+0703 11-25T22:05 bbc-sport | Blunt Villa beaten by late Galatasaray winner
+0704 11-25T22:05 bbc-sport | Borussia Dortmund fight back to draw with Arsenal
+0705 11-25T22:06 el-pais | Dos horas con Plex: Sánchez sueña con ser juez en el ‘GTA VI’ y Feijóo tiembla en un coche a 247 kilómetros por hora
+0706 11-25T22:07 bbc-sport | Gordon stars in comfortable Barca win over Sabah
+0707 11-25T22:11 straitstimes | Russian forces hit Kyiv with ballistic missiles, seven wounded, mayor says
+0708 11-25T22:11 france24,france24 | New US tariffs: 'Trump lashing out really indiscriminately', expert says
+0709 11-25T22:12 bbc-sport | Isak scores twice as clinical Liverpool beat Brugge
+0710 11-25T22:12 bbc-sport | Farrell picks side to 'back up' South Africa win
+0711 11-25T22:15 timesofisrael | Eisenkot bloc said to fight over ministries as PM frets &#8216;only a miracle&#8217; will save him
+0712 11-25T22:16 thehill | Talarico, Cruz push for Space Academy to be in Texas
+0713 11-25T22:16 bbc-top | Andy Taylor: Duran Duran's livewire guitarist who was a true Wild Boy
+0714 11-25T22:16 nyt-bus,nyt-world | Lukoil to Sell Foreign Assets, but Not to Kushner and Witkoff Associates
+0715 11-25T22:17 jpost | Jewish Paralympian makes history as first amputee to win 'Dancing with the Stars'
+0716 11-25T22:18 bbc-world | Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway
+0717 11-25T22:20 physorg | Artificial photosynthesis uses waste CO₂ to grow protein-rich edible fungus in seven days
+0718 11-25T22:21 cbc-world | Andy Taylor, guitarist of new wave icons Duran Duran, dead at 65
+0719 11-25T22:21 cbc-world | Macy's Thanksgiving Parade postponed to Saturday due to expected high winds
+0720 11-25T22:21 semafor | US intelligence suggests Jensen affair was actually amorous
+0721 11-25T22:23 semafor | New US export rules threaten Asian AI buildout
+0722 11-25T22:23 nyt-world | Gordon Ramsay to Host Revival of BBC’s ‘Top Gear’
+0723 11-25T22:24 bbc-sport | Terrible Pavlovic own goal gifts Lille shock win against Bayern
+0724 11-25T22:25 guardian-intl | Steelers release Aaron Rodgers after he accuses Mike McCarthy of sleeping during meetings
+0725 11-25T22:25 arabnews | State Department reports downplay the dangers in countries that asylum seekers are fleeing
+0726 11-25T22:26 france24 | Israeli lawmakers advance October 7 inquiry opposed by Netanyahu
+0727 11-25T22:27 semafor | Tech selloff extends on AI, neocloud jitters
+0728 11-25T22:27 bbc-sport | PSG held by Roma as in-form Malen scores again
+0729 11-25T22:28 el-pais | Sorloth y Julián Alvarez sacan la bandera del gol en el Atlético para derrotar al Viking
+0730 11-25T22:28 france24 | Le Pen party leaks: prefect dismissed, Paris deputy prosecutor placed under investigation
+0731 11-25T22:30 el-pais | El PSG encalla en casa contra la Roma y el Bayern se lleva un revolcón en Lille
+0732 11-25T22:30 nyt-world | Mexico Investigates Possible Cartel Links of Prosecutor Who Aided C.I.A.
+0733 11-25T22:30 semafor | US economy expands at a rapid 4.3% in third quarter
+0734 11-25T22:32 bbc-sport,bbc-top | Lammens howler denies Man Utd victory against Sporting in incident-packed game
+0735 11-25T22:35 semafor | Netanyahu gets boost in long-running corruption trial
+0736 11-25T22:36 arstechnica | European spacecraft finds chaotic scene after asteroid deflection experiment
+0737 11-25T22:37 arabnews | Army calls detonation of bomb chemicals in Iowa a success after earlier fears of a toxic plume
+0738 11-25T22:40 physorg | Minecraft-like DNA cubes self-assemble into complex 3D nanostructures
+0739 11-25T22:40 el-pais | La Justicia argentina cita a declarar al número dos mundial del Opus Dei por trata de mujeres y reducción a la servidumbre
+0740 11-25T22:44 espn | Preview: WarGames, USA vs. Mexico and The Rock's return
+0741 11-25T22:44 techcrunch | S&#038;P considers Nvidia credit downgrade over governance and &#8216;key man&#8217; risks
+0742 11-25T22:44 guardian-intl | Brad Pitt and Angelina Jolie settle years-long legal battle over joint French winery
+0743 11-25T22:46 thehindu | Andy Taylor, guitarist of new wave icons Duran Duran, dies at 65
+0744 11-25T22:47 france24 | PSG's perfect Champions League record ends as Roma snatch 2-2 draw with late penalty
+0745 11-25T22:51 thehill | Live updates: Army calls Iowa detonation &#039;successful&#039;; Thanksgiving storm delays Macy&#039;s parade
+0746 11-25T22:56 guardian-intl | Record-breaking California tides cause major flooding of roads and businesses
+0747 11-25T22:59 rfi-en | Romans burn PSG's perfect start to Champions League campaign
+0748 11-25T23:06 toi | India tops in videos removed from YouTube
+0749 11-25T23:11 thehill | Rogan to GOP: Americans aren&#039;t going to &#039;tolerate this stupid s--- anymore&#039;
+0750 11-25T23:14 el-pais | Jesús Vázquez, Silvia Abril y Manuel Carrasco presentarán las campanadas en TVE
+0751 11-25T23:15 straitstimes,thehindu | US Army declares success in detonation of lead-based explosives stockpile in Iowa
+0752 11-25T23:16 straitstimes | Duran Duran guitarist and songwriter Andy Taylor dies at 65
+0753 11-25T23:18 bbc-top | Angelina Jolie and Brad Pitt settle legal battle over French winery
+0754 11-25T23:20 thehill | Inflation rises, but economic growth remains strong
+0755 11-25T23:20 bbc-sci | Images from Earth's asteroid defence test reveal new crater
+0756 11-25T23:20 thehill | Kushner calls Putin &#039;grandmaster of politics&#039;
+0757 11-25T23:20 scmp | Andy Taylor, guitarist who helped define Duran Duran’s 80s sound, dead at 65
+0758 11-25T23:21 arabnews | Brazil announces new regulatory measures to curb household indebtedness
+0759 11-25T23:24 nyt-bus | Empowered Democrats Aim at Weakened Regulation and Corporate Corruption
+0760 11-25T23:25 bbc-sport,bbc-top | 'All coming together' - Isak repaying Liverpool faith
+0761 11-25T23:25 scmp-china,scmp | US federal court blocks new Trump birthright citizenship executive order
+0762 11-25T23:26 bbc-top,bbc-world | A renovation was meant to improve these Hong Kong homes - it ended in a blaze that killed 168
+0763 11-25T23:27 espn | Power Rankings: South Carolina still the 1 and LSU's schedule heating up
+0764 11-25T23:27 espn | Women's Feast Week guide: South Carolina without Joyce Edwards roundly defeats UConn
+0765 11-25T23:28 espn | Solo Ball's injury recovery is ahead of schedule just in time for UConn
+0766 11-25T23:28 espn | Feast Week guide: Analyzing Players Era 16 results, Maui Invitational semis
+0767 11-25T23:29 arabnews,timesofisrael | Palestinian journalist killed by Israel in Gaza wins prestigious Rory Peck prize
+0768 11-25T23:30 scmp-china,scmp | US trading partners’ patience wears thin as Trump slaps on new tariffs
+0769 11-25T23:33 arabnews | Syria mourns veteran reformist and former opposition leader Riad Seif
+0770 11-25T23:34 scmp | Macy’s Thanksgiving Day Parade postponed, as New York braces for huge storm
+0771 11-25T23:37 bbc-top,bbc-world,france24 | Duran Duran guitarist Andy Taylor dies aged 65
+0772 11-25T23:38 straitstimes | US CDC reports nine measles-related deaths in 2026
+0773 11-25T23:38 bbc-sport | How Isak and Wirtz are becoming Liverpool's 'big-game players'
+0774 11-25T23:40 theconversation | 76% of Australians are struggling to tell apart real and AI content – new report
+0775 11-25T23:42 toi | Chemistry most popular subject after English for 12th CBSE students
+0776 11-25T23:45 straitstimes | CIA waterboarded more than it admitted, FBI interview suggests
+0777 11-25T23:48 straitstimes | 356 Italy clerics accused of sex abuse over 20 years, study found
+0778 11-25T23:50 cbc-world | Pig kidney transplant patient marks 1 year without dialysis in medical breakthrough
+0779 11-25T23:50 bbc-sport,bbc-top,bbc-top | Motorcycle rider who took stunning cricket catch found
+0780 11-25T23:52 thehill | Judge blocks order for Fulton County to hand over 2020 ballot copies to state board
+0781 11-25T23:53 theconversation | Which is a more effective deterrent to speeding drivers – fines or demerit points? Our study found out
+0782 11-25T23:55 straitstimes | US airlines face higher costs from proposed Embraer duty
+0783 11-25T23:56 straitstimes | For Trump, doubling down on tariffs is about power, not popularity
+0784 11-25T23:56 verge | Amazon loses its latest attempt to get out of handling more recall notices
+0785 11-25T23:57 thehill | Mamdani will miss postponed Thanksgiving parade after Achilles surgery
+0786 11-26T00:00 skysports | England&apos;s All Blacks Tests &apos;World Cup practice&apos;
+0787 11-26T00:00 physorg | Fermented milk may have held ritual power in Neolithic Denmark
+0788 11-26T00:00 physorg | Giant deer bones may push human arrival in Ireland back by 1,000 years
+0789 11-26T00:00 physorg | Sweden tops global media freedom support rankings as international funding declines
+0790 11-26T00:00 scmp | Why Russian bombers at South Korea’s doorstep raise stakes for US-led alliances
+0791 11-26T00:00 scmp | ‘Companions on the same path’: 1 year on, Tai Po fire survivors lean on one another
+0792 11-26T00:01 jpost | Satellite imagery reveals fast construction of new underground facility in Iran, purpose unclear
+0793 11-26T00:01 bbc-business | Guitar wars - the transatlantic battle over the Stratocaster
+0794 11-26T00:01 guardian-intl | Patrick Radden Keefe’s London Falling named Waterstones book of the year
+0795 11-26T00:01 guardian-intl | New stalking offence to scrap need for proof of fear or distress in England and Wales
+0796 11-26T00:01 guardian-intl | Influencers pushing ‘perfect parent’ lifestyle are making raising a family harder, poll finds
+0797 11-26T00:02 bbc-sport | Match of the Day: Champions League goals, highlights & analysis
+0798 11-26T00:02 bbc-top | Stalking law simplified to become one offence
+0799 11-26T00:04 verge | Now Google’s Familiar Faces AI feature works on Walmart’s $35 smart home camera too
+0800 11-26T00:08 bbc-sci,bbc-top | Expect fewer frosts and more hot days as UK seasons shift, says Met Office
+0801 11-26T00:10 physorg | Disliking AI doesn&#039;t deter its influence
+0802 11-26T00:10 physorg | Dinosaurs likely tore meat like birds of prey
+0803 11-26T00:11 nyt-world | Africa C.D.C. Chief Faces Turmoil Over Management Amid Ebola Crisis
+0804 11-26T00:12 thehill | An Army detonation before Thanksgiving in America&#039;s heartland
+0805 11-26T00:12 bbc-top | BBC launches partnership with Met Office for weather coverage
+0806 11-26T00:14 bbc-sci | What UK season changes mean for you
+0807 11-26T00:22 bbc-top,bbc-world | Has global jihadism failed, or is it simply changing shape?
+0808 11-26T00:22 bbc-sport | Divots, howlers and bad decisions - dissecting Man Utd's draw in Lisbon
+0809 11-26T00:23 bbc-sci,bbc-sci,bbc-world | US Army says controlled blast of explosives in Iowa was 'huge success'
+0810 11-26T00:23 bbc-top,bbc-world | Spanish elections: What you need to know and what's at stake
+0811 11-26T00:24 bbc-top | The US pastor who wants to see women's right to vote overturned
+0812 11-26T00:24 thehill | EU &#039;strongly rejects&#039; rationale behind Trump&#039;s tariffs
+0813 11-26T00:24 bbc-sport,bbc-sport,bbc-top | More ref frustration as Pochettino's chaotic start at Man Utd continues
+0814 11-26T00:25 cbc-world | Brad Pitt, Angelina Jolie settle dispute over French estate Château Miraval
+0815 11-26T00:28 jpost | What are the criminal cases against Netanyahu now coming into question? - explainer
+0816 11-26T00:30 scmp | Chinese group to develop 10 smart city sites in Indonesia under US$50 billion deal
+0817 11-26T00:33 espn | What went wrong for Michigan and Ohio State in 2026?
+0818 11-26T00:35 straitstimes | New images reveal crater on asteroid struck by DART spacecraft
+0819 11-26T00:35 espn | Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman
+0820 11-26T00:35 espn | MLB free agency tracker: 2026-27 offseason trades, moves
+0821 11-26T00:38 timesofisrael | Yashar announces &#8216;marathon&#8217; coalition talks with Democrats, ending short-lived freeze
+0822 11-26T00:39 guardian-intl | At least 31 killed as fuel tanker crash ignites large fire on Cairo highway
+0823 11-26T00:51 arabnews | ‘Decaying Stakes’ examines imprisonment and suffering under Syria’s former regime
+0824 11-26T00:55 theconversation | View from The Hill: Liberal senator’s defection to One Nation a major blow to Angus Taylor
+0825 11-26T01:00 arabnews | FCC says SpaceX can deploy 1 million satellites for data centers in space. Scientists are skeptical
+0826 11-26T01:04 jpost | Knesset advances repeal of Communications Minister Karhi's Broadcasting Law in 51-32 vote
+0827 11-26T01:10 arabnews | UKMTO reports explosion near tanker west of Dubai
+0828 11-26T01:11 france24 | Powerful US storm forces historic postponement of New York's Thanksgiving Day Parade
+0829 11-26T01:17 espn | Is your team out of it? Adopt these chaos clubs as your second side
+0830 11-26T01:17 espn | Week 13 Game Day Kickoff: Nothing compares to the outright hatred of a rival
+0831 11-26T01:17 espn | Bottom 10: Putting the 'L' in UCLA -- and setting up the Pillow Fight of the Century
+0832 11-26T01:22 bbc-sci,bbc-world | California warns of flooding as King Tides peak over Thanksgiving
+0833 11-26T01:22 toi | 'Wanted business control': How UP woman slow-poisoned husband, son, nephew for a year
+0834 11-26T01:25 nyt-world | How to Celebrate Thanksgiving as an Expat
+0835 11-26T01:25 france24 | At least 31 killed in Cairo fire after fuel truck overturns on busy highway
+0836 11-26T01:27 arabnews | US approves sale of F-16 maintenance equipment to Ukraine
+0837 11-26T01:30 scmp | Why Japan’s Takaichi cannot afford to lose another minister
+0838 11-26T01:31 thehill | Musk appeals $2.6B Twitter fraud verdict: Report
+0839 11-26T01:32 theconversation | The Fox is an absurd, fable-like comedy that explores the weirdness of being human
+0840 11-26T01:32 arabnews | Nvidia CEO’s comeback fuels debate over misogyny and impunity for the rich and powerful
+0841 11-26T01:34 scmp | Malaysia says arrested air force pilot main conduit in interstate drug ring
+0842 11-26T01:34 thehindu | Bad weather postpones Macy’s 100th Thanksgiving Day Parade for first time ever
+0843 11-26T01:40 physorg | From solving to &#039;digesting&#039;: How mathematicians can adapt to the dramatic changes AI has brought to their field
+0844 11-26T01:42 japantimes | Hong Kong remembers victims of housing complex fire that killed 168 people
+0845 11-26T01:45 thehill | Shelter-in-place order lifted after Iowa lead azide detonation
+0846 11-26T01:52 lemonde | SpaceX reçoit l’autorisation de lancer jusqu’à un million de satellites pour ses centres de données spatiaux
+0847 11-26T01:53 arabnews | Cardamom ad sparks clash between Bollywood star, Indian food regulator
+0848 11-26T01:53 nyt-bus | Trump Rejoiced in the Market’s Nvidia Surge. It Didn’t Last Long.
+0849 11-26T01:54 cbc-world | U.S. judge blocks FCC from revoking licences of Disney-owned ABC stations
+0850 11-26T01:54 thehindu | Plane crash off coast of Mississippi kills extended family of six on fishing trip
+0851 11-26T01:56 scmp | Jolie and Pitt settle French winery fight a decade after bitter split
+0852 11-26T01:58 timesofisrael | Kushner: Israel must escape ‘constant wartime mindset, focus on economic diplomacy’
+0853 11-26T02:00 lemonde | Au Mexique, le calvaire numérique d’une écrivaine féministe
+0854 11-26T02:00 sciencedaily | Astronomers may have discovered a black hole born before the first stars
+0855 11-26T02:00 scmp-china,scmp | China sounds alarm on new and unseen tech risks, urges AI-driven security defence
+0856 11-26T02:00 scmp | Hong Kong’s Pakistani community mourns philanthropist killed in Tsim Sha Tsui crash
+0857 11-26T02:01 nyt-bus | Judge Blocks F.C.C. From Targeting Disney’s Local ABC Licenses
+0858 11-26T02:01 thehill | Judge blocks FCC from early renewal of ABC licenses
+0859 11-26T02:03 toi | Unease in SP over Masood’s ‘goodbye’ &amp; ‘Taj Mahal on my grave’ jibes, Cong’s silence
+0860 11-26T02:05 scmp | Chinese restaurant chain slammed for forcing female staff, even cleaners, to wear make-up
+0861 11-26T02:06 japantimes | Mizuho extends global banking push to India with Avendus deal
+0862 11-26T02:06 toi | DGP opposes payout to accident victim, fined
+0863 11-26T02:07 guardian-intl | Duran Duran was transformed by Andy Taylor’s rock edge – and never quite the same without him
+0864 11-26T02:08 theconversation | Using AI to hunt for Black Friday bargains? That ‘great deal’ might not exist
+0865 11-26T02:11 lemonde | Des grandes marées historiques inondent le littoral californien, San Francisco évite les dévastations redoutées
+0866 11-26T02:16 japantimes | Mauricio Pochettino still waiting for first win with United after Champions League draw
+0867 11-26T02:19 scmp | Pair stole cufflinks and clock in break-in at home of British royals
+0868 11-26T02:23 toi | Gujarat woman raped, strangled by lover, body found two days later
+0869 11-26T02:24 japantimes | SpaceX wins U.S. government approval to launch space data centers
+0870 11-26T02:26 guardian-intl | Australia projected to completely miss 2035 emissions target without new climate policies
+0871 11-26T02:28 timesofisrael | Democratic lawmaker, evangelical leader among recipients of Israeli Presidential Medal of Honor
+0872 11-26T02:33 japantimes | U.S. famine monitor to halt reporting as funding shortfall hits staff, sources say
+0873 11-26T02:33 arabnews | Spanish artist Julio Lafuente’s sculptures help define Jeddah’s visual identity
+0874 11-26T02:40 physorg | Do we really know more about space than the ocean?
+0875 11-26T02:42 sciencedaily | Scientists discover mysterious lakes more than a mile beneath the Red Sea
+0876 11-26T02:47 japantimes | Young Kumamoto officials use 2016 quake lessons in current relief efforts
+0877 11-26T02:47 scmp | ‘I’ll keep fighting until the day I die’: data centres ignite revolt in Japan
+0878 11-26T02:47 thehindu | Jensen Huang needs a new playbook for his second innings at Nvidia
+0879 11-26T02:52 thehindu | MEA separates Sheikh Hasina’s plans to return to Bangladesh from issue of extradition
+0880 11-26T02:53 timesofisrael | 30 dead in Cairo fire after fuel truck overturns on busy highway
+0881 11-26T02:57 japantimes | Community cafeterias for kids in Japan hit record 13,800
+0882 11-26T03:00 scmp | As Russia seeks closer Asean ties, Singapore faces a diplomatic ‘dilemma’
+0883 11-26T03:00 euractiv | INTERVIEW: Kosovo hopes for new beginnings with Serbia
+0884 11-26T03:00 euractiv | Outdated security rules hinder NATO’s military AI, commander says
+0885 11-26T03:00 euractiv | The Black Sea&#8217;s new threat is falling from the sky
+0886 11-26T03:00 euractiv | Europe&#8217;s integrated power market fears growing political backlash
+0887 11-26T03:00 euractiv | INTERVIEW: ‘Not a dream result’ – Danish pharma chief on EU reforms
+0888 11-26T03:00 euractiv | Europe&#8217;s struggling leaders leave Costa without a Merkel
+0889 11-26T03:02 arabnews | US unveils tariffs on EU, China and others over ‘unfair’ trade
+0890 11-26T03:02 france24 | US authorises SpaceX to launch up to one million satellites for orbital data centres
+0891 11-26T03:03 japantimes | MLB sues players’ union to block possibility of antitrust suit
+0892 11-26T03:03 japantimes | Japan to extend tax break for inherited home sales by four years
+0893 11-26T03:09 thehill | Judge sides against Democrats on taxpayer-funded pro-Trump ads
+0894 11-26T03:13 japantimes | Japan may designate secondary capitals in fall 2027, sources say
+0895 11-26T03:29 scmp | Ex-lawmaker William Wong spared jail for 4 traffic offences after drunken hit-and-run
+0896 11-26T03:32 timesofisrael | Former deputy AG urges prosecution to drop key Netanyahu charges, blames &#8216;groupthink&#8217;
+0897 11-26T03:37 lemonde | « Nous jouons tout lors de cette élection » : en Espagne, des milliers de femmes manifestent pour leurs droits avant les législatives
+0898 11-26T03:39 japantimes | African insurgents take war to the skies with off-the-shelf drones
+0899 11-26T03:39 scmp | Can Australia’s Pacific diplomacy with Solomon deal match China’s enduring influence?
+0900 11-26T03:40 physorg | New eyes in the sky make timber harvesting and forest conservation easier and more efficient
+0901 11-26T03:40 thehill | Hochul declares state of emergency in New York counties ahead of Thanksgiving storm
+0902 11-26T03:43 japantimes | Sources corroborate Aaron Rodgers’ accusations against Steelers coach Mike McCarthy
+0903 11-26T03:46 espn | Michigan tailspin continues as payouts pile up
+0904 11-26T03:46 espn | Who's on the CFP bubble after the committee's fourth ranking?
+0905 11-26T03:46 espn | Anger Index: Indiana, Alabama and Oregon should have beef with CFP rankings
+0906 11-26T03:47 espn | Wysh List: Turkey, stuffing ... and anxiety? The NHL teams most worried about playoff position
+0907 11-26T03:47 espn | Why Alexis Lafreniere's breakout brings Rangers hope ... for 2026-27 and beyond
+0908 11-26T03:47 espn | Couple from Wake Forest-Georgia Tech game addresses viral intense discussion
+0909 11-26T03:47 espn | Cameron Brink marries Ben Felter in ceremony at Stanford's Memorial Church
+0910 11-26T03:51 toi | At 75 &amp; 63, they find love and marry at old age home in Himachal
+0911 11-26T03:59 timesofisrael | Netanyahu is attacking the prosecutors of his corruption trial. Maybe he should thank them
+0912 11-26T04:00 scmp | Chinese AI chips to capture 88% of home market by 2028, UBS says, as Nvidia woes mount
+0913 11-26T04:00 lemonde | Elections en Espagne : le coup de poker de Pedro Sanchez
+0914 11-26T04:00 scmp | Why Singapore’s Tuas mega port could be good news for Malaysia
+0915 11-26T04:00 lemonde | Emilie König, la plus médiatique des djihadistes françaises, devant la justice
+0916 11-26T04:00 scmp-china,scmp | From AI models to football: how China plans to expand defence education by 2030
+0917 11-26T04:00 euronews | Who pays the new EU taxes? A breakdown of who will foot the bill
+0918 11-26T04:04 bbc-world | Macy's postpones Thanksgiving parade due to severe weather
+0919 11-26T04:10 abc-au | Anti-Netanyahu bloc vows to swear in Israel's new government by end of week
+0920 11-26T04:10 bbc-business,bbc-world | US announces new tariffs on host of countries including China
+0921 11-26T04:15 el-pais | Las eléctricas rechazan la desviación de un superávit en las redes aprobada por la CNMC
+0922 11-26T04:15 el-pais | Recasens copia en Indra el modelo chino del automóvil: acelerar por tres los ritmos de desarrollo para hacer blindados “como churros”
+0923 11-26T04:20 straitstimes | Anthropic chief denies wanting humans to ‘surrender’ free will to AI
+0924 11-26T04:21 arabnews,straitstimes | Trump, NATO chief urge Russia not to ‘expand’ Ukraine war
+0925 11-26T04:25 el-pais | ¿Cuánto vale un CEO en Bolsa? Del billón de dólares de Elon Musk y Jensen Huang al jet de Steve Jobs
+0926 11-26T04:25 el-pais | ¿Por qué en España se puede llamar panadería a cualquier establecimiento que venda pan?
+0927 11-26T04:25 el-pais | La letra pequeña de la cerveza sin gluten
+0928 11-26T04:25 euronews | Global markets rebound as tech shares recover and tariff fears ease
+0929 11-26T04:29 guardian-intl | Veruschka, one of the world’s first supermodels – a life in pictures
+0930 11-26T04:30 el-pais | Un viaje en nueve fotos a la Madonna más íntima: sin asistentes ni representantes, solo ella y la cámara de Ken Regan
+0931 11-26T04:30 el-pais | ¿Por qué votar el domingo si un solo voto no cambia el resultado?
+0932 11-26T04:30 el-pais | Mi contrato está en tácita reconducción. ¿La actualización de la renta se hace conforme el IPC?
+0933 11-26T04:30 el-pais | Trashumante, el aceite de oliva que cuidan las ovejas en la sierra de Jaén
+0934 11-26T04:30 el-pais | Creía que era otra crema viral más, hasta que probé esta de cápsulas rosas que ahora está rebajada por Black Friday
+0935 11-26T04:30 el-pais | Sánchez: “Estamos tocando con la yema de los dedos la mayoría progresista, si llegamos al 75% la podemos tener”
+0936 11-26T04:30 el-pais | Sánchez, Feijóo, Abascal y Colau afrontan un debate clave para la definición de los dos bloques ante el 29-N
+0937 11-26T04:30 el-pais | José Ignacio García, ‘Er Gafa’, carga con el peso de una campaña distinta para llevar a Adelante Andalucía al Congreso
+0938 11-26T04:30 el-pais | El problema de la vivienda y las posibles soluciones, explicadas con datos y gráficos
+0939 11-26T04:30 el-pais | ¿Quién va a ganar las elecciones? La probabilidad de cada mayoría según las encuestas
+0940 11-26T04:30 el-pais | Qué queda de Ciudadanos: 1.500 afiliados, 400 concejales y cinco trabajadores en una sede de Madrid
+0941 11-26T04:30 el-pais | Carolina Yuste: “A veces tengo que decirme: ‘Bueno, chica, hoy relájate, hoy formas parte del sistema”
+0942 11-26T04:30 el-pais | ‘You Can See Everything’: la película de la que todo el mundo habla llega a España por un solo día
+0943 11-26T04:30 el-pais | El estudio que ha analizado si los ricos tienen más posibilidades de convertirse en “malas personas”
+0944 11-26T04:30 el-pais | Luz natural, un comedor, silencio o ventilación: ¿qué cosas eran normales en un hogar y hoy son un lujo?
+0945 11-26T04:30 el-pais | Una carta otomana de casi tres metros cuestiona 130 años de historia diplomática española
+0946 11-26T04:30 el-pais | Puigdemont en una España de PP y Vox
+0947 11-26T04:30 el-pais | La arrogancia de Felipe González
+0948 11-26T04:30 el-pais | ¿Han desaparecido 400.000 pisos de alquiler en España? Hay menos anuncios, pero más casas alquiladas
+0949 11-26T04:30 el-pais | El desahucio sin fin y sin fecha de Andrea y su hija de 13 años en una habitación de una pensión de Sevilla
+0950 11-26T04:30 el-pais | Madrid paga el agujero presupuestario de Quirón y la sanidad pública con remanentes de atención social o los vecinos sin casa por el Metro
+0951 11-26T04:30 el-pais | Países Bajos se resiste a aceptar la derrota ante Hernández de Cos en la presidencia del BCE
+0952 11-26T04:30 el-pais | Francesc Beltri: de la estrella Michelin a la revolución del bar de barrio
+0953 11-26T04:30 el-pais | A la tercera va la vencida: ‘Los anillos del poder’ por fin exprime ‘El señor de los anillos’, pero es tarde para evitar su fracaso
+0954 11-26T04:30 el-pais | El plan de regreso de Puigdemont abre la puerta a que abandone la política
+0955 11-26T04:30 el-pais | Los medios públicos, entre la continuidad o la reforma radical propugnada por PP y Vox
+0956 11-26T04:30 el-pais | La cultura en los programas electorales: medidas, ausencias, posibles acuerdos y choques
+0957 11-26T04:30 el-pais | La recesión de Milei
+0958 11-26T04:30 el-pais | Sobre la (alta) velocidad
+0959 11-26T04:30 el-pais | La respuesta de Europa está en el Presupuesto
+0960 11-26T04:30 el-pais | Votar como si el otro no fuera un idiota mentiroso
+0961 11-26T04:30 el-pais | ¿A quién votarán mis vecinos?
+0962 11-26T04:30 el-pais | El millonario Chambers, tras pasar meses encarcelado por una petición de EE UU: “Le podría pasar a cualquiera, es una táctica para aterrorizar a la gente”
+0963 11-26T04:30 el-pais | Buscador de la movilidad laboral en España
+0964 11-26T04:30 el-pais | El fútbol, un deporte de mujeres y que se juega con las manos: así se muestra en la ‘Odisea’
+0965 11-26T04:30 el-pais | Separación de bienes: ¿amor coherente o falta de compromiso?
+0966 11-26T04:30 el-pais | La Comunidad de Madrid utiliza un festival de arquitectura para “acercar a los ciudadanos” tres promociones del Plan Vive
+0967 11-26T04:30 el-pais | ‘Sorra’, de Cristina Genebat: una novel·la amable, però no de premi
+0968 11-26T04:30 el-pais | La última batalla por el legado de Muñoz Ramonet: la fundación reclama a los herederos la entrega de 58 obras de arte más
+0969 11-26T04:30 el-pais | Ripoll atribuye a un “error administrativo” el retraso de dos años para actualizar la nómina del jefe de policía local
+0970 11-26T04:30 el-pais | La obsesión por ganarse a los ‘influencers’ pone en aprietos al Gobierno británico
+0971 11-26T04:30 el-pais | Las yemeníes se ven obligadas a dar a luz en casa bajo el asedio de Taiz
+0972 11-26T04:30 el-pais | El mundo no se pone de acuerdo sobre los robots asesinos: “Pueden acelerar una escalada de la violencia”
+0973 11-26T04:30 el-pais | La crisis climática expulsa a miles de europeos de sus casas
+0974 11-26T04:30 el-pais | La desigualdad salarial entre las cúpulas del Ibex y sus empleados se dispara a niveles récord en cinco años
+0975 11-26T04:30 el-pais | Ferran Bassas, el base de España que monta pistas de ‘pickleball’
+0976 11-26T04:30 el-pais | Senegal - Marruecos y la magia negra de los despachos
+0977 11-26T04:30 el-pais | A la conquista teatral de la España vacía
+0978 11-26T04:30 el-pais | Una caja de resistencia vacía e innecesaria
+0979 11-26T04:30 el-pais | Nativel Preciado: “No me cabe en la cabeza que haya mujeres que voten a la extrema derecha”
+0980 11-26T04:30 el-pais | Nieves Mingueza: la violencia fuera de campo
+0981 11-26T04:30 el-pais | El río profundo de Seba Calfuqueo
+0982 11-26T04:30 el-pais | El Brasil de las haciendas de cacao y la literatura, de la mano del escritor Jorge Amado
+0983 11-26T04:30 el-pais | Cecilie Bahnsen: “Existen demasiadas ideas preconcebidas sobre cómo debemos vestirnos y qué ponernos a determinada edad”
+0984 11-26T04:30 el-pais | Desconexión emocional y dopamina: los hombres que son infieles a sus parejas durante el embarazo
+0985 11-26T04:30 el-pais | La justicia francesa investiga la filtración de información confidencial para favorecer al partido de Le Pen
+0986 11-26T04:30 el-pais | Shirín Ebadí, Nobel de la Paz iraní: “El régimen de Irán es irreformable. Hay que eliminarlo”
+0987 11-26T04:30 el-pais | El programador que siguió leyendo código mientras le extirpaban un tumor del cerebro para identificar dónde guarda ese lenguaje
+0988 11-26T04:30 el-pais | Sylvie Retailleau, exministra de Educación de Francia: “Es muy importante darles la palabra a los jóvenes”
+0989 11-26T04:30 el-pais | He probado la batería externa mini que más se vende en cada Black Friday y ahora entiendo por qué
+0990 11-26T04:30 lemonde | Guerre en Ukraine : les Européens prêts à parler à Vladimir Poutine pour imposer leur vision de l’architecture de sécurité du Vieux Continent
+0991 11-26T04:33 guardian-intl | David Warner demands ‘credible evidence’ for new superglue and grit ball tampering claims
+0992 11-26T04:35 scmp | FedEx cargo plane overshoots runway at Miami airport
+0993 11-26T04:35 euronews,thehindu | North Korea’s Kim vows to build more nuclear weapons after ignoring Trump’s overture
+0994 11-26T04:40 physorg | Sending an Australian astronaut to space is expensive. How do we work out if it&#039;s worth it?
+0995 11-26T04:40 espn | Rams take Packers' dinner in first Thanksgiving Eve game
+0996 11-26T04:40 euronews | Moment fuel truck fire engulfs traffic on Cairo highway
+0997 11-26T04:42 scmp | Hong Kong police investigate suspected suicide of officer at Sheung Shui station
+0998 11-26T04:42 abc-au | Tasmania Police name alleged shooter of Sergeant Michael Preshaw
+0999 11-26T04:43 scmp | Malaysian man retracts Kelantan water criticism after US$242,800 legal threat
+1000 11-26T04:44 japantimes | U.S. officials divided over China spying allegations after Jensen Huang’s return
+1001 11-26T04:45 lemonde | Ces centaines de milliers de jeunes Indiens prêts à quitter l’Inde pour étudier : « Après l’annulation du concours de médecine, j’ai énormément pleuré. J’ai trouvé cela tellement injuste »
+1002 11-26T04:45 el-pais | ¿Por qué las elecciones no están del todo decididas?
+1003 11-26T04:45 el-pais | ¿Por qué a PP y a Vox les interesa alimentar la teoría del pucherazo?: “Lanzan un manto de sospecha sobre el sistema sin ninguna prueba”
+1004 11-26T04:45 el-pais | El Roto: por responsabilidad
+1005 11-26T04:45 lemonde | Kilmar Abrego Garcia, le Salvadorien devenu symbole des expulsions massives sous Donald Trump, est arrivé en Espagne pour une nouvelle vie
+1006 11-26T04:46 thehindu | The Standard of Living: looking into the human side of economics
+1007 11-26T04:47 toi | Did UN sack Palestinian aid staff over fake Israeli allegations? What tribunal said
+1008 11-26T04:48 straitstimes | US officials divided over Chinese spying allegations following Jensen Huang’s return
+1009 11-26T04:48 abc-au | Victoria faces increased bushfire risk in 'mixed bag' of summer emergencies
+1010 11-26T04:48 theconversation | Is Russia about to launch a nuclear weapon into Earth’s orbit? A space law expert explains the threat
+1011 11-26T04:48 abc-au | Prisoners have clothing, bedding and food withheld in 'degrading' regime
+1012 11-26T04:48 aljazeera | Six killed, including children, in plane crash off Mississippi coast
+1013 11-26T04:51 abc-au | Cane toad reported in Adelaide as authorities appeal for public lookout
+1014 11-26T04:52 theconversation | The good, the bad and the biased: the media’s mixed report card on the Victorian election
+1015 11-26T04:57 scmp | ‘You’re not alone’: Hongkongers return to mourn Tai Po blaze victims a year on
+1016 11-26T04:59 scmp-china,scmp | China’s anti-corruption campaign tracker
+1017 11-26T05:00 straitstimes | Musk pledges two SpaceX shares for every American child
+1018 11-26T05:00 physorg | World&#039;s fastest animal could nearly double its livable territory by 2080 in the UK due to climate change
+1019 11-26T05:00 lemonde | François Héran, sociologue : « Non, Mme Le Pen, rien ne vient étayer l’idée que l’immigration serait “hors contrôle” »
+1020 11-26T05:00 euronews | EU could bypass national vetoes on fossil fuel windfall tax, lawyers say
+1021 11-26T05:00 nyt-bus | In China, the ‘Female Gaze’ Is Driving a New Entertainment Boom
+1022 11-26T05:00 bbc-top,bbc-world | German boat dealer suspected of supplying Channel smuggling gangs, BBC finds
+1023 11-26T05:00 bbc-top,bbc-world | Watch: BBC confronts German man suspected of supplying migrant gangs with small boats
+1024 11-26T05:00 guardian-intl | The bleph lady: Britain’s backstreet cosmetic surgeon
+1025 11-26T05:00 guardian-intl | Bring me the scrotum stapler! Is this the world’s most extreme performance artist?
+1026 11-26T05:00 guardian-intl | The Danish prime minister’s coarse language about migrants has no place in the EU
+1027 11-26T05:00 guardian-intl | I tried leaving all my money to my sister. She said no – and forced me to think about who really needs it
+1028 11-26T05:00 guardian-intl | ‘Just taking part was a victory’: veterans’ sport helps recovery in Ukraine
+1029 11-26T05:01 nasa | Seeking Refuge on Resolution Island
+1030 11-26T05:01 nyt-world | They Bought Their Dream Home. Their Neighbors Want to Evict Them.
+1031 11-26T05:01 nyt-world | London Banning Noise and Capping Fares for Its Pedicabs
+1032 11-26T05:03 toi | Watch: Zelenskyy, Hungary PM Magyar play volleyball during Ukraine visit
+1033 11-26T05:04 japantimes | Wife of Hokkaido Shimbun journalist detained in Russia pleads for his return
+1034 11-26T05:04 thehindu | Nepal flash floods: Kathmandu begins process to declare 213 missing Indians presumed dead
+1035 11-26T05:05 japantimes | Osaka governments approve draft document on design for proposed metropolis
+1036 11-26T05:05 nasa | APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis
+1037 11-26T05:06 toi | 18 years after 26/11 terror attack, how has India secured its coastal frontier
+1038 11-26T05:06 straitstimes | Spain's economic gains miss voters' wallets as Sanchez seeks reelection
+1039 11-26T05:07 straitstimes | EU leaders to wrestle with seven-year budget, Ukraine financing as they seek December deal
+1040 11-26T05:08 abc-au | Canberra motorcyclist dies after colliding with pole
+1041 11-26T05:08 allafrica | Mozambique: EU Military Assistance to Mozambique Extended Until 2028
+1042 11-26T05:09 aljazeera | Puerto Rico’s Supreme Court cancels major power contract
+1043 11-26T05:14 euronews | Indonesia: rescuers race to find 13 miners trapped in flooded illegal gold mine
+1044 11-26T05:14 allafrica | Sudan: Egypt, Sudan Agree to Prioritize Postwar Reconstruction, Reject Red Sea Militarization
+1045 11-26T05:14 nyt-bus | Flights at Miami Airport Are Disrupted After FedEx Jet Overshoots Runway
+1046 11-26T05:15 el-pais | De 140 a 84 euros: una de las chaquetas Columbia más versátiles cae 56 euros por Black Friday
+1047 11-26T05:16 guardian-intl | ‘Trapped in grief’: wife of Japanese journalist detained by Russia pleads for his release
+1048 11-26T05:17 allafrica | South Africa: Home Affairs Urged to Halt Beitbridge Refugee Office Plans Amid Rights Concerns
+1049 11-26T05:17 allafrica | South Africa: Ramaphosa Wins in Court, but the Phala Phala Saga Is By No Means Over
+1050 11-26T05:17 allafrica | Zimbabwe: Zimbabwean Man Convicted in South Africa Over Ukraine War Recruitment
+1051 11-26T05:22 japantimes | Two-time champion Jannik Sinner out of Australian Open after knee surgery
+1052 11-26T05:24 japantimes | Trump and NATO chief urge Russia to avoid actions that widen Ukraine war
+1053 11-26T05:25 toi | India coach nearly falls off chair as Pant turns 'Stan Stan', plays local cricket
+1054 11-26T05:28 japantimes | Japan protests new U.S. tariff rate and allegation of excess capacity
+1055 11-26T05:30 scmp | Southeast Asia’s rice farmers are being squeezed. Your wallet could be next
+1056 11-26T05:30 euronews | EU budget and Ukraine aid headed for collision at turbulent summit
+1057 11-26T05:34 abc-au | Why the US Army detonated tonnes of toxic chemical near farmland
+1058 11-26T05:34 arabnews | Israeli opposition advances October 7 attack probe opposed by Netanyahu
+1059 11-26T05:34 allafrica | Nigeria: Five Mexicans Arrested in Enugu Over $227m Meth Lab
+1060 11-26T05:36 arabnews | Two-time champion Sinner out of Australian Open after surgery
+1061 11-26T05:37 arabnews | Wildfires raze homes, displace wildlife on Australian island
+1062 11-26T05:38 abc-au | Victorian opposition defends release of major policies two days from Victorian election
+1063 11-26T05:42 abc-au | Lamarre-Condon staying in secretive prison unit as police review resumes
+1064 11-26T05:43 euronews | Greece now borrows more cheaply than Italy and France
+1065 11-26T05:43 abc-au | Boy who died sleeping in bin subject of 29 child abuse reports, court hears
+1066 11-26T05:44 france24 | Live: EU leaders meet in Brussels amid division over Ukraine funding
+1067 11-26T05:45 dw-world | Can Rassvet, &apos;Russia&apos;s Starlink&apos; change the course of the war in Ukraine?
+1068 11-26T05:45 el-pais | Las botas barefoot de Saguaro a precio mínimo histórico en Black Friday: cómodas, calientes y sin rozaduras
+1069 11-26T05:46 abc-au | Dramatic audio released of teen's arrest after electric motorbike death
+1070 11-26T05:47 japantimes | Myanmar won’t comply with ‘inappropriate’ parts of genocide ruling, leader says
+1071 11-26T05:47 toi | Horse race, Ganga aarti, qawwali: Inside Anant Singh's daughter's wedding - videos
+1072 11-26T05:47 bbc-top | I regret surviving the e-bike fire that killed my family
+1073 11-26T05:49 toi | 18 years after 26/11 verdict, Ajmal Kasab's lawyers still await fees
+1074 11-26T05:49 scmp | Singapore rebuts US tariffs logic on pensions scheme, as Southeast Asia hits back
+1075 11-26T05:49 aljazeera | South Korea’s central bank hikes interest rates amid AI chip boom
+1076 11-26T05:49 toi | SC overturns Bihar govt's decision to free Anand Mohan in IAS officer murder case
+1077 11-26T05:50 straitstimes | ‘King tide’ waves batter California coast, soaking San Francisco
+1078 11-26T05:51 toi | Butter chicken in space: China prepares halal feast for Pakistan’s first astronaut
+1079 11-26T05:54 allafrica | South Africa: More Arrests Expected in Tembisa Hospital Scandal - South African News Briefs - November 26, 2026
+1080 11-26T05:56 japantimes | Pep Guardiola says next coaching job will be with national team
+1081 11-26T05:56 france24 | 'It’s really outrageous': Women face violence in the streets and 'what we see online is even worse'
+1082 11-26T06:00 euractiv | Room to grow: acquisitions and Europe’s next tech champions [Promoted Content]
+1083 11-26T06:00 scmp-china,scmp | The uphill battle for the opposition Kuomintang in Taiwan’s local elections
+1084 11-26T06:00 euronews | ADHD drugs in pregnancy do not raise risk of child development issues, study finds
+1085 11-26T06:00 euronews | Here are the 13 least-visited countries in the world – and how to get there from Europe
+1086 11-26T06:00 euronews | Latest news bulletin
+1087 11-26T06:00 guardian-intl | Rachel Roddy’s recipe for bread buns with cheese and apple
+1088 11-26T06:00 guardian-intl | I am staunchly pro-choice – but abortion statistics in the latest sexual attitudes survey shocked even me
+1089 11-26T06:00 guardian-intl | How the first human-made snowstorm was created
+1090 11-26T06:00 guardian-intl | United States lined up to co-host 2034 men’s T20 World Cup with West Indies
+1091 11-26T06:00 guardian-intl | Thursday news quiz: Plagiarism claims, eye-strain games and a stranded little bear
+1092 11-26T06:01 bbc-top,bbc-world | Desperate appeals from women on death row in Iran after protests
+1093 11-26T06:02 euronews | Doomsday fears are fuelling panic-buying. Could it worsen global food waste?
+1094 11-26T06:04 abc-au | Scale of voyeur doctor's offending 'beggars belief', Melbourne court told
+1095 11-26T06:04 straitstimes | Apple pulls MiniMax AI chatbot from App Store over child safety concerns
+1096 11-26T06:05 bbc-sci | Whitehouse calls on PM to help save lake fish
+1097 11-26T06:06 toi | Where are gold &amp; silver prices headed in near-term? Check outlook
+1098 11-26T06:07 aljazeera | ICC judge Kimberly Prost tries war crimes. She’s a target of US sanctions
+1099 11-26T06:08 abc-au | Curtains have closed on parliament for the year. Who walks away a winner?
+1100 11-26T06:08 abc-au | Returning Matildas star Cooney-Cross wants to make late mum 'proud'
+1101 11-26T06:08 straitstimes | Nvidia halts server shipments to four South-east Asian countries, including Singapore: Report
+1102 11-26T06:09 toi | 'Deny until you die': Now, Stokes takes aim at Sandpapergate as row spills over
+1103 11-26T06:10 el-pais | Las Adidas con estampado ‘animal print’ que arrasan en Amazon: rebajadas a menos de 40 euros en Black Friday
+1104 11-26T06:10 aljazeera | Sri Lanka mass grave revives quest for answers to forgotten Muslim massacre
+1105 11-26T06:10 guardian-intl | Trump tariff threat ‘unacceptable’, says Brazil, as China denounces levies as baseless
+1106 11-26T06:11 dw-world | How Chinese companies circumvent chips sanctions in Southeast Asia
+1107 11-26T06:12 aljazeera | How Silicon Valley became central to Israel’s war on Palestinians
+1108 11-26T06:13 bbc-business | Parents cutting basics at Christmas, charity warns
+1109 11-26T06:14 aljazeera | Gaza meningitis cases surge as collapsing infrastructure fuels health fears
+1110 11-26T06:15 bbc-sport | Hundred adds semi-finals from 2027
+1111 11-26T06:15 espn | Latest NFL Week 12 buzz: Fits for Daniel Jones? Still no head coach changes?
+1112 11-26T06:15 espn | Guide to Thanksgiving Day schedule: Matchup previews and predictions
+1113 11-26T06:15 euractiv | Costa&#8217;s lonely budget battle
+1114 11-26T06:17 abc-au | NT Administrator's $46k UK trip bill revealed, amid fallout from assault case
+1115 11-26T06:17 espn | NBA Power Rankings: One player, coach or exec for whom each team is most thankful
+1116 11-26T06:17 espn | NBA Cup 2026: Takeaways, schedule and more
+1117 11-26T06:18 bbc-sport,bbc-top | 'Laughing gas has ended careers' - so how common is it in football?
+1118 11-26T06:20 thehindu | India, Netherlands upgrade ties; sign 17 MoUs on water, renewable energy, and semiconductors
+1119 11-26T06:25 cna-asia | Sora Ma leaves livestream sales platform less than a week after first appearance
+1120 11-26T06:25 allafrica | Nigeria: Nigeria's Upcoming Election Marred by Rising AI Disinformation
+1121 11-26T06:26 thehindu | Fuel tanker crash ignites massive fire on highway surrounding Cairo, killing at least 31 people
+1122 11-26T06:27 allafrica | Egypt: Over 30 Dead After Fuel Truck Overturns Near Cairo
+1123 11-26T06:27 toi | Saurav Das was stopped at airport over Mumbai Police lookout notice, Centre tells HC
+1124 11-26T06:28 france24 | Iraqi court sentences 8 French nationals to life in prison for IS group membership
+1125 11-26T06:29 toi | Tata Trusts challenge Chandrasekaran's reappointment, seek Rs 65 crore damages
+1126 11-26T06:30 nyt-world | 13 Dead and 13 Thought Trapped in Indonesian Mine After Heavy Rain
+1127 11-26T06:31 toi | Scandal, satire, freedom of press: India’s first newspaper, now online
+1128 11-26T06:32 guardian-intl | South Park’s season finale skewers billionaires and power-sucking datacentres via GTA VI
+1129 11-26T06:32 aljazeera | Jannik Sinner ruled out of 2027 Australian Open after knee surgery
+1130 11-26T06:33 toi | 'You smell really bad': Indian PhD student at Oxford faces racism
+1131 11-26T06:36 jpost | ‘Paper Tiger’ features a strong cast in a tale of a Jewish-American family and the Russian mob
+1132 11-26T06:36 aljazeera | Who really wants Pedro Sanchez out of power?
+1133 11-26T06:38 arabnews | Alleged Russian spy goes on trial in Berlin
+1134 11-26T06:38 nyt-world | Study Hard, Get Ahead?
+1135 11-26T06:38 abc-au | Gas reservation scheme set to pass parliament in bid to rein in energy costs
+1136 11-26T06:39 espn | Champions League talking points: Was this a good result for Man United?
+1137 11-26T06:39 espn | New coach, same chaos: Man United remain their own worst enemy
+1138 11-26T06:41 abc-au | 'Like a torture chamber': Patients speak out about the horrors of ICU delirium
+1139 11-26T06:42 allafrica | Africa: All of Africa Today - November 26, 2026
+1140 11-26T06:43 scmp | Wife of detained Japanese reporter Yuki Imai pleads for his release from Russia
+1141 11-26T06:44 abc-au | Police did not pass on key information to prison before suicide, inquest hears
+1142 11-26T06:49 arabnews | How GROHE Is rethinking bathroom design for Saudi homes
+1143 11-26T06:49 guardian-intl | Ukraine war briefing: Stop using teargas on battlefield, dozens of countries tell Russia
+1144 11-26T06:50 japantimes | North Korea’s Kim makes rare show of progress with nuclear program
+1145 11-26T06:52 thehindu | Australia’s Digital Duty of Care law: Why Big Tech is under pressure
+1146 11-26T06:53 aljazeera | The world must choose between nuclear abolition and nuclear catastrophe
+1147 11-26T06:53 bbc-sport | Who am I? Plus today's other quizzes
+1148 11-26T06:54 rfi-en | EU rejects new US tariffs targeting industrial overcapacity
+1149 11-26T06:56 france24 | EU leaders face showdown over Ukraine funding as divisions deepen
+1150 11-26T06:56 aljazeera | War and drought threaten livelihoods of Sudan’s farmers
+1151 11-26T06:56 arabnews | Turning consumer trends into market-ready food concepts
+1152 11-26T06:57 euronews | UK discounter Poundland enters administration with 11,000 jobs at risk
+1153 11-26T06:59 arabnews | Oil rises on supply concerns as Iran claims 9 strikes on ships
+1154 11-26T07:00 skysports | ‘I hope they win Ashes 5-0’ – Stokes backs Root and Fleming&apos;s new England
+1155 11-26T07:00 lemonde | Elections législatives en Espagne : l’Andalousie, laboratoire de l’alliance entre la droite et l’extrême droite
+1156 11-26T07:00 scmp | China pushes brain-computer interface breakthroughs as Neuralink advances towards market
+1157 11-26T07:00 scmp | Reopened China-Mongolia-Russia railway expected to boost cross-border trade and tourism
+1158 11-26T07:00 arabnews | Kuwait Fund hosts panel discussion for UN Undersecretary-General for Humanitarian Affairs Tom Fletcher
+1159 11-26T07:00 guardian-intl | Why I love Aix-en-Provence in winter: sweet treats and people watching in the quintessential Provençal city
+1160 11-26T07:00 guardian-intl | Honey by Elizabeth Jenkins review – a rediscovered 60s classic of sex, money and power
+1161 11-26T07:00 guardian-intl | ‘The streets were alive with sonic vibrations’: music and protest in Black London – in pictures
+1162 11-26T07:00 euronews | EU summit: 'Listen to each other,' Costa tells leaders at budget talks
+1163 11-26T07:02 guardian-intl | Elon Musk pledges to give two SpaceX shares to every child in the US
+1164 11-26T07:02 euronews | Europe Today: EU leaders in Brussels for budget talks and Latvian PM Kulbergs on Euronews
+1165 11-26T07:03 japantimes | Man, 70, stabbed to death at Fukuoka bicycle parking lot
+1166 11-26T07:03 timesofisrael | Bad weather pushes Macy’s NYC Thanksgiving Day Parade to Saturday for first time ever
+1167 11-26T07:03 arabnews | Iraq court sentences 8 French nationals to life in prison for joining IS
+1168 11-26T07:03 toi | Govt tells Netflix not to stream Pak series 'Jo Bachay Hain Sang Samait Lo' in India
+1169 11-26T07:04 arabnews | Dubai Capitals see off Desert Vipers by 45 runs in all-round show for first win of season 5
+1170 11-26T07:04 arabnews | Learning in the feed: How TikTok is becoming Saudi Arabia’s informal classroom
+1171 11-26T07:06 arabnews | US efforts have achieved tangible progress between Libyan parties, Boulos tells Asharq Al-Awsat
+1172 11-26T07:06 euronews | Three Iberian cities in Europe's 2027 top 10 for property investors
+1173 11-26T07:12 cna-asia | Singapore&#039;s The Violinist eligible for consideration for Oscars 2027, shortlisted for Critics Choice Award
+1174 11-26T07:13 timesofisrael | Is today&#8217;s antisemitism comparable to Europe in the 1930s? Historians weigh in
+1175 11-26T07:13 euronews | King tides and powerful waves destroy pier and flood homes in California
+1176 11-26T07:14 arabnews | Qatar’s Al-Attiyah wins Leg 3 as Morales retakes Abu Dhabi Desert Challenge lead
+1177 11-26T07:14 euronews | Gaudí's dying wish: New documents reveal Spanish architect's final gift to Sagrada Família
+1178 11-26T07:15 aljazeera | French navy intercepts suspected drug-smuggling semi-submersible
+1179 11-26T07:16 france24 | 'Unacceptable': China, EU among major economies against new US tariffs
+1180 11-26T07:16 jpost | IDF, Shin Bet kill Hamas economy, education chief in Gaza strike
+1181 11-26T07:17 arabnews | Al-Zaidi’s crackdown gains legal backing, no plans to send troops to Kurdistan
+1182 11-26T07:17 cna-asia | India chase Christchurch win to rekindle Word Test Championship hopes
+1183 11-26T07:17 cna-asia | Thai Princess Sirivannavari’s fashion label designs uniforms for The Langham Bangkok
+1184 11-26T07:19 bbc-sport | Knee surgery rules Sinner out of Australian Open
+1185 11-26T07:20 toi | Watch: Army's 4 microlight aircraft land, take off from Gujarat highway stretch
+1186 11-26T07:20 thehindu | U.S. announces new 25% tariffs on India, second-highest in the 14 countries against which action has been taken
+1187 11-26T07:23 theconversation | Grattan on Friday: Labor’s political capital is in deficit. Now it has to find ways to replenish it
+1188 11-26T07:23 toi | Why old ammunition can become a ticking time bomb: The science behind controlled explosions
+1189 11-26T07:24 arabnews | Sudanese families return to Khartoum only to find homes uninhabitable
+1190 11-26T07:24 euronews | Europe’s €2 trillion punch-up: Welcome to the Brussels fight club
+1191 11-26T07:24 bbc-world | DR Congo demands answers over Ugandan general's threats
+1192 11-26T07:26 bbc-sport | The Portuguese second-tier team hosting Celtic in Europe
+1193 11-26T07:28 france24 | Aid cuts to Taliban-ruled Afghanistan further curb women's access to healthcare, education and food
+1194 11-26T07:28 bbc-sport | Why KMI Panel frustrates referees too - and impacts their salary
+1195 11-26T07:30 physorg | Dragonflies feast on other insects during autumn migrations
+1196 11-26T07:30 euronews | Ship transporting 7,000 tonnes of diesel sinks off Ibiza, one crewman dead
+1197 11-26T07:31 bbc-world | Thirteen dead as mine disaster highlights illegal hunt for gold
+1198 11-26T07:34 bbc-world | FedEx plane overshoots Miami runway, causing brief suspension of flights at airport
+1199 11-26T07:34 euronews | Greece creates 20 free day centres for dementia patients and caregivers
+1200 11-26T07:35 arabnews | Recipes for Success: Chef Giovanni Ledon: ‘Everyone is happier after a great plate of noodles’
+1201 11-26T07:36 el-pais | Solo la sociedad civil rinde homenaje a las víctimas en el aniversario del gran incendio de Hong Kong
+1202 11-26T07:37 espn | How did things get so bad for Aaron Rodgers and Mike McCarthy, and what's next?
+1203 11-26T07:37 espn | Steelers cut Aaron Rodgers after QB rips Mike McCarthy in scorched-earth interview
+1204 11-26T07:37 euronews | UniCredit secures final Polish approval for Commerzbank takeover bid
+1205 11-26T07:37 abc-au | Science cancelled and class numbers doubled as mouldy classrooms in WA shut
+1206 11-26T07:38 aljazeera | At least 13 dead in Indonesia gold mine flood as rescue efforts intensify
+1207 11-26T07:40 arabnews | Rescuers battle dark, flooded Indonesian mine as 10 remain missing and 16 dead
+1208 11-26T07:41 aljazeera | DR Congo Ebola cases surpass 12,000 as fighting disrupts response in east
+1209 11-26T07:42 japantimes | Opposition parties submit censure motion against education minister to Senate
+1210 11-26T07:43 aljazeera | Photos: Rallies around the world denounce violence against women
+1211 11-26T07:43 toi | Insurer rejected Scorpio accident claim; consumer court ordered Rs 3.31 lakh payout
+1212 11-26T07:43 bbc-world | Guinea orders residents to clean up the capital months after deadly rubbish dump collapse
+1213 11-26T07:44 espn | Sources corroborate Rodgers' shocking McCarthy allegations: 'It's all true'
+1214 11-26T07:44 espn | Sources: McCarthy has Steelers' full support after Rodgers' bombshell interview
+1215 11-26T07:44 espn | Rams' Kinchens ejected after hit on Watson leaves WR with concussion
+1216 11-26T07:44 espn | LeBron dusts 'off the cape' to save 76ers with triple-double
+1217 11-26T07:44 espn | Romo takes job with sports gambling company co-founded by Paul
+1218 11-26T07:44 espn | USC band won't perform at UCLA game after members vandalized campus
+1219 11-26T07:44 espn | 👀 'Missed quite the afternoon': J.J. Watt, former Steelers react to Rodgers' interview
+1220 11-26T07:44 espn | Parsons 'highly, highly disappointed' with Packers' performance in his return
+1221 11-26T07:44 thehindu | Cyril Ramaphosa wins court bid to overturn impeachment report
+1222 11-26T07:46 straitstimes | Congo’s Ebola cases exceed 12,000 as responders struggle to contain outbreak
+1223 11-26T07:46 straitstimes | Crew member dies after diesel tanker sinks off Ibiza; Spain launches pollution plan
+1224 11-26T07:51 bbc-sport,bbc-top | Four-time MVP Rodgers released and may have played last NFL game
+1225 11-26T07:51 abc-au | Transport minister won't change mind on controversial Matilda Bay ferry terminal
+1226 11-26T07:55 toi | Sharad Pawar hospitalised again, admitted to Breach Candy Hospital in Mumbai
+1227 11-26T07:56 cna-asia | Myanmar won&#039;t comply with &#039;inappropriate&#039; parts of genocide ruling: Leader
+1228 11-26T07:56 japantimes | ANA sets up pilot training firm ahead of expected rise in retirements
+1229 11-26T07:57 scmp | How US-China tech rivalry has been reset by Jensen Huang saga
+1230 11-26T07:58 japantimes | At the Japan Prize, screenings are just the beginning of the conversation
+1231 11-26T07:59 abc-au | Authorities intercept more than 3 tonnes of meth on Pacific 'mothership'

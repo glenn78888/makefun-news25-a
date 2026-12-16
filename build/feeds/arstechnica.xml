@@ -1,0 +1,754 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:media="http://search.yahoo.com/mrss/" >
+    <channel>
+        <title>Ars Technica</title>
+        <atom:link href="https://arstechnica.com/feed/" rel="self" type="application/rss+xml" />
+        <link>https://arstechnica.com</link>
+        <description>Serving the Technologist since 1998. News, reviews, and analysis.</description>
+        <lastBuildDate>Thu, 26 Nov 2026 00:37:05 +0000</lastBuildDate>
+        <language>en-US</language>
+        <sy:updatePeriod>
+            hourly        </sy:updatePeriod>
+        <sy:updateFrequency>
+            1        </sy:updateFrequency>
+        
+<image>
+	<url>https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png</url>
+	<title>Ars Technica</title>
+	<link>https://arstechnica.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+            <item>
+                <title>European spacecraft finds chaotic scene after asteroid deflection experiment</title>
+                <link>https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/</link>
+                                    <comments>https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Stephen Clark]]>
+                </dc:creator>
+                <pubDate>Wed, 25 Nov 2026 22:36:45 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Space]]></category>
+		<category><![CDATA[asteroid]]></category>
+		<category><![CDATA[Dart]]></category>
+		<category><![CDATA[didymos]]></category>
+		<category><![CDATA[Dimorphos]]></category>
+		<category><![CDATA[european space agency]]></category>
+		<category><![CDATA[hera]]></category>
+		<category><![CDATA[planetary defense]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/</guid>
+
+                                    <description>
+                        <![CDATA["DART made a really, really large mess. However, we didn’t really know what kind of mess."]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Four years ago, NASA dispatched a small spacecraft on a suicide mission to show how humanity might deflect an asteroid on a collision course with Earth. The first-of-its-kind experiment <a href="https://arstechnica.com/science/2022/10/dart-mission-successfully-shifted-its-targets-orbit/">worked beautifully</a> as the solar-powered space probe slammed into asteroid Dimorphos, permanently altering its trajectory.</p>
+<p>Using telescopes, astronomers measured changes in the orbit of Dimorphos around a larger asteroid companion named Didymos in the aftermath of NASA's Double Asteroid Redirection Test (DART) mission. The spacecraft released some 10 billion joules of energy as it impacted Dimorphos in September 2022 at more than 13,700 mph (6.14 kilometers per second), shortening the asteroid's 12-hour orbit around Didymos by about 33 minutes, 25 times the most conservative expectation.</p>
+<p>But scientists could only learn so much from DART. The collision destroyed the spacecraft, as expected. DART recorded images as it took aim on Dimorphos, but only faraway telescopes and a <a href="https://arstechnica.com/science/2024/02/analyzing-images-from-a-close-flyby-of-darts-asteroid-impact/">small CubeSat that briefly detected the impact flash</a> could see what happened next.</p><p><a href="https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/">Read full article</a></p>
+<p><a href="https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>30</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/hera_arrival1-1020x648.jpg" type="image/jpeg" medium="image" width="1020" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/hera_arrival1-500x500.jpg" width="500" height="500" />
+<media:credit>European Space Agency</media:credit><media:text>This image from the Hera spacecraft's asteroid framing camera shows Didymos and its smaller companion Dimorphos, revealing the stadium-sized crater created by the impact of NASA's DART spacecraft in 2022.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Google search alternative Kagi launches Gmail rival</title>
+                <link>https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/</link>
+                                    <comments>https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Samuel Axon]]>
+                </dc:creator>
+                <pubDate>Wed, 25 Nov 2026 20:57:09 +0000</pubDate>
+                		<category><![CDATA[Tech]]></category>
+		<category><![CDATA[email]]></category>
+		<category><![CDATA[gmail]]></category>
+		<category><![CDATA[kagi]]></category>
+		<category><![CDATA[Kagi Mail]]></category>
+		<category><![CDATA[proton]]></category>
+		<category><![CDATA[search engines]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/</guid>
+
+                                    <description>
+                        <![CDATA[The pitch is an unusual combination of privacy promises and AI features.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Kagi, a small, Palo Alto, California-based software company that provides a subscription-based search engine as an alternative to Google, has launched a Gmail-like e-mail service. Dubbed Kagi Mail, it makes many of the same claims as the search engine product: privacy, personal data sovereignty, customization, and control.</p>
+<p>Additionally, Kagi is rolling out a calendar as part of the mail service. Right now, both the email and calendar interfaces are web-only, but native Android and iOS apps are planned for the fourth quarter of next year.</p>
+<p>The email interface, currently in public beta, is minimalist. It emphasizes keyboard commands, as well as a private and ad-free experience. (You can see more details in Kagi's <a href="https://blog.kagi.com/kagi-mail-public-beta">blog post</a> about what they mean by private.) Other feature offerings include unlimited aliases and domains, an anti-lock-in policy for user data, 50GB of storage, rule-based filtering with Sieve, an MCP server, and several optional, off-by-default AI features, like chatting with an agent to search email history, do large-scale re-labeling, or define additional filtering rules.</p><p><a href="https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/">Read full article</a></p>
+<p><a href="https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>104</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/kagi-mail-announcement-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/kagi-mail-announcement-500x500.jpg" width="500" height="500" />
+<media:credit>Kagi</media:credit><media:text>This dog is Kagi's mascot; you'll see it on the search engine homepage, too.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Backblaze explains why it&#039;s sharing customer information with advertisers</title>
+                <link>https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/</link>
+                                    <comments>https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Scharon Harding]]>
+                </dc:creator>
+                <pubDate>Wed, 25 Nov 2026 18:38:29 +0000</pubDate>
+                		<category><![CDATA[Biz & IT]]></category>
+		<category><![CDATA[Backblaze]]></category>
+		<category><![CDATA[backup]]></category>
+		<category><![CDATA[cloud]]></category>
+		<category><![CDATA[cloud storage]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/</guid>
+
+                                    <description>
+                        <![CDATA[Backblaze tells Ars it won't share users' backup, storage files with advertisers. ]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Some customers have raised concerns about Backblaze's privacy policy taking effect next month, which says the backup and cloud storage company may sell certain personal information to advertisers.</p>
+<p>Backblaze’s <a href="https://www.backblaze.com/company/policy/privacy-april-2026">current privacy policy</a> says that in addition to the personal information that users may provide, such as their email address when creating an account, it may also “automatically” collect information, such as “your software, the operating system you use when accessing our service, your Internet Protocol address, and the date and time of each request you make to Backblaze.”</p>
+<p>The current policy adds: “Under no circumstances do we rent, trade, or share your address or e-mail address with any other company for their marketing purposes without your consent.” It also makes no mention of advertisers.</p><p><a href="https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/">Read full article</a></p>
+<p><a href="https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>112</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1219679299-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1219679299-500x500.jpg" width="500" height="500" />
+<media:credit>Getty</media:credit><media:text>Employees are doing corruption by giving dirty money to signing contract.</media:text></media:content>
+            </item>
+                    <item>
+                <title>The FCC has authorized SpaceX to deploy 1 million satellites</title>
+                <link>https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/</link>
+                                    <comments>https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Eric Berger]]>
+                </dc:creator>
+                <pubDate>Wed, 25 Nov 2026 18:22:38 +0000</pubDate>
+                		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[Space]]></category>
+		<category><![CDATA[FCC]]></category>
+		<category><![CDATA[orbital data centers]]></category>
+		<category><![CDATA[space]]></category>
+		<category><![CDATA[spacex]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/</guid>
+
+                                    <description>
+                        <![CDATA[This constellation would increase the number of satellites in orbit by roughly 50-fold.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>In an extraordinary decision, the Federal Communications Commission on Wednesday <a href="https://www.google.com/url?q=https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space&amp;source=gmail&amp;ust=1795712186749000&amp;usg=AOvVaw11uJsaaKwqtPLX8HSQmRFk">granted SpaceX</a> conditional authorization to deploy a constellation of up to 1 million Starmind satellites designed to serve as orbital data centers.</p>
+<p>If fully deployed, this constellation would increase the number of satellites in orbit by roughly 50-fold.</p>
+<p>"The United States is moving decisively to ensure that this breakthrough technology creates opportunity, drives investment, and delivers lasting benefits for the American people," FCC Chairman Brendan Carr said in a statement on Wednesday. "This action opens a bold new frontier for the computing infrastructure needed to power America’s leadership and growth."</p><p><a href="https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/">Read full article</a></p>
+<p><a href="https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>156</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/starmind-1152x648.jpeg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/starmind-500x500.jpeg" width="500" height="500" />
+<media:credit>SpaceX</media:credit><media:text>Artist's rendering of the proposed SpaceX Starmind AI1 satellite</media:text></media:content>
+            </item>
+                    <item>
+                <title>Ladybird browser&#039;s first downloadable alpha is surprisingly capable</title>
+                <link>https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/</link>
+                                    <comments>https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Nick Indge]]>
+                </dc:creator>
+                <pubDate>Wed, 25 Nov 2026 17:33:30 +0000</pubDate>
+                		<category><![CDATA[Tech]]></category>
+		<category><![CDATA[Browser Alpha]]></category>
+		<category><![CDATA[Independent Browser Engine]]></category>
+		<category><![CDATA[Ladybird]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/</guid>
+
+                                    <description>
+                        <![CDATA[An independent browser engine arrives on Linux and macOS, and we've tried it.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p><i>Note: At the time of writing, I was unaware of criticism directed at Ladybird creator Andreas Kling’s public statements. Readers interested in this background can find further context in accounts by </i><i><span draggable="true"><a href="https://kvibber.com/reviews/software/ladybird-inclusivity/" target="_blank" rel="noopener noreferrer">Kelson Vibber</a></span></i><i> and </i><i><span draggable="true"><a href="https://drewdevault.com/blog/Cloudflare-and-fascists/" target="_blank" rel="noopener noreferrer">Drew DeVault</a></span></i><i>.</i></p>
+<p>After four years of work to build a browser engine from scratch, the <a href="https://ladybird.org/">Ladybird</a> project released its first <a href="https://ladybird.org/download/">downloadable alpha</a> on November 23, offering prebuilt versions for macOS and Linux. Previously, curious users had to compile the browser themselves from its source. Now it's an installable package with automatic updating.</p>
+<p>Ladybird is most notable for what it isn't: another browser fork. Where Chrome, Edge, Brave, and Opera all run on Google's Blink engine, and Firefox depends on Gecko, Ladybird's rendering engine and its <a href="https://ladybirdbrowser.github.io/libjs-website/">LibJS JavaScript engine</a> were written from scratch. "The engine is our own, built from the ground up, and not a fork," project lead Andreas Kling wrote in Monday's announcement. "The browser around it is modest, but functional."</p><p><a href="https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/">Read full article</a></p>
+<p><a href="https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>98</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Ladybird_Browser_Rendering_Ladybird_Page_wide-1152x648-1795619607.png" type="image/png" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Ladybird_Browser_Rendering_Ladybird_Page_wide-500x500.png" width="500" height="500" />
+<media:credit>Nick Indge</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Etsy clarifies AI terms after seller backlash</title>
+                <link>https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/</link>
+                                    <comments>https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Cyrus Farivar]]>
+                </dc:creator>
+                <pubDate>Wed, 25 Nov 2026 17:12:57 +0000</pubDate>
+                		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Etsy]]></category>
+		<category><![CDATA[training data]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/</guid>
+
+                                    <description>
+                        <![CDATA[One veteran illustrator dismisses revisions as "sugar coating."]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>After backlash from sellers frustrated by Etsy’s new AI policies, which appeared to allow the company to train AI on user artwork, Etsy has now clarified its stance.</p>
+<p>In a note <a href="https://www.etsy.com/news/etsyas-terms-of-use?ref=news">published</a> on Monday, CEO Kruti Patel Goyal discussed recent tweaks to the company's terms of service and admitted that her team "should’ve given you more context on what the updates meant for your creative content."</p>
+<p>“Our recent terms update was meant to reflect the evolving technologies we're using to build better tools and experiences for sellers and the Etsy community,” Goyal wrote this week. “It was not meant to enable us to train AI models for the purpose of creating copycats of your items. We do not and will not do that.”</p><p><a href="https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/">Read full article</a></p>
+<p><a href="https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>59</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2289651678-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2289651678-500x500.jpg" width="500" height="500" />
+<media:credit>Marcin Golba/NurPhoto via Getty Images</media:credit><media:text>Etsy logo sign is seen at a company headquarters building  New York City on August 5, 2026. Etsy is an online marketplace connecting buyers with independent sellers offering handmade, vintage and creative goods. </media:text></media:content>
+            </item>
+                    <item>
+                <title>Ars Live recap: Don’t expect military attacks on data centers to stop</title>
+                <link>https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/</link>
+                                    <comments>https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jeremy Hsu]]>
+                </dc:creator>
+                <pubDate>Wed, 25 Nov 2026 16:47:14 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Tech]]></category>
+		<category><![CDATA[ai data centers]]></category>
+		<category><![CDATA[Amazon Web Services]]></category>
+		<category><![CDATA[ars live]]></category>
+		<category><![CDATA[Ars Live Conversations]]></category>
+		<category><![CDATA[AWS]]></category>
+		<category><![CDATA[big tech]]></category>
+		<category><![CDATA[cloud]]></category>
+		<category><![CDATA[cloud computing]]></category>
+		<category><![CDATA[cloud services]]></category>
+		<category><![CDATA[data centers]]></category>
+		<category><![CDATA[outages]]></category>
+		<category><![CDATA[Russia invasion of Ukraine]]></category>
+		<category><![CDATA[Russia war on Ukraine]]></category>
+		<category><![CDATA[Russian invasion of Ukraine]]></category>
+		<category><![CDATA[Russian war on Ukraine]]></category>
+		<category><![CDATA[Ukraine war]]></category>
+		<category><![CDATA[USA-Iran War]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/</guid>
+
+                                    <description>
+                        <![CDATA[Militaries have many reasons to target data centers and the cloud in wartime.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<div class="ars-video ars-video--horizontal"><div><div class="relative" allow="fullscreen" loading="lazy" src="https://www.youtube.com/embed/xhciziTZdAQ?start=0&amp;wmode=transparent"></div><div class="caption font-impact dusk:text-gray-300 mb-4 mt-2 inline-flex flex-row items-stretch gap-1 text-base leading-tight text-gray-400 dark:text-gray-300">
+    <div class="caption-icon bg-[left_top_5px] w-[10px] shrink-0"></div>
+    <div class="caption-content">
+      Drone attacks on data centers.
+
+          </div>
+  </div>
+</div></div>
+<p>Amazon data centers came under military attack for the first time ever in the Middle East this year, and Russia and Ukraine exchanged an unprecedented flurry of drone strikes on each other’s data centers. To examine what such attacks on data centers mean for the future of cloud services that all modern societies depend upon, Ars <a href="https://www.youtube.com/live/xhciziTZdAQ">hosted a live discussion.</a></p>
+<p>In a conversation with Ars Technica Tech Reporter Jeremy Hsu, <a href="https://www.rusi.org/people/jarnecki">Joseph Jarnecki</a> at the Royal United Services Institute first talked about why public cloud data centers have increasingly become military targets during the 2026 Iran war and the ongoing full-scale Russian invasion of Ukraine:</p>
+<blockquote><p>We see an increasing acknowledgement and fact of dual use in particularly the public cloud, but also just across the board in private cloud data centers as well. The dual use that I refer to is the utilization of compute functions within these data centers—within cloud services—by militaries, for example, to run battlefield management systems, to do their HR, to do their resource management. Once a military uses a piece of civilian infrastructure, at least under international law or in terms of the principles of targeting that are taken forward by militaries, it can sometimes become a military object and is therefore of interest to an adversary, and there's an incentive to target it.</p></blockquote>
+<p>Jarnecki also highlighted the fact that relatively cheap <a href="https://arstechnica.com/gadgets/2026/09/iran-strikes-on-amazon-data-centers-caused-permanent-loss-of-customer-data/">kamikaze drones can inflict disproportionate economic costs</a> and create widespread cloud disruptions when striking data centers:</p><p><a href="https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/">Read full article</a></p>
+<p><a href="https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>27</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/yandex-data-center_sasovo-ryazan-russia.jpg" type="image/jpeg" medium="image">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/yandex-data-center_sasovo-ryazan-russia-500x500.jpg" width="500" height="500" />
+<media:credit>Planet Labs PBC</media:credit><media:text>A satellite image showing damage to an AI data center owned by the Russian tech giant Yandex in the Sasovo region of Russia.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Guilty: Huawei faces steep penalties for stealing T-Mobile, Cisco trade secrets</title>
+                <link>https://arstechnica.com/tech-policy/2026/11/jury-convicts-huawei-of-stealing-us-trade-secrets-evading-iran-sanctions/</link>
+                                    <comments>https://arstechnica.com/tech-policy/2026/11/jury-convicts-huawei-of-stealing-us-trade-secrets-evading-iran-sanctions/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ashley Belanger]]>
+                </dc:creator>
+                <pubDate>Wed, 25 Nov 2026 16:33:45 +0000</pubDate>
+                		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[Huawei]]></category>
+		<category><![CDATA[money laundering]]></category>
+		<category><![CDATA[telecommunications]]></category>
+		<category><![CDATA[trade secrets]]></category>
+		<category><![CDATA[US-China relations]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/jury-convicts-huawei-of-stealing-us-trade-secrets-evading-iran-sanctions/</guid>
+
+                                    <description>
+                        <![CDATA[Huawei didn’t try very hard to hide thefts of US trade secrets, DOJ says.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>On Tuesday, a US jury convicted one of China’s key telecommunications and AI giants, Huawei Technologies, of stealing trade secrets from US tech firms and evading sanctions against Iran.</p>
+<p>Although the longrunning charges stem back to 2018, the verdict coming now threatens to inflame US-China tensions at a sensitive time, just as Donald Trump <a href="https://www.politico.com/news/2026/11/24/trump-tariffs-china-eu-mexico-manufacturing-01181685">prepares to increase tariffs on China</a>. In a <a href="https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy">press release</a>, however, the US Department of Justice celebrated the outcome as critical to protecting the US financial system, the global telecommunications industry, and US national security.</p>
+<p>The jury convicted Huawei of charges including bank fraud, conspiracy to defraud the US, money laundering conspiracy, and “substantive” violations of the International Emergency Economic Powers Act.</p><p><a href="https://arstechnica.com/tech-policy/2026/11/jury-convicts-huawei-of-stealing-us-trade-secrets-evading-iran-sanctions/">Read full article</a></p>
+<p><a href="https://arstechnica.com/tech-policy/2026/11/jury-convicts-huawei-of-stealing-us-trade-secrets-evading-iran-sanctions/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>37</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2306257922-1024x648.jpg" type="image/jpeg" medium="image" width="1024" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2306257922-500x500.jpg" width="500" height="500" />
+<media:credit>Feature China / Contributor | Future Publishing</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Lead azide detonation sends clouds over Iowa as questions of health risks swirl</title>
+                <link>https://arstechnica.com/health/2026/11/army-detonates-tons-of-lead-azide-as-local-residents-brace-for-toxic-plume/</link>
+                                    <comments>https://arstechnica.com/health/2026/11/army-detonates-tons-of-lead-azide-as-local-residents-brace-for-toxic-plume/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Beth Mole]]>
+                </dc:creator>
+                <pubDate>Wed, 25 Nov 2026 15:35:17 +0000</pubDate>
+                		<category><![CDATA[Health]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/health/2026/11/army-detonates-tons-of-lead-azide-as-local-residents-brace-for-toxic-plume/</guid>
+
+                                    <description>
+                        <![CDATA[Prior modeling estimated the plume would cover hundreds of square miles. ]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>In a powerful explosion that launched gray-white clouds over southeastern Iowa, the Army detonated 68 barrels containing 9,700 pounds (4.4 tons) of degraded lead azide on Wednesday at about 9 am CT, preventing a spontaneous unmitigated explosion of the crystallized, highly unstable compound.</p>
+<p>The detonation occurred at the Iowa Army Ammunition Plant (IAAAP) in Middletown, Iowa, a town of fewer than 400 people. Residents within a 5-mile area of the facility were advised to evacuate, while people farther out were told to shelter in place, close windows and doors tightly, turn off fans, and set indoor air systems to recirculate.</p>
+<p><a href="https://www.kwqc.com/2026/11/25/what-know-about-us-armys-lead-azide-detonation-how-watch/">Local Iowa outlet KWQC</a> caught the plume from the two earth-covered containers, which were detonated simultaneously. A KWQZ journalist, at a reportedly safe distance from the blast, said on the live broadcast that he could see and then feel the shockwave roll through the crop field in which he was standing. He put a mask on for the rest of the broadcast.</p><p><a href="https://arstechnica.com/health/2026/11/army-detonates-tons-of-lead-azide-as-local-residents-brace-for-toxic-plume/">Read full article</a></p>
+<p><a href="https://arstechnica.com/health/2026/11/army-detonates-tons-of-lead-azide-as-local-residents-brace-for-toxic-plume/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>298</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-1024x648.jpg" type="image/jpeg" medium="image" width="1024" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-500x500.jpg" width="500" height="500" />
+<media:credit>Scott Olson/Getty</media:credit><media:text>MIDDLETOWN, IOWA - NOVEMBER 25: Debris flies into the air after the Army detonated several tons of highly-volatile, degraded lead azide on the grounds of the Iowa Army Ammunition Plant on November 25, 2026 in Middletown, Iowa. </media:text></media:content>
+            </item>
+                    <item>
+                <title>A familiar Iranian hacking group has found a new way to cause chaos</title>
+                <link>https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/</link>
+                                    <comments>https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Tom Wilson, Financial Times]]>
+                </dc:creator>
+                <pubDate>Wed, 25 Nov 2026 14:29:43 +0000</pubDate>
+                		<category><![CDATA[Security]]></category>
+		<category><![CDATA[cybersecurity]]></category>
+		<category><![CDATA[freezer hack]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Iran Revolutionary Guard Corps]]></category>
+		<category><![CDATA[iranian state hackers]]></category>
+		<category><![CDATA[syndication]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/</guid>
+
+                                    <description>
+                        <![CDATA[France blames an Iranian cyber unit for sabotaging hundreds of supermarket freezers.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>One night in October, hackers staged <a href="https://arstechnica.com/security/2026/10/fridge-hack-costing-millions-and-sparking-fires-stemmed-from-poor-security/">one of the most unusual cyber attacks in history</a>: cranking up the temperature in refrigeration systems at hundreds of supermarkets across France and destroying millions of euros of food.</p>
+<p>Hackers have targeted commercial fridges and freezers before, but never at this scale and never in the heart of Europe. The brazen attack left cyber professionals unsure as to who might have executed such a madcap operation. But French intelligence agencies found traces of Farsi and other clues in the digital trail pointing to an elite hacking unit of the Islamic Revolutionary Guard Corps.</p>
+<p>The unit allegedly behind the hack, Shahid Kaveh, was already well known to Western intelligence agencies. Named after Mahmoud Kaveh, an Iranian commander who died during the 1980s Iran-Iraq war, it is one of several hacking units overseen by the Revolutionary Guards’ Cyber Electronic Command.</p><p><a href="https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/">Read full article</a></p>
+<p><a href="https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>64</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/freezer-cleanup-1024x648.jpg" type="image/jpeg" medium="image" width="1024" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/freezer-cleanup-500x500.jpg" width="500" height="500" />
+<media:credit>Johan Nilsson/Getty Images</media:credit><media:text>Employees empty freezers to load shopping carts with frozen goods that have to be thrown away at ICA Kvantum supermarket in Sjoebo, Sweden on November 2, 2026 after a hacker attack raised the temperature in the freezers to 50° C. </media:text></media:content>
+            </item>
+                    <item>
+                <title>AI may soon change what it means to be a theoretical physicist</title>
+                <link>https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Dan Kagan-Kans, Understanding AI]]>
+                </dc:creator>
+                <pubDate>Wed, 25 Nov 2026 12:00:28 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[frontier models]]></category>
+		<category><![CDATA[Physics]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/</guid>
+
+                                    <description>
+                        <![CDATA[Frontier AI is already solving problems that once took top physicists a full day.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>About six months ago, Suvrat Raju, a professor of theoretical physics at the International Centre for Theoretical Sciences in Bengaluru, India, asked a frontier AI model to solve a physics problem. He didn’t ask because he needed to know the answer. He had actually solved this particular problem already. But he had never published the solution—which made it a perfect question to test how good AI was at physics.</p>
+<p>LLMs have been trained on the whole Internet, so if a physics problem has been discussed online, it’s likely the model already knows about it and may have memorized the answer. So a fair test of AI capabilities needs to focus on problems that have never appeared online.</p>
+<p>The model didn’t answer Raju’s problem correctly, but it did better than he expected—well, enough to get him thinking that the experiment should be repeated and formalized. With the help of a colleague, he set out to create a theoretical physics benchmark for AI.</p><p><a href="https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>96</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/physics-and-ai-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/physics-and-ai-500x500.jpg" width="500" height="500" />
+<media:credit>Aurich Lawson | Getty Images</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Half of NASA&#039;s aging Mars fleet knocked offline by technical issues</title>
+                <link>https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/</link>
+                                    <comments>https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Stephen Clark]]>
+                </dc:creator>
+                <pubDate>Tue, 24 Nov 2026 22:50:11 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Space]]></category>
+		<category><![CDATA[jet propulsion laboratory]]></category>
+		<category><![CDATA[Mars]]></category>
+		<category><![CDATA[Mars 2020]]></category>
+		<category><![CDATA[mars odyssey]]></category>
+		<category><![CDATA[Mars Perseverance]]></category>
+		<category><![CDATA[NASA]]></category>
+		<category><![CDATA[planetary science]]></category>
+		<category><![CDATA[solar system]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/</guid>
+
+                                    <description>
+                        <![CDATA[Perseverance is having trouble transmitting to Earth. Odyssey is rapidly burning through its waning fuel supply.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Two of NASA's four missions operating at Mars have <a href="https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/">suspended science operations</a> after encountering separate technical issues in recent weeks.</p>
+<p>The missions affected by the outages<span class="s1">—</span>hopefully temporary<span class="s1">—</span>are NASA's Perseverance rover and Odyssey orbiter. Both are operating beyond their original design lifetimes. Perseverance is in its sixth year exploring the surface of Mars, having collected rock and soil samples for eventual return to Earth. The rover is now studying the rim of a crater that once contained an ancient lake of liquid water. Odyssey arrived in orbit around Mars in 2001 and is the longest-lived Mars mission in history.</p>
+<h2>Losing its voice</h2>
+<p>The problem on Perseverance stems from the rover's communications system. The rover has two redundant UHF radios for high-rate communications with a fleet of orbiters that relay data to Earth. A separate X-band system is available for direct-to-Earth communications at a lower data rate.</p><p><a href="https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/">Read full article</a></p>
+<p><a href="https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>47</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/PIA26752-1152x648-1795552223.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/PIA26752-500x500.jpg" width="500" height="500" />
+<media:credit>NASA/JPL-Caltech/MSSS</media:credit><media:text>NASA’s Perseverance looks down at a rocky outcrop nicknamed “Arathusa” in this selfie mosaic created using images taken from the vehicle's robotic arm.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Microsoft&#039;s historic cloud outage exposed an engineering “fog of war”</title>
+                <link>https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/</link>
+                                    <comments>https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Nick Indge]]>
+                </dc:creator>
+                <pubDate>Tue, 24 Nov 2026 22:36:28 +0000</pubDate>
+                		<category><![CDATA[Tech]]></category>
+		<category><![CDATA[Amanda Silver]]></category>
+		<category><![CDATA[Jason Henderson]]></category>
+		<category><![CDATA[microsoft outage]]></category>
+		<category><![CDATA[MS365]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/</guid>
+
+                                    <description>
+                        <![CDATA[Internal memos reveal a “Code Red” overhaul and ambitious one-hour recovery goals.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>According to internal memos reviewed <a href="https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/">by Reuters</a>, Microsoft has declared a "Code Red" overhaul of its engineering response practices after the <a href="https://arstechnica.com/gadgets/2026/11/microsoft-details-how-three-problems-combined-for-a-global-outage/">November 12 outage</a> that lost access to Exchange Online, Teams, and Outlook for users worldwide.</p>
+<p>Per the memos, Microsoft 365 Core President Jason Henderson described the outage as having the most customer impact in the history of Exchange Online. In a separate memo, Henderson wrote that an urgent production fix in a recent incident took five to six days to reach worldwide saturation. Microsoft's target for its most urgent security fixes is to move from detection to safe worldwide deployment in one hour. "Needless to say, we aren't here yet," Henderson wrote.</p>
+<p>The memos, which Reuters reviewed but Microsoft has not published, outline the response to the November 12 disruption. The company's <a href="https://tianyin.github.io/misc/pir_microsoft_365_11-12-2026.pdf">post-incident report</a>, dated November 20, attributed the downtime to an undetected Windows scalability defect introduced in July, which caused lock contention in the gateway processes. A Teams traffic failover then dumped additional load onto infrastructure already under stress, as maintenance had left nearly 14 percent of gateway server capacity offline at the time of the incident.</p><p><a href="https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/">Read full article</a></p>
+<p><a href="https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>105</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Microsoft_CDOC_featured-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Microsoft_CDOC_featured-500x500.jpg" width="500" height="500" />
+<media:credit>Microsoft</media:credit></media:content>
+            </item>
+                    <item>
+                <title>What&#039;s going on with the Riemann hypothesis?</title>
+                <link>https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[John Timmer]]>
+                </dc:creator>
+                <pubDate>Tue, 24 Nov 2026 20:34:53 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Anthropic]]></category>
+		<category><![CDATA[Claude]]></category>
+		<category><![CDATA[math]]></category>
+		<category><![CDATA[proofs]]></category>
+		<category><![CDATA[Reimann hypothesis]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/</guid>
+
+                                    <description>
+                        <![CDATA[A new AI-assisted proof seems to be solid, but we're not sure what it tells us.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Last week, news broke that a mathematician had used AI to help crack one of the biggest outstanding problems in math: a proof of <a href="https://en.wikipedia.org/wiki/Riemann_hypothesis">the Riemann hypothesis</a>. The news follows several other major breakthroughs in math that have either been enabled by or managed entirely by large language model-based systems, a development that has left the entire field of mathematics in a state of upset.</p>
+<p>It's too early to say much about the proof itself—mathematicians are still in the process of digesting it. But we can say a little about how the proof came about, and what it tells us about the state of math.</p>
+<h2>Tackling Riemann</h2>
+<p>The Riemann hypothesis dates from the mid-1800s and was formulated by (you will be surprised to learn) Bernhard Riemann. There's not an obvious way to describe the details of the actual hypothesis simply, but it has implications for the distribution of prime numbers. This gives it significance for areas ranging from number theory to cryptography. As Wikipedia accurately states, "It is considered by pure mathematicians to be one of the most important problems in the field."</p><p><a href="https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>215</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-220180413-1152x648.jpeg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-220180413-500x500.jpeg" width="500" height="500" />
+<media:credit>Kenishirotie</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Back-to-back measles deaths is our new reality; US tally now at 14</title>
+                <link>https://arstechnica.com/health/2026/11/measles-death-toll-rises-to-14-as-national-case-tally-nears-6000/</link>
+                                    <comments>https://arstechnica.com/health/2026/11/measles-death-toll-rises-to-14-as-national-case-tally-nears-6000/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Beth Mole]]>
+                </dc:creator>
+                <pubDate>Tue, 24 Nov 2026 20:00:18 +0000</pubDate>
+                		<category><![CDATA[Health]]></category>
+		<category><![CDATA[cases]]></category>
+		<category><![CDATA[deaths]]></category>
+		<category><![CDATA[measles]]></category>
+		<category><![CDATA[MMR]]></category>
+		<category><![CDATA[outbreak]]></category>
+		<category><![CDATA[vaccine]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/health/2026/11/measles-death-toll-rises-to-14-as-national-case-tally-nears-6000/</guid>
+
+                                    <description>
+                        <![CDATA[Wisconsin reports 3rd measles death today; Pennsylvania reported its 9th yesterday.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Last week, international health authorities formally announced that the US had lost its measles-elimination status, meaning that the virus is once again endemic. But the official determination is a bit like getting the technical readout of a cracked dam while the country is already feet under water.</p>
+<p>The national tally of measles cases is nearing 6,000 for the year, the highest count since 1991. Transmission is widespread, with 47 states and jurisdictions reporting cases. There have been 43 outbreaks this year, which account for 96 percent of the cases. Four states have case counts above 500, including Pennsylvania, which leads with <a href="https://www.pa.gov/agencies/health/diseases-conditions/infectious-disease/measles">1,638 cases as of November 23</a>. Nearly 650 people have been hospitalized nationwide. As of today, 14 people have died.</p>
+<h2>Deaths and transmission</h2>
+<p>On November 23, Pennsylvania's health department announced its ninth confirmed death, an unvaccinated resident of Centre County. On November 24, Wisconsin reported its <a href="https://www.dhs.wisconsin.gov/news/releases/112426.htm">third measles death</a>, an adult in Lafayette County. The report follows two other deaths in the state, <a href="https://www.dhs.wisconsin.gov/news/releases/110526.htm">an infant</a> and <a href="https://www.dhs.wisconsin.gov/news/releases/111326.htm">a child</a>. New York has also reported a <a href="https://publications.aap.org/aapnews/news/36693/AAP-president-Child-s-death-in-New-York-another?autologincheck=redirected">death, which was of a 7-month-old baby</a>. On November 20, Virginia reported the death of <a href="https://www.vdh.virginia.gov/news/public-relations-contacts/2026-news-releases/vdh-1st-measles-death-2026/">a child between the age of 0 and 4</a>.</p><p><a href="https://arstechnica.com/health/2026/11/measles-death-toll-rises-to-14-as-national-case-tally-nears-6000/">Read full article</a></p>
+<p><a href="https://arstechnica.com/health/2026/11/measles-death-toll-rises-to-14-as-national-case-tally-nears-6000/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>90</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2025/02/GettyImages-2152300024-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2025/02/GettyImages-2152300024-500x500.jpg" width="500" height="500" />
+<media:credit>Getty | Natalya Maisheva</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Amazon drone crashes on garage after delivering shampoo, draws FAA probe</title>
+                <link>https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/</link>
+                                    <comments>https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jeremy Hsu]]>
+                </dc:creator>
+                <pubDate>Tue, 24 Nov 2026 18:47:57 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Tech]]></category>
+		<category><![CDATA[AI drones]]></category>
+		<category><![CDATA[Amazon]]></category>
+		<category><![CDATA[amazon drones]]></category>
+		<category><![CDATA[delivery drones]]></category>
+		<category><![CDATA[drones]]></category>
+		<category><![CDATA[FAA]]></category>
+		<category><![CDATA[Federal Aviation Administration]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/</guid>
+
+                                    <description>
+                        <![CDATA[Amazon says Prime Air drones made “hundreds of thousands” of deliveries in 2026.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>An Amazon delivery drone that clipped a fiber-optic line before crashing onto a garage roof is now the subject of an investigation by the US Federal Aviation Administration. It’s the latest delivery drone mishap caught on video as Amazon and other companies are ramping up such aerial delivery operations across the United States.</p>
+<p>The November 20 incident began with Jim Brennan and his wife, residents of Huntington Woods, Michigan, placing an order for shampoo and being surprised by a notification about the package arriving by drone within seven minutes, according to <a href="https://www.wxyz.com/news/amazon-delivery-drone-crashes-into-huntington-woods-garage-after-completing-a-shampoo-delivery">WXYZ 7 News Detroit</a>. After the drone dropped the package into Brennan’s backyard, it lost a propeller when it caught on fiber-optic cable and floundered sideways before getting pinned between the neighbor’s garage roof and some power lines.</p>
+<p>“Like a sick bird, it tried to go up, it tried to get out of here,” Brennan told WXYZ 7.</p><p><a href="https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/">Read full article</a></p>
+<p><a href="https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>127</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/prime-air-mk30-drone-package-loading-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/prime-air-mk30-drone-package-loading-500x500.jpg" width="500" height="500" />
+<media:credit>Amazon</media:credit><media:text>An Amazon worker loads a package onto a Prime Air MK30 delivery drone.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Amazon discovers Falcon 9 and Ariane 6 can deliver when nobody else can</title>
+                <link>https://arstechnica.com/space/2026/11/amazon-surges-launches-with-rival-spacex-after-ula-fails-to-deliver/</link>
+                                    <comments>https://arstechnica.com/space/2026/11/amazon-surges-launches-with-rival-spacex-after-ula-fails-to-deliver/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Stephen Clark]]>
+                </dc:creator>
+                <pubDate>Tue, 24 Nov 2026 18:30:36 +0000</pubDate>
+                		<category><![CDATA[Space]]></category>
+		<category><![CDATA[Amazon]]></category>
+		<category><![CDATA[amazon leo]]></category>
+		<category><![CDATA[ariane 6]]></category>
+		<category><![CDATA[Arianespace]]></category>
+		<category><![CDATA[broadband]]></category>
+		<category><![CDATA[Commercial space]]></category>
+		<category><![CDATA[falcon 9]]></category>
+		<category><![CDATA[launch]]></category>
+		<category><![CDATA[megaconstellation]]></category>
+		<category><![CDATA[spacex]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/space/2026/11/amazon-surges-launches-with-rival-spacex-after-ula-fails-to-deliver/</guid>
+
+                                    <description>
+                        <![CDATA[Amazon has hundreds of satellites in storage waiting for rides to space.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>A European Ariane 6 launcher propelled 36 satellites into orbit for the Amazon Leo broadband constellation Tuesday, continuing the network's build-out after 40 satellites were lost earlier this month during a <a href="https://arstechnica.com/space/2026/11/vulcan-rocket-fails-during-launch-dealing-major-blow-to-spacex-competitors/">failure of United Launch Alliance's Vulcan rocket</a>.</p>
+<p>The launch was an important rebound for Amazon, bringing the Amazon Leo fleet to 432 satellites as the company seeks to fill the void left by the grounding of ULA's Vulcan rocket, Amazon's primary launch provider. Now, an Amazon official tells Ars it is accelerating several Falcon 9 launches the company has purchased from SpaceX, which also owns the Starlink satellite network that Amazon seeks to dethrone.</p>
+<p>The next Falcon 9 launch for Amazon Leo is now planned for December, Amazon said, moved forward from its previous launch date next year. Several more Falcon 9s are scheduled to launch Amazon Leo satellites in rapid succession after the December flight.</p><p><a href="https://arstechnica.com/space/2026/11/amazon-surges-launches-with-rival-spacex-after-ula-fails-to-deliver/">Read full article</a></p>
+<p><a href="https://arstechnica.com/space/2026/11/amazon-surges-launches-with-rival-spacex-after-ula-fails-to-deliver/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>87</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/HSH9kiAbUAAzHdZ-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/HSH9kiAbUAAzHdZ-500x500.jpg" width="500" height="500" />
+<media:credit>SpaceX</media:credit><media:text>File photo of a Falcon 9 launch from Cape Canaveral Space Force Station, Florida.</media:text></media:content>
+            </item>
+                    <item>
+                <title>How brewers can protect beers from smoke-tainted hops</title>
+                <link>https://arstechnica.com/science/2026/11/how-brewers-can-protect-beers-from-smoke-tainted-hops/</link>
+                                    <comments>https://arstechnica.com/science/2026/11/how-brewers-can-protect-beers-from-smoke-tainted-hops/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Tue, 24 Nov 2026 18:18:37 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[agriculture]]></category>
+		<category><![CDATA[beer]]></category>
+		<category><![CDATA[brewing]]></category>
+		<category><![CDATA[chemistry]]></category>
+		<category><![CDATA[Food science]]></category>
+		<category><![CDATA[hops]]></category>
+		<category><![CDATA[smoke taint]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/11/how-brewers-can-protect-beers-from-smoke-tainted-hops/</guid>
+
+                                    <description>
+                        <![CDATA[Study: Brewers can still use up to 50% of smoke-tainted hops without affecting beer taste and aroma.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<div class="ars-video ars-video--horizontal"><div><div class="relative" allow="fullscreen" loading="lazy" src="https://www.youtube.com/embed/4ib5JE8v7Uc?start=0&amp;wmode=transparent"></div></div></div>
+<p>The <a href="https://en.wikipedia.org/wiki/2020_Oregon_wildfires">2020 Oregon wildfires</a> burned over 1 million acres, destroyed thousands of structures, and killed 11 people. Smoke from the fires spread across the entire region; this "smoke taint" adversely affected not only <a href="https://owri.oregonstate.edu/smoke-exposure">local wine production</a>, but also hops grown for beer brewing. Since the Pacific Northwest produces more than 95 percent of US hops and about 40 percent of the global supply, the potential economic impact is significant.</p>
+<p>That's why Oregon State University (OSU) scientists have been studying how brewers could offset the negative impacts of smoke taint while still incorporating affected hops in their brews. Most recently, they found that it all depends on the quantity of tainted hops that are included and when hops are added during the brewing process, according to a <a href="https://www.tandfonline.com/doi/full/10.1080/03610470.2026.2749166">new paper</a> published in the Journal of the American Society of Brewing Chemists.</p>
+<p>As <a href="https://arstechnica.com/science/2025/07/rice-could-be-key-to-brewing-better-non-alcoholic-beer/">previously reported</a>, the chemistry of brewing beer is a very active area of research. For instance, <a href="https://arstechnica.com/science/2018/10/how-to-get-that-great-hoppy-beer-taste-without-the-exploding-bottles/">in 2018</a>, OSU chemist Thomas Shellhammer—who also co-authored this latest paper—<a href="https://pubs.acs.org/jafcau/article-abstract/66/34/9121/1451511/Evidence-of-Dextrin-Hydrolyzing-Enzymes-in-Cascade?redirectedFrom=fulltext">identified</a> the growing popularity of "<a href="https://beer.fandom.com/wiki/Dry_hopping">dry hopping</a>" (adding hops after fermentation, common for pale ales) among craft brewers as the likely culprit of the exploding beer bottle phenomenon.</p><p><a href="https://arstechnica.com/science/2026/11/how-brewers-can-protect-beers-from-smoke-tainted-hops/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/11/how-brewers-can-protect-beers-from-smoke-tainted-hops/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>48</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/hops3-1152x648-1795358176.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/hops3-500x500.jpg" width="500" height="500" />
+<media:credit>Ellie Lafferty</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Kalshi makes “difficult decision” to halt Utah trading after losing court fights</title>
+                <link>https://arstechnica.com/tech-policy/2026/11/kalshi-makes-difficult-decision-to-halt-utah-trading-after-losing-court-fights/</link>
+                                    <comments>https://arstechnica.com/tech-policy/2026/11/kalshi-makes-difficult-decision-to-halt-utah-trading-after-losing-court-fights/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ashley Belanger]]>
+                </dc:creator>
+                <pubDate>Tue, 24 Nov 2026 18:03:58 +0000</pubDate>
+                		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[Kalshi]]></category>
+		<category><![CDATA[online gambling]]></category>
+		<category><![CDATA[prediction market]]></category>
+		<category><![CDATA[sports betting]]></category>
+		<category><![CDATA[Utah]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/kalshi-makes-difficult-decision-to-halt-utah-trading-after-losing-court-fights/</guid>
+
+                                    <description>
+                        <![CDATA[Kalshi’s pause in Utah draws cheers as critics bash ads and boo insider trading.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Kalshi made the “difficult decision” to pause operations in Utah after losing a court fight to block the state’s ongoing enforcement actions under Utah gambling laws, Kalshi spokesperson Jacki McGavick said Monday.</p>
+<p>It seems Kalshi’s legal troubles in Utah have become too much for the prediction market platform to gamble on continued operations there. In Utah, several lawsuits are still playing out, and Kalshi also lost a bid to persuade a federal appeals court to block those cases until the appeal is resolved.</p>
+<p>Kalshi also wasn’t saved by an emergency motion from the Commodity Futures Trading Commission—which argues that the CFTC has exclusive jurisdiction over prediction market trading. At this time, the federal district court has not granted that motion to block Utah’s enforcement actions, either.</p><p><a href="https://arstechnica.com/tech-policy/2026/11/kalshi-makes-difficult-decision-to-halt-utah-trading-after-losing-court-fights/">Read full article</a></p>
+<p><a href="https://arstechnica.com/tech-policy/2026/11/kalshi-makes-difficult-decision-to-halt-utah-trading-after-losing-court-fights/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>81</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1010796264-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1010796264-500x500.jpg" width="500" height="500" />
+<media:credit>Mitch Diamond | Photodisc</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Tidal announces ban on AI-generated music; 27 million tracks will be deleted</title>
+                <link>https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ryan Whitwam]]>
+                </dc:creator>
+                <pubDate>Tue, 24 Nov 2026 17:34:34 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[music streaming]]></category>
+		<category><![CDATA[tidal]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/</guid>
+
+                                    <description>
+                        <![CDATA[AI songs account for 6.3 percent of Tidal's catalog, but it's about to be zero.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Most streaming music providers have opted to label AI-generated content on their platforms, and until now, Tidal was one of them. However, the company is about to take a harder stance. Tidal <a href="https://x.com/TIDAL/status/2125233598714487170">announced</a> that in the coming weeks, it will fully ban AI music because of the harm it does to human artists.</p>
+<p>Tidal debuted its initial AI policy in July 2026, which included labeling and demonetizing all songs created entirely with AI. That wasn't enough to stem the tide of AI slop, though. Over the past 90 days, Tidal reports that 43 percent of new uploads were completely AI-generated. On November 6, new uploads to Tidal hit a whopping 60 percent AI-generated.</p>
+<p>As things stand, Tidal hosts 27 million tracks labeled as AI, all of which were obviously added in the past couple of years. That accounts for 6.3 percent of Tidal's total catalog. On December 9, Tidal will delete all those songs. The streamer notes this will have essentially no negative impact, because 96 percent of AI-labeled tracks got zero plays in the past 90 days. Throughout its announcement, Tidal is careful to stipulate that it's only talking about music that has been <em>fully</em> created by AI. Artists can still use AI tools as long as the final product contains human elements.</p><p><a href="https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>93</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1083228790-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1083228790-500x500.jpg" width="500" height="500" />
+<media:credit>Thomas Trutschel/Photothek via Getty Images</media:credit></media:content>
+            </item>
+            </channel>
+</rss>

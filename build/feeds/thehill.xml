@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	
+	xmlns:georss="http://www.georss.org/georss"
+	xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#"
+	xmlns:dcterms="http://purl.org/dc/terms/"
+>
+
+<channel>
+	<title>Just In News</title>
+	<atom:link href="https://thehill.com/news/feed/" rel="self" type="application/rss+xml" />
+	<link>https://thehill.com</link>
+	<description>Unbiased Politics News</description>
+	<lastBuildDate>Thu, 26 Nov 2026 03:40:37 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.9.12</generator>
+
+<image>
+	<url>https://thehill.com/wp-content/uploads/sites/2/2023/03/cropped-favicon-512px-1.png?w=32</url>
+	<title>Just In News</title>
+	<link>https://thehill.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Hochul declares state of emergency in New York counties ahead of Thanksgiving storm</title>
+		<link>https://thehill.com/homenews/state-watch/6244382-hochul-declares-thanksgiving-emergency/</link>
+		
+		<dc:creator><![CDATA[Mira Bhakta]]></dc:creator>
+		<pubDate>Thu, 26 Nov 2026 03:40:32 +0000</pubDate>
+		<category><![CDATA[State Watch]]></category>		
+		<guid isPermaLink="false">https://thehill.com/?p=6244382</guid>
+
+					<description><![CDATA[New York Gov. Kathy Hochul (D) declared a state of emergency Wednesday in certain counties of the Empire State ahead of a forecasted Thanksgiving storm, which has already disrupted travel in the area. “I’m declaring a State of Emergency for New York City and Nassau, Suffolk and Westchester counties as a powerful Thanksgiving storm approaches,”...]]></description>
+		
+		
+		
+		<enclosure url="https://thehill.com/wp-content/uploads/sites/2/2025/10/AP25294699189281-e1761676662835.jpg?w=900" type="image/jpeg" length="100257" />
+<dcterms:modified>2026-11-26T03:40:37+00:00</dcterms:modified>
+	</item>
+		<item>
+		<title>Judge sides against Democrats on taxpayer-funded pro-Trump ads</title>
+		<link>https://thehill.com/regulation/court-battles/6244361-judge-denies-dnc-ad-challenge/</link>
+		
+		<dc:creator><![CDATA[Mira Bhakta]]></dc:creator>
+		<pubDate>Thu, 26 Nov 2026 03:09:54 +0000</pubDate>
+		<category><![CDATA[Court Battles]]></category>		<category><![CDATA[Administration]]></category>
+		
+		<guid isPermaLink="false">https://thehill.com/?p=6244361</guid>
+
+					<description><![CDATA[A federal judge sided against the Democratic National Committee (DNC) in their case regarding the administration’s taxpayer-funded pro-President Trump advertisements that played earlier this year, according to new court filings. The DNC previously argued that the ads would affect the outcome of November’s midterm election. A federal judge issued a temporary restraining order that required...]]></description>
+		
+		
+		
+		<enclosure url="https://thehill.com/wp-content/uploads/sites/2/2026/11/trump_donald_11242026_AP26328738998909-2.jpg?w=900" type="image/jpeg" length="579826" />
+<dcterms:modified>2026-11-26T03:11:19+00:00</dcterms:modified>
+	</item>
+		<item>
+		<title>Judge blocks FCC from early renewal of ABC licenses</title>
+		<link>https://thehill.com/regulation/court-battles/6244298-judge-blocks-fcc-from-early-renewal-of-abc-licenses/</link>
+		
+		<dc:creator><![CDATA[Mira Bhakta]]></dc:creator>
+		<pubDate>Thu, 26 Nov 2026 02:01:56 +0000</pubDate>
+		<category><![CDATA[Court Battles]]></category>		
+		<guid isPermaLink="false">https://thehill.com/?p=6244298</guid>
+
+					<description><![CDATA[A federal judge blocked the Federal Communications Commission (FCC) from its early renewal of ABC’s broadcast licenses. U.S. District Judge Loren AliKhan, a Biden-era appointee, granted a preliminary injunction Wednesday night that prohibited the FCC from taking any more actions on ABC’s early license review, dismissing the agency’s lawsuit on jurisdictional grounds. “Given the extreme,...]]></description>
+		
+		
+		
+		<enclosure url="https://thehill.com/wp-content/uploads/sites/2/2026/05/OP_Carr-ABC_050626_GN-Getty_Patrick-Fallon.jpg?w=900" type="image/jpeg" length="722036" />
+<dcterms:modified>2026-11-26T02:02:02+00:00</dcterms:modified>
+	</item>
+		<item>
+		<title>Shelter-in-place order lifted after Iowa lead azide detonation</title>
+		<link>https://thehill.com/homenews/administration/6244295-middletown-shelter-order-lifted/</link>
+		
+		<dc:creator><![CDATA[Finya Swai]]></dc:creator>
+		<pubDate>Thu, 26 Nov 2026 01:45:46 +0000</pubDate>
+		<category><![CDATA[Administration]]></category>		
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Iowa detonation]]></category>
+		<category><![CDATA[lead azide]]></category>
+		<guid isPermaLink="false">https://thehill.com/?p=6244295</guid>
+
+					<description><![CDATA[Federal officials lifted a shelter-in-place order in Middletown, Iowa, on Wednesday after the Army carried out a controlled detonation of unstable explosive material at the Iowa Ammunition Plant. In a joint statement, six federal agencies — the U.S. Army; the Department of Health and Human Services; the Environmental Protection Agency; the Bureau of Alcohol, Tobacco,...]]></description>
+		
+		
+		
+		<enclosure url="https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26329516089883-e1795633155687.jpg?w=900" type="image/jpeg" length="110697" />
+<dcterms:modified>2026-11-26T01:57:12+00:00</dcterms:modified>
+	</item>
+		<item>
+		<title>Musk appeals $2.6B Twitter fraud verdict: Report</title>
+		<link>https://thehill.com/regulation/court-battles/6244265-musk-appeals-twitter-fraud-verdict-report/</link>
+		
+		<dc:creator><![CDATA[Finya Swai]]></dc:creator>
+		<pubDate>Thu, 26 Nov 2026 01:31:35 +0000</pubDate>
+		<category><![CDATA[Court Battles]]></category>		
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Technology]]></category>
+		<guid isPermaLink="false">https://thehill.com/?p=6244265</guid>
+
+					<description><![CDATA[Elon Musk is asking a federal appeals court to overturn a jury verdict that found he defrauded Twitter shareholders ahead of his $44 billion acquisition of the social media company in 2022 by driving down its stock price. In a brief filed Monday night with the U.S. Court of Appeals for the 9th Circuit, Musk’s...]]></description>
+		
+		
+		
+		<enclosure url="https://thehill.com/wp-content/uploads/sites/2/2026/11/Photo_Split-34.png?w=900" type="image/png" length="1765068" />
+<dcterms:modified>2026-11-26T01:46:23+00:00</dcterms:modified>
+	</item>
+		<item>
+		<title>EU &#039;strongly rejects&#039; rationale behind Trump&#039;s tariffs</title>
+		<link>https://thehill.com/policy/international/6244220-eu-rejects-us-tariff-proposal/</link>
+		
+		<dc:creator><![CDATA[Finya Swai]]></dc:creator>
+		<pubDate>Thu, 26 Nov 2026 00:24:34 +0000</pubDate>
+		<category><![CDATA[International]]></category>		
+		<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://thehill.com/?p=6244220</guid>
+
+					<description><![CDATA[The European Union on Wednesday pushed back against the Trump administration’s allegations that the bloc’s industrial policies are contributing to a global oversupply of manufactured goods, after the U.S. proposed imposing 15 percent tariffs on imports from its 27 member countries. The European Commission rejected the findings of a months-long investigation by the Office of...]]></description>
+		
+		
+		
+		<enclosure url="https://thehill.com/wp-content/uploads/sites/2/2026/08/AP26238752056355-e1787836032947.jpg?w=900" type="image/jpeg" length="110035" />
+<dcterms:modified>2026-11-26T00:41:26+00:00</dcterms:modified>
+	</item>
+		<item>
+		<title>An Army detonation before Thanksgiving in America&#039;s heartland</title>
+		<link>https://thehill.com/newsletters/defense-national-security/6244210-army-detonation-before-thanksgiving-americas-heartland/</link>
+		
+		<dc:creator><![CDATA[Ellen Mitchell]]></dc:creator>
+		<pubDate>Thu, 26 Nov 2026 00:12:35 +0000</pubDate>
+		<category><![CDATA[Defense & National Security Newsletter]]></category>		
+		<guid isPermaLink="false">https://thehill.com/?p=6244210</guid>
+
+					<description><![CDATA[Welcome to The Hill's Defense &#038; NatSec newsletter {beacon} Defense &#038;National Security Defense &#038;National Security &#8202; The Big Story  An Army detonation before Thanksgiving in America's heartland The Army detonated a degraded stockpile of lead-based munitions in Iowa Wednesday, proceeding despite the public health fears that initially pushed back the plans. © Laura Bargfeld, Associated Press The...]]></description>
+		
+		
+		
+		<enclosure url="https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26327823562925-e1795531466229.jpg?w=900" type="image/jpeg" length="244386" />
+<dcterms:modified>2026-11-26T00:12:40+00:00</dcterms:modified>
+	</item>
+		<item>
+		<title>Mamdani will miss postponed Thanksgiving parade after Achilles surgery</title>
+		<link>https://thehill.com/homenews/state-watch/6244190-mamdani-misses-macys-parade/</link>
+		
+		<dc:creator><![CDATA[Mira Bhakta]]></dc:creator>
+		<pubDate>Wed, 25 Nov 2026 23:57:21 +0000</pubDate>
+		<category><![CDATA[State Watch]]></category>		
+		<category><![CDATA[Jessica Tisch]]></category>
+		<category><![CDATA[Macy's]]></category>
+		<category><![CDATA[National Weather Service]]></category>
+		<category><![CDATA[New York City]]></category>
+		<category><![CDATA[Zohran Mamdani]]></category>
+		<guid isPermaLink="false">https://thehill.com/?p=6244190</guid>
+
+					<description><![CDATA[New York City Mayor Zohran Mamdani (D) said he will miss the postponed Macy’s Thanksgiving parade Saturday because he is scheduled to receive surgery Friday on his right leg after tearing his Achilles tendon. The mayor confirmed at a press conference Wednesday that he could not attend the rescheduled event, saying he was “very disappointed...]]></description>
+		
+		
+		
+		<enclosure url="https://thehill.com/wp-content/uploads/sites/2/2026/09/Elsewhere-Mamdani_081226_AP_Yuki-Iwamura.jpg?w=900" type="image/jpeg" length="362149" />
+<dcterms:modified>2026-11-26T00:15:47+00:00</dcterms:modified>
+	</item>
+		<item>
+		<title>Judge blocks order for Fulton County to hand over 2020 ballot copies to state board</title>
+		<link>https://thehill.com/regulation/court-battles/6244110-judge-blocks-ballot-return/</link>
+		
+		<dc:creator><![CDATA[Ryan Mancini]]></dc:creator>
+		<pubDate>Wed, 25 Nov 2026 23:52:55 +0000</pubDate>
+		<category><![CDATA[Court Battles]]></category>		
+		<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://thehill.com/?p=6244110</guid>
+
+					<description><![CDATA[A Fulton County, Ga., judge Wednesday blocked her own order for the county to turn over copies of ballots seized by the FBI in a raid earlier this year to the Georgia State Election Board. Superior Court Judge Kelly Lee Ellerbe paused her order issued Tuesday after county election officials filed a notice of appeal....]]></description>
+		
+		
+		
+		<enclosure url="https://thehill.com/wp-content/uploads/sites/2/2026/02/AP26028692960594-e1770219430159.jpg?w=900" type="image/jpeg" length="157693" />
+<dcterms:modified>2026-11-26T00:27:43+00:00</dcterms:modified>
+	</item>
+		<item>
+		<title>Kushner calls Putin &#039;grandmaster of politics&#039;</title>
+		<link>https://thehill.com/policy/international/6244109-kushner-calls-putin-grandmaster/</link>
+		
+		<dc:creator><![CDATA[Mira Bhakta]]></dc:creator>
+		<pubDate>Wed, 25 Nov 2026 23:20:45 +0000</pubDate>
+		<category><![CDATA[International]]></category>		
+		<guid isPermaLink="false">https://thehill.com/?p=6244109</guid>
+
+					<description><![CDATA[U.S. special envoy Jared Kushner, President Trump’s son-in-law, called Russian President Vladimir Putin a “grandmaster of politics” following U.S.-backed trilateral peace talks that have yielded little progress.  “President Putin is very organized. You know, people can like what he's done. They cannot like what he's done. But he's definitely a grandmaster of politics,” Kushner said...]]></description>
+		
+		
+		
+		<enclosure url="https://thehill.com/wp-content/uploads/sites/2/2025/12/AP25336600825778-e1764694762427.jpg?w=900" type="image/jpeg" length="164151" />
+<dcterms:modified>2026-11-25T23:33:41+00:00</dcterms:modified>
+	</item>
+		<item>
+		<title>Inflation rises, but economic growth remains strong</title>
+		<link>https://thehill.com/homenews/6244150-inflation-rises-but-economic-growth-remains-strong/</link>
+		
+		<dc:creator><![CDATA[Max Rego]]></dc:creator>
+		<pubDate>Wed, 25 Nov 2026 23:20:00 +0000</pubDate>
+				<category><![CDATA[Business & Economy]]></category>
+		<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://thehill.com/?p=6244150</guid>
+
+					<description><![CDATA[Welcome to The Hill's Business &#038; Economy newsletter {beacon} Business &#038; Economy Business &#038; Economy &#8202; The Big Story  Inflation rises, but economic growth remains strong New data from the Bureau of Economic Analysis (BEA) told two stories: annual inflation increased, while the country's economic growth is robust.  © Nam Y. Huh, Associated Press Annual...]]></description>
+		
+		
+		
+		<enclosure url="https://thehill.com/wp-content/uploads/sites/2/2026/10/Prices_Rego_AP_LMOtero.jpg?w=900" type="image/jpeg" length="398154" />
+<dcterms:modified>2026-11-25T23:20:05+00:00</dcterms:modified>
+	</item>
+		<item>
+		<title>Rogan to GOP: Americans aren&#039;t going to &#039;tolerate this stupid s--- anymore&#039;</title>
+		<link>https://thehill.com/homenews/campaign/6244013-rogan-blasts-gop-midterm-losses/</link>
+		
+		<dc:creator><![CDATA[Ryan Mancini]]></dc:creator>
+		<pubDate>Wed, 25 Nov 2026 23:11:06 +0000</pubDate>
+		<category><![CDATA[Campaign]]></category>		
+		<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://thehill.com/?p=6244013</guid>
+
+					<description><![CDATA[Podcaster Joe Rogan on Wednesday blasted Republicans who lost in the 2026 midterm elections and warned them that the American people won’t “tolerate any of this stupid s--- anymore.” Rogan told podcaster and former Navy SEAL Jocko Willink on “The Joe Rogan Experience” that he’s told people shaken by the GOP’s sweeping losses that it...]]></description>
+		
+		
+		
+		<enclosure url="https://thehill.com/wp-content/uploads/sites/2/2026/06/AP26108510381247-e1781370118401.jpg?w=900" type="image/jpeg" length="116029" />
+<dcterms:modified>2026-11-26T01:47:10+00:00</dcterms:modified>
+	</item>
+		<item>
+		<title>Live updates: Army calls Iowa detonation &#039;successful&#039;; Thanksgiving storm delays Macy&#039;s parade</title>
+		<link>https://thehill.com/homenews/administration/6241678-live-updates-trump-army-lead-azide-thanksgiving-2026/</link>
+		
+		<dc:creator><![CDATA[The Hill Staff]]></dc:creator>
+		<pubDate>Wed, 25 Nov 2026 22:51:25 +0000</pubDate>
+		<category><![CDATA[Administration]]></category>		
+		<category><![CDATA[Defense]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[State Watch]]></category>
+		<guid isPermaLink="false">https://thehill.com/?p=6241678</guid>
+
+					<description><![CDATA[The Army detonated a degraded stockpile of lead-based munitions in Iowa early Wednesday, proceeding with the controlled explosion despite the public health fears that initially pushed back the plans. The Army has argued the controlled detonation at the Army Ammunition Plant in Middletown, Iowa, was necessary to avoid an unintended explosion. In statements offered two...]]></description>
+		
+		
+		
+		<enclosure url="https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26329549129026-e1795620161416.jpg?w=900" type="image/jpeg" length="96699" />
+<dcterms:modified>2026-11-26T01:51:09+00:00</dcterms:modified>
+	</item>
+		<item>
+		<title>Talarico, Cruz push for Space Academy to be in Texas</title>
+		<link>https://thehill.com/homenews/senate/6243899-cruz-talarico-bipartisan-trump-space-academy/</link>
+		
+		<dc:creator><![CDATA[Mira Bhakta]]></dc:creator>
+		<pubDate>Wed, 25 Nov 2026 22:16:03 +0000</pubDate>
+		<category><![CDATA[Senate]]></category>		
+		<category><![CDATA[State Watch]]></category>
+		<category><![CDATA[Technology]]></category>
+		<guid isPermaLink="false">https://thehill.com/?p=6243899</guid>
+
+					<description><![CDATA[Sen. Ted Cruz (R) and Sen.-elect James Talarico (D), who are poised to hold Texas's two seats in the upper chamber for at least the next four years, are campaigning together in a rare bipartisan move for President Trump’s proposed U.S. Space Academy to be built in their home state. “We share a commitment to...]]></description>
+		
+		
+		
+		<enclosure url="https://thehill.com/wp-content/uploads/sites/2/2026/11/Talarico_Cruz_Nov25_David-Zalubowski_PaulSancya.jpg?w=900" type="image/jpeg" length="136678" />
+<dcterms:modified>2026-11-25T23:17:41+00:00</dcterms:modified>
+	</item>
+		<item>
+		<title>Huawei found guilty in trade secrets theft case </title>
+		<link>https://thehill.com/newsletters/technology/6243978-huawei-found-guilty-in-trade-secrets-theft-case/</link>
+		
+		<dc:creator><![CDATA[Julia Shapero]]></dc:creator>
+		<pubDate>Wed, 25 Nov 2026 22:04:12 +0000</pubDate>
+		<category><![CDATA[Technology Newsletter]]></category>		
+		<guid isPermaLink="false">https://thehill.com/?p=6243978</guid>
+
+					<description><![CDATA[{beacon} Technology Technology &#8202; The Big Story  Huawei found guilty in trade secrets theft case  A federal jury found the Chinese tech giant Huawei Technologies and its subsidiaries guilty of violating U.S. sanctions on Iran, stealing American trade secrets and money laundering. © AP Photo/Mark Schiefelbein, File “For decades, Huawei and three of its subsidiaries...]]></description>
+		
+		
+		
+		      <dc:creator><![CDATA[Miranda Nazzaro]]></dc:creator>
+<enclosure url="https://thehill.com/wp-content/uploads/sites/2/2026/10/Huawei_china_09262018_AP26251152997905-2.jpg?w=900" type="image/jpeg" length="1092060" />
+<dcterms:modified>2026-11-25T22:04:17+00:00</dcterms:modified>
+	</item>
+	</channel>
+</rss>

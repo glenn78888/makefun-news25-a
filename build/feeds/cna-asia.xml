@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet title="XSL_formatting" type="text/xsl" href="/static/rss/nolsol.xsl"?>
+<rss version="2.0" xml:base="https://www.channelnewsasia.com/"  xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+  <channel>
+    <title>Latest News</title>
+    <link>https://www.channelnewsasia.com/</link>
+    <description>mediacorp feed news</description>
+            <lastBuildDate>Thu, 26 Nov 2026 18:23:22 +0800 </lastBuildDate>
+              <generator>Mediacorp</generator>
+              <ttl> 20 </ttl>
+        <image>
+        <url>https://www.channelnewsasia.com/image/8395694/1x1/114/114/eb06a179c414e4534ff4417b64f3710c/kC/apple-touch-icon.png</url>
+                  <title>Latest News</title>
+                <link>https://www.channelnewsasia.com/</link>
+        <width>114</width>
+                <height>114</height>
+                <description>mediacorp feed news</description>
+      </image>
+        
+    <item>
+  <title>Malaysia wants priority over other lenders if it backs AirAsia</title>
+  <link>https://www.channelnewsasia.com/business/malaysia-priority-lenders-airasia-6584846</link>
+    <description>AirAsia is aiming to raise up to US$1 billion from international debt markets, as well as 700 million ringgit in local credit facilities.</description>
+  <pubDate>Thu, 26 Nov 2026 18:19:24 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/business/malaysia-priority-lenders-airasia-6584846</guid>
+    <category>Business ,Asia</category>
+    <media:thumbnail url="https://dam.mediacorp.sg/image/upload/s--8eyPDZ38--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-26T091507Z_1_LYNXNPEMAP0PU_RTROPTP_3_AIRASIA-GROUP-RESULTS.JPG?itok=pVJw4BtM" width="830" height="468" />
+    </item>
+<item>
+  <title>Lee blames F1 drivers for missing eight-iron at Australian PGA Championship</title>
+  <link>https://www.channelnewsasia.com/sport/lee-blames-f1-drivers-missing-eight-iron-australian-pga-championship-6584821</link>
+    <description></description>
+  <pubDate>Thu, 26 Nov 2026 18:11:54 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/sport/lee-blames-f1-drivers-missing-eight-iron-australian-pga-championship-6584821</guid>
+    <category>Sport</category>
+    <media:thumbnail />
+    </item>
+<item>
+  <title>Two bowlers out of South Africa squad for Bangladesh series</title>
+  <link>https://www.channelnewsasia.com/sport/two-bowlers-out-south-africa-squad-bangladesh-series-6584806</link>
+    <description></description>
+  <pubDate>Thu, 26 Nov 2026 18:06:59 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/sport/two-bowlers-out-south-africa-squad-bangladesh-series-6584806</guid>
+    <category>Sport</category>
+    <media:thumbnail />
+    </item>
+<item>
+  <title>Arsenal wobble pales beside City&#039;s mounting problems</title>
+  <link>https://www.channelnewsasia.com/sport/arsenal-wobble-pales-beside-citys-mounting-problems-6584811</link>
+    <description></description>
+  <pubDate>Thu, 26 Nov 2026 18:04:32 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/sport/arsenal-wobble-pales-beside-citys-mounting-problems-6584811</guid>
+    <category>Sport</category>
+    <media:thumbnail />
+    </item>
+<item>
+  <title> Families with complex needs to get ‘more coordinated’ support from 2029 as Singapore revamps services </title>
+  <link>https://www.channelnewsasia.com/singapore/one-family-service-coordinated-support-social-services-msf-6584151</link>
+    <description>The One Family Service model will bring together nine government-funded programmes, with families receiving an integrated case plan and a primary caseworker to coordinate support.</description>
+  <pubDate>Thu, 26 Nov 2026 18:00:11 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/singapore/one-family-service-coordinated-support-social-services-msf-6584151</guid>
+    <category>Singapore</category>
+    <media:thumbnail url="https://dam.mediacorp.sg/image/upload/s--45wJK1gd--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/11/26/istock-2237194932.jpg?itok=8tss4q2_" width="830" height="468" />
+    </item>
+<item>
+  <title>CPF not a way to suppress domestic consumption, potential US tariffs a surprise: DPM Gan</title>
+  <link>https://www.channelnewsasia.com/singapore/us-singapore-trump-tariffs-cpf-scheme-dpm-gan-6584361</link>
+    <description>The Office of the United States Trade Representative’s report cited “financial repression” and “savings promotion” as among the reasons for the latest proposed tariffs on Singapore.</description>
+  <pubDate>Thu, 26 Nov 2026 18:00:00 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/singapore/us-singapore-trump-tariffs-cpf-scheme-dpm-gan-6584361</guid>
+    <category>Singapore</category>
+    <media:thumbnail url="https://dam.mediacorp.sg/image/upload/s--obpLuvoG--/c_crop,h_852,w_1515,x_1,y_103/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/11/26/jia_5775.jpg?itok=qqffuS7d" width="830" height="468" />
+    </item>
+<item>
+  <title>Haas F1 team finally confirms Bearman for 2027 season</title>
+  <link>https://www.channelnewsasia.com/sport/haas-f1-team-finally-confirms-bearman-2027-season-6584771</link>
+    <description></description>
+  <pubDate>Thu, 26 Nov 2026 17:56:56 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/sport/haas-f1-team-finally-confirms-bearman-2027-season-6584771</guid>
+    <category>Sport</category>
+    <media:thumbnail />
+    </item>
+<item>
+  <title>Wales make five changes for Japan clash</title>
+  <link>https://www.channelnewsasia.com/sport/wales-make-five-changes-japan-clash-6584776</link>
+    <description></description>
+  <pubDate>Thu, 26 Nov 2026 17:55:39 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/sport/wales-make-five-changes-japan-clash-6584776</guid>
+    <category>Sport</category>
+    <media:thumbnail url="https://dam.mediacorp.sg/image/upload/s--GMIT7vb3--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-26T095539Z_1_LYNXNPEMAP0TD_RTROPTP_3_RUGBY-UNION-NATIONSCHAMP-WAL-JPN.JPG?itok=qb37x2P-" width="830" height="468" />
+    </item>
+<item>
+  <title>Oil prices fall as supply concerns linger after Iran claims mine strikes on ships</title>
+  <link>https://www.channelnewsasia.com/business/oil-prices-fall-supply-concerns-linger-after-iran-claims-mine-strikes-ships-6583906</link>
+    <description></description>
+  <pubDate>Thu, 26 Nov 2026 17:30:01 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/business/oil-prices-fall-supply-concerns-linger-after-iran-claims-mine-strikes-ships-6583906</guid>
+    <category>Business</category>
+    <media:thumbnail />
+    </item>
+<item>
+  <title>Government, parliament and judiciary must have mutual respect and not overreach: Shanmugam </title>
+  <link>https://www.channelnewsasia.com/singapore/government-parliament-judiciary-respect-no-overreach-shanmugam-6584481</link>
+    <description>Senior Minister K Shanmugam&amp;nbsp;said the government must respect court decisions even when they differ from its policy objectives, and seek legislative changes through parliament where necessary.</description>
+  <pubDate>Thu, 26 Nov 2026 17:27:00 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/singapore/government-parliament-judiciary-respect-no-overreach-shanmugam-6584481</guid>
+    <category>Singapore</category>
+    <media:thumbnail url="https://dam.mediacorp.sg/image/upload/s--kZEx19DC--/c_crop,h_1125,w_2000,x_0,y_409/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/11/26/llt_0962_1.jpg?itok=yzVnDRlY" width="830" height="468" />
+    </item>
+<item>
+  <title>Meta battles political storm in India as Congress party sues, stages protests</title>
+  <link>https://www.channelnewsasia.com/business/meta-battles-political-storm-in-india-congress-party-sues-stages-protests-6584706</link>
+    <description></description>
+  <pubDate>Thu, 26 Nov 2026 17:07:55 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/business/meta-battles-political-storm-in-india-congress-party-sues-stages-protests-6584706</guid>
+    <category>Business</category>
+    <media:thumbnail />
+    </item>
+<item>
+  <title>Seven injured in huge Bangkok oil depot blast, four in critical condition</title>
+  <link>https://www.channelnewsasia.com/asia/bangkok-thailand-oil-refinery-fire-explosion-6584656</link>
+    <description>The Bangchak oil depot is Thailand&#039;s only refinery located in an urban area.</description>
+  <pubDate>Thu, 26 Nov 2026 17:01:00 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/asia/bangkok-thailand-oil-refinery-fire-explosion-6584656</guid>
+    <category>Asia</category>
+    <media:thumbnail url="https://dam.mediacorp.sg/image/upload/s--HHnfRL9k--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/11/26/6071113479411668598.jpg?itok=rje-WVMh" width="830" height="468" />
+    </item>
+<item>
+  <title>Vietnam seeks US trade deal as tariffs threaten clothing, footwear exports</title>
+  <link>https://www.channelnewsasia.com/asia/vietnam-us-trade-deal-tariffs-clothing-footwear-exports-6584591</link>
+    <description>Vietnam runs the largest trade surplus of any US partner.</description>
+  <pubDate>Thu, 26 Nov 2026 16:38:00 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/asia/vietnam-us-trade-deal-tariffs-clothing-footwear-exports-6584591</guid>
+    <category>Asia ,Business</category>
+    <media:thumbnail url="https://dam.mediacorp.sg/image/upload/s--u1Qekrat--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-10-03T011119Z_1_LYNXMPEM9200V_RTROPTP_3_VIETNAM-ECONOMY.JPG?itok=Y_mTkoeb" width="830" height="468" />
+    </item>
+<item>
+  <title>China says reserves right to take &#039;measures&#039; after new US tariffs</title>
+  <link>https://www.channelnewsasia.com/east-asia/china-threaten-measures-after-new-us-tariffs-6584526</link>
+    <description>China urges the United States to return to dialogue after Washington unveils new tariffs of up to 20 per cent, with Beijing reserving the right to respond.</description>
+  <pubDate>Thu, 26 Nov 2026 16:25:00 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/east-asia/china-threaten-measures-after-new-us-tariffs-6584526</guid>
+    <category>East Asia ,Business ,Asia ,World</category>
+    <media:thumbnail url="https://dam.mediacorp.sg/image/upload/s--fmOcoRJj--/c_crop,h_1125,w_1999,x_1,y_77/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/11/26/ap26329166736512.jpg?itok=F6oxjp4u" width="830" height="468" />
+    </item>
+<item>
+  <title>BOJ&#039;s net income shrinks on higher interest payments on reserves</title>
+  <link>https://www.channelnewsasia.com/business/bojs-net-income-shrinks-higher-interest-payments-reserves-6584556</link>
+    <description></description>
+  <pubDate>Thu, 26 Nov 2026 16:01:02 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/business/bojs-net-income-shrinks-higher-interest-payments-reserves-6584556</guid>
+    <category>Business</category>
+    <media:thumbnail url="https://dam.mediacorp.sg/image/upload/s--wiW5IA9W--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-26T080014Z_1_LYNXNPEMAP0K1_RTROPTP_3_JAPAN-BOJ.JPG?itok=CXr_xSa4" width="830" height="468" />
+    </item>
+<item>
+  <title>Myanmar won&#039;t comply with &#039;inappropriate&#039; parts of genocide ruling: Leader</title>
+  <link>https://www.channelnewsasia.com/asia/myanmar-will-not-comply-icj-rohingya-genocide-ruling-6584511</link>
+    <description>Myanmar says it will take “appropriate” steps but will not follow ICJ requirements it deems inappropriate after the court finds the state committed genocide against Rohingya.</description>
+  <pubDate>Thu, 26 Nov 2026 15:56:00 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/asia/myanmar-will-not-comply-icj-rohingya-genocide-ruling-6584511</guid>
+    <category>Asia</category>
+    <media:thumbnail url="https://dam.mediacorp.sg/image/upload/s--P6w--8DS--/c_crop,h_562,w_1000,x_0,y_51/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/Myanmar_Politics_89728.jpg?itok=WTejbX7h" width="830" height="468" />
+    </item>
+<item>
+  <title>Thai Princess Sirivannavari’s fashion label designs uniforms for The Langham Bangkok</title>
+  <link>https://www.channelnewsasia.com/obsessions/langham-bangkok-thai-princess-uniforms-6584321</link>
+    <description>Founded by Princess Sirivannavari Nariratana Rajakanya, the Thai fashion label makes its debut in hospitality uniform design with a collection inspired by traditional Thai dress and Bangkok’s historic Custom House.</description>
+  <pubDate>Thu, 26 Nov 2026 15:17:44 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/obsessions/langham-bangkok-thai-princess-uniforms-6584321</guid>
+    <category>Obsessions ,CNA Luxury ,Experiences ,Style &amp; Beauty</category>
+    <media:thumbnail url="https://dam.mediacorp.sg/image/upload/s--BlSZ-i8w--/c_crop,h_1125,w_2000,x_0,y_104/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/11/26/the_langham_bangkok-uniform-01.jpg?itok=v5KfkXh-" width="830" height="468" />
+    </item>
+<item>
+  <title>India chase Christchurch win to rekindle Word Test Championship hopes</title>
+  <link>https://www.channelnewsasia.com/sport/india-chase-christchurch-win-rekindle-word-test-championship-hopes-6584486</link>
+    <description></description>
+  <pubDate>Thu, 26 Nov 2026 15:17:34 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/sport/india-chase-christchurch-win-rekindle-word-test-championship-hopes-6584486</guid>
+    <category>Sport</category>
+    <media:thumbnail url="https://dam.mediacorp.sg/image/upload/s--VpitYjBD--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-26T073455Z_1_LYNXNPEMAP0I5_RTROPTP_3_CRICKET-TEST-ENG-IND.JPG?itok=U3EyBTBf" width="830" height="468" />
+    </item>
+<item>
+  <title>Singapore&#039;s The Violinist eligible for consideration for Oscars 2027, shortlisted for Critics Choice Award</title>
+  <link>https://www.channelnewsasia.com/entertainment/violinist-singapore-animated-film-oscars-2027-critics-choice-6584326</link>
+    <description>The Singapore-led animated film is among a record 38 titles eligible for Best Animated Feature at the 99th Academy Awards. Its score, composed by Ricky Ho and Isabel Latorre, has also been shortlisted for a Critics Choice Award.</description>
+  <pubDate>Thu, 26 Nov 2026 15:12:00 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/entertainment/violinist-singapore-animated-film-oscars-2027-critics-choice-6584326</guid>
+    <category>Entertainment ,CNA Lifestyle ,Singapore</category>
+    <media:thumbnail url="https://dam.mediacorp.sg/image/upload/s--fZ-FXJE2--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/11/26/the_violinist_sc043_sh18_kai_solo1_1.png?itok=jFBhZoF-" width="830" height="468" />
+    </item>
+<item>
+  <title>Sora Ma leaves livestream sales platform less than a week after first appearance</title>
+  <link>https://www.channelnewsasia.com/entertainment/sora-ma-home-life-mall-livestream-leaves-6583941</link>
+    <description>Her planned solo livestream slated on Nov 22 did not go ahead. She announced her departure from Home Live Mall two days later.</description>
+  <pubDate>Thu, 26 Nov 2026 14:25:30 +0800</pubDate>
+    <guid isPermaLink="false">https://www.channelnewsasia.com/entertainment/sora-ma-home-life-mall-livestream-leaves-6583941</guid>
+    <category>Entertainment ,CNA Lifestyle ,Singapore</category>
+    <media:thumbnail url="https://dam.mediacorp.sg/image/upload/s--z27vIs0I--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/11/26/sorama.jpg?itok=_udeTcl0" width="830" height="468" />
+    </item>
+
+  </channel>
+</rss>

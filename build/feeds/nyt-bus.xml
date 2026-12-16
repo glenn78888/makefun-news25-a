@@ -1,0 +1,1097 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:nyt="http://www.nytimes.com/namespaces/rss/2.0" version="2.0">
+  <channel>
+    <title>NYT &gt; Business</title>
+    <link>https://www.nytimes.com/section/business</link>
+    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/Business.xml" rel="self" type="application/rss+xml"></atom:link>
+    <description></description>
+    <language>en-us</language>
+    <copyright>Copyright 2026 The New York Times Company</copyright>
+    <lastBuildDate>Thu, 26 Nov 2026 10:25:34 +0000</lastBuildDate>
+    <pubDate>Thu, 26 Nov 2026 10:04:31 +0000</pubDate>
+    <image>
+      <title>NYT &gt; Business</title>
+      <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
+      <link>https://www.nytimes.com/section/business</link>
+    </image>
+    <item>
+      <title>Photos: Macy’s Thanksgiving Day Parade History and Wacky Moments</title>
+      <link>https://www.nytimes.com/2026/11/26/nyregion/macys-thanksgiving-parade-history-timeline.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/26/nyregion/macys-thanksgiving-parade-history-timeline.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/26/nyregion/macys-thanksgiving-parade-history-timeline.html" rel="standout"></atom:link>
+      <description>It isn’t always easy to keep New York City’s Thanksgiving parade on track. Here’s a look back at notable moments and mishaps.</description>
+      <dc:creator>Ishani Desai and Keith Bedford</dc:creator>
+      <pubDate>Thu, 26 Nov 2026 10:04:31 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Thanksgiving Day</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Parades</category>
+      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/xp-parade-moments-photos-01-zqpc/xp-parade-moments-photos-01-zqpc-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Sara Krulwich/The New York Times</media:credit>
+      <media:description>A sudden gust of wind blew Betty Boop into the trees along Central Park West during the 1991 parade.</media:description>
+    </item>
+    <item>
+      <title>‘Avengers’ and ‘Dune’ Have Hollywood Dreaming of a December Windfall</title>
+      <link>https://www.nytimes.com/2026/11/26/business/media/avengers-infinity-vision-dune.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/26/business/media/avengers-infinity-vision-dune.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/26/business/media/avengers-infinity-vision-dune.html" rel="standout"></atom:link>
+      <description>“Avengers: Doomsday” and “Dune: Part Three” are expected to open to at least $350 million in ticket sales. Some forecasts approach $500 million.</description>
+      <dc:creator>Brooks Barnes</dc:creator>
+      <pubDate>Thu, 26 Nov 2026 10:02:26 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Box Office Sales</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Chalamet, Timothee (1995- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Villeneuve, Denis</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Coleman, Zendaya</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Avengers: Doomsday (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Dune: Part Three (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Downey, Robert Jr</category>
+    </item>
+    <item>
+      <title>The New Itty-Bitty Fiat Is a Nifty Fit for the City</title>
+      <link>https://www.nytimes.com/2026/11/26/business/fiat-topolino-electric-review.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/26/business/fiat-topolino-electric-review.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/26/business/fiat-topolino-electric-review.html" rel="standout"></atom:link>
+      <description>The Topolino is so small it’s street-legal only on roads with low speed limits. The electric motor is tiny, and the range is limited. But there’s still lots to like.</description>
+      <dc:creator>Jamie Lincoln Kitman and Amir Hamja</dc:creator>
+      <pubDate>Thu, 26 Nov 2026 10:02:11 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Fiat Chrysler Automobiles NV</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Stellantis NV</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Automobiles</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Electric and Hybrid Vehicles</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/11/26/multimedia/26Biz-Wheels-Fiat-01-kfjv/26Biz-Wheels-Fiat-01-kfjv-mediumSquareAt3X.jpg" width="1800"></media:content>
+    </item>
+    <item>
+      <title>Trump Tried to Cripple Huawei. Now It Is Central to China’s A.I. Push.</title>
+      <link>https://www.nytimes.com/2026/11/26/business/huawei-trump-china-ai.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/26/business/huawei-trump-china-ai.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/26/business/huawei-trump-china-ai.html" rel="standout"></atom:link>
+      <description>As China’s access to Nvidia’s advanced chips shrinks, Huawei is becoming increasingly indispensable to Beijing despite a wide technological gap with its American rival.</description>
+      <dc:creator>Keith Bradsher and Adam Satariano</dc:creator>
+      <pubDate>Thu, 26 Nov 2026 10:01:56 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Huawei Technologies Co Ltd</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ren Zhengfei</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Supply Chain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/Biz-China-Huawei-03-wcft/Biz-China-Huawei-03-wcft-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Matthew Lloyd/PA Wire, via Associated Press</media:credit>
+      <media:description>China’s top leader, Xi Jinping, and Huawei’s founder, Ren Zhengfei, in London in 2015.</media:description>
+    </item>
+    <item>
+      <title>Flights at Miami Airport Are Disrupted After FedEx Jet Overshoots Runway</title>
+      <link>https://www.nytimes.com/2026/11/26/us/fedex-plane-miami-airport.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/26/us/fedex-plane-miami-airport.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/26/us/fedex-plane-miami-airport.html" rel="standout"></atom:link>
+      <description>The plane overran a runway after landing at Miami International Airport on Wednesday, and stopped near a fence. FedEx said there were no injuries.</description>
+      <dc:creator>Francesca Regalado and David Ovalle</dc:creator>
+      <pubDate>Thu, 26 Nov 2026 05:14:23 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airlines and Airplanes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Aviation Accidents, Safety and Disasters</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airports</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freight (Cargo)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Thanksgiving Day</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Fedex Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Aviation Administration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">McDonnell Douglas Corp</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Miami International Airport</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Florida</category>
+      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/11/26/multimedia/26xp-fedex-jpfq/26xp-fedex-jpfq-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Rebecca Blackwell/Associated Press</media:credit>
+      <media:description>A FedEx cargo plane overran a runway while landing at Miami International Airport on Wednesday.</media:description>
+    </item>
+    <item>
+      <title>In China, the ‘Female Gaze’ Is Driving a New Entertainment Boom</title>
+      <link>https://www.nytimes.com/2026/11/26/business/china-women-spending-entertainment.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/26/business/china-women-spending-entertainment.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/26/business/china-women-spending-entertainment.html" rel="standout"></atom:link>
+      <description>From male dancers to handsome hiking companions, a thriving entertainment industry is catering to female fantasies and testing the limits of Beijing’s tolerance.</description>
+      <dc:creator>Murphy Zhao, Alexandra Stevenson and Gilles Sabrié</dc:creator>
+      <pubDate>Thu, 26 Nov 2026 05:00:17 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Women and Girls</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gender</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Consumer Behavior</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Amusement and Theme Parks</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Censorship</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Conditions and Trends</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/05/multimedia/Biz-Sheconomy-video-bpvg/Biz-Sheconomy-video-bpvg-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Gilles Sabrié for The New York Times</media:credit>
+    </item>
+    <item>
+      <title>Judge Blocks F.C.C. From Targeting Disney’s Local ABC Licenses</title>
+      <link>https://www.nytimes.com/2026/11/25/business/media/disney-fcc-abc-ruling.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/business/media/disney-fcc-abc-ruling.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/business/media/disney-fcc-abc-ruling.html" rel="standout"></atom:link>
+      <description>A preliminary injunction halted an early regulatory review of the network’s operations in eight cities, including New York, Los Angeles and Chicago.</description>
+      <dc:creator>John Koblin and Jim Rutenberg</dc:creator>
+      <pubDate>Thu, 26 Nov 2026 02:01:20 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Walt Disney Company</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">ABC Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Communications Commission</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">AliKhan, Loren L</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Carr, Brendan Thomas (1979- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Television</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">News and News Media</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of the Press</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Los Angeles (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Chicago (Ill)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Philadelphia (Pa)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">San Francisco (Calif)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/10/14/multimedia/00Biz-Disney-ABC-HFO-hvlk/00Biz-Disney-ABC-HFO-hvlk-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Weston Hancock/Sipa USA, via Associated Press</media:credit>
+      <media:description>ABC has borne the brunt of an attempt by the Federal Communications Commission to pressure the nation’s original broadcast networks over what it sees as liberal, anti-Trump bias.</media:description>
+    </item>
+    <item>
+      <title>Trump Rejoiced in the Market’s Nvidia Surge. It Didn’t Last Long.</title>
+      <link>https://www.nytimes.com/2026/11/25/us/politics/trump-nvidia-stock-market.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/us/politics/trump-nvidia-stock-market.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/us/politics/trump-nvidia-stock-market.html" rel="standout"></atom:link>
+      <description>The retreat of the stock market in recent days shows how President Trump’s push to reinstall the company’s chief executive has collided with the realities of his other policies.</description>
+      <dc:creator>David E. Sanger</dc:creator>
+      <pubDate>Thu, 26 Nov 2026 01:53:20 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Customs (Tariff)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prices (Fares, Fees and Rates)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25dc-trump-econ-zmgl/25dc-trump-econ-zmgl-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
+      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+      <media:description>President Trump has made it clear that he does not subscribe to the theory that if a president is responsible for market surges, he must also be responsible for declines.</media:description>
+    </item>
+    <item>
+      <title>A Man in Denver Has Been Throwing Eggs at Waymo Vehicles</title>
+      <link>https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html" rel="standout"></atom:link>
+      <description>The man, who drove a Toyota Corolla from a fleet leased to Lyft drivers, used orange cones to trap the self-driving vehicles before pelting them with eggs, the police said. No charges have been filed.</description>
+      <dc:creator>Johnny Diaz</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 21:36:34 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Waymo</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Driverless and Semiautonomous Vehicles</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Eggs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Car Services and Livery Cabs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Traffic Accidents and Safety</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Denver (Colo)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Automobiles</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25xp-waymos-pqcw/25xp-waymos-pqcw-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>David Zalubowski/Associated Press</media:credit>
+      <media:description>A Waymo vehicle driving in Denver last month. The company started its driverless service in the city in September.</media:description>
+    </item>
+    <item>
+      <title>A Rumored $300 Million Score on Nvidia’s Stock Surge Isn’t Backed by Trading Records</title>
+      <link>https://www.nytimes.com/2026/11/25/business/nvidia-stock-insider-trading-rumor.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/business/nvidia-stock-insider-trading-rumor.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/business/nvidia-stock-insider-trading-rumor.html" rel="standout"></atom:link>
+      <description>Three data providers say they have no evidence to support the online claim that insider trading generated a 9,000 percent return.</description>
+      <dc:creator>Joe Rennison</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 21:36:24 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rumors and Misinformation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Futures and Options Trading</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Insider Trading</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25biz-nvidia-trade-misinfo-cpqz/25biz-nvidia-trade-misinfo-cpqz-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Karsten Moran for The New York Times</media:credit>
+      <media:description>A social media post claimed that someone had bought $3.4 million worth of Nvidia options on Friday, resulting in a profit of $312 million.</media:description>
+    </item>
+    <item>
+      <title>Traveling to Bhutan in 2026: Wood-Fired Pizzas and Monks With Cellphones</title>
+      <link>https://www.nytimes.com/2026/11/25/travel/bhutan-travel.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/travel/bhutan-travel.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/travel/bhutan-travel.html" rel="standout"></atom:link>
+      <description>The view of the Himalayan country as ancient and immutable is being challenged by young Bhutanese who are opening restaurants and shops, and getting beyond “gross national happiness.” A traveler explores.</description>
+      <dc:creator>Anita Jain</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 19:34:40 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Travel and Vacations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hotels and Travel Lodgings</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Monasteries and Monks</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Buddhism</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Restaurants</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pizza</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bhutan</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/20/multimedia/25Trav-Bhutan-changed-mqtk/25Trav-Bhutan-changed-mqtk-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Saumya Khandelwal for The New York Times</media:credit>
+    </item>
+    <item>
+      <title>Lukoil to Sell Foreign Assets, but Not to Kushner and Witkoff Associates</title>
+      <link>https://www.nytimes.com/2026/11/25/us/politics/lukoil-deal.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/us/politics/lukoil-deal.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/us/politics/lukoil-deal.html" rel="standout"></atom:link>
+      <description>Valuable properties belonging to the Russian energy giant will be sold to an American-led consortium. But Middle Eastern business contacts of the two Trump envoys pulled out because of political winds.</description>
+      <dc:creator>Eric Lipton and Anton Troianovski</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 22:16:50 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Investments</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Lukoil</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kushner, Jared</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Nahyan, Tahnoon bin Zayed al- (1971- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Boehly, Todd</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Witkoff, Steven</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25dc-lukoil-fjvh/25dc-lukoil-fjvh-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Nikolay Doychinov for The New York Times</media:credit>
+      <media:description>The Burgas oil refinery in Bulgaria is one of Lukoil’s most important international assets.</media:description>
+    </item>
+    <item>
+      <title>Empowered Democrats Aim at Weakened Regulation and Corporate Corruption</title>
+      <link>https://www.nytimes.com/2026/11/25/business/corporate-america-democrats.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/business/corporate-america-democrats.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/business/corporate-america-democrats.html" rel="standout"></atom:link>
+      <description>After two years of deregulation, congressional committees led by Democrats will shine the spotlight back on corporate America.</description>
+      <dc:creator>Alan Rappeport</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 23:24:52 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Banking and Financial Institutions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Corporations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Corruption (Institutional)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Warren, Elizabeth</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Waters, Maxine</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Treasury Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Consumer Protection</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Consumer Financial Protection Bureau</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate Committee on Banking</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/24/multimedia/24dc-oversight--01-mhkf/24dc-oversight--01-mhkf-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Michael A. McCoy for The New York Times</media:credit>
+      <media:description>Twenty-one states in October filed a lawsuit against the Treasury Department over its rollback of new requirements that forced companies to report their ownership structures.</media:description>
+    </item>
+    <item>
+      <title>Anthropic’s Stock Debut Could Hurt Tech Start-Ups</title>
+      <link>https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html" rel="standout"></atom:link>
+      <description>As the share price drops, it could act as a brake on Silicon Valley’s frenzied investing in younger companies.</description>
+      <dc:creator>Cory Weinberg</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 21:30:58 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Anthropic AI LLC</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Initial Public Offerings</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Start-ups</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Venture Capital</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/26/multimedia/25biz-anthropic-pop-2-qlhp/25biz-anthropic-pop-2-qlhp-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Karsten Moran for The New York Times</media:credit>
+      <media:description>Anthropic’s chief executive, Dario Amodei, on a screen at the New York Stock Exchange during the company’s initial public offering last Thursday.</media:description>
+    </item>
+    <item>
+      <title>Another Hot Inflation Reading Keeps Fed on Track to Raise Rates Again</title>
+      <link>https://www.nytimes.com/2026/11/25/business/economy/inflation-pce-interest-rates.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/business/economy/inflation-pce-interest-rates.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/business/economy/inflation-pce-interest-rates.html" rel="standout"></atom:link>
+      <description>The Federal Reserve is widely expected to raise interest rates next month.</description>
+      <dc:creator>Colby Smith</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 19:13:30 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Inflation (Economics)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Economy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Banking and Financial Institutions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Commerce Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Reserve System</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Interest Rates</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25dc-inflation-gvjc/25dc-inflation-gvjc-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>James Estrin/The New York Times</media:credit>
+      <media:description>Consumer prices rose 3.8 percent in October from a year earlier.</media:description>
+    </item>
+    <item>
+      <title>Trump Administration Unveils New Tariffs for China, EU and More, Citing Unfair Practices</title>
+      <link>https://www.nytimes.com/2026/11/25/business/trump-tariffs-trade.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/business/trump-tariffs-trade.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/business/trump-tariffs-trade.html" rel="standout"></atom:link>
+      <description>The latest escalation came as the administration confronts continued legal obstacles and new scrutiny from an incoming Democratic-led Congress.</description>
+      <dc:creator>Tony Romm and Ana Swanson</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 15:58:36 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Customs (Tariff)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">European Union</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/24/multimedia/00dc-hfo-trump-tariffs-zptw/00dc-hfo-trump-tariffs-zptw-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>The New York Times</media:credit>
+      <media:description>President Trump for the second time will impose duties en masse under Section 301 of the Trade Act of 1974.</media:description>
+    </item>
+    <item>
+      <title>Why the Nvidia Rally Fizzled</title>
+      <link>https://www.nytimes.com/2026/11/25/business/dealbook/nvidia-huang-ai-rally.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/business/dealbook/nvidia-huang-ai-rally.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/business/dealbook/nvidia-huang-ai-rally.html" rel="standout"></atom:link>
+      <description>Jensen Huang may be running Nvidia again, but investors are losing faith in the artificial intelligence boom the chipmaker has underpinned.</description>
+      <dc:creator>Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe, Sri Muppidi and Ian Mount</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 12:53:55 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-storyline-no</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Anthropic AI LLC</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NScale Global Holdings Ltd</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Standard &amp; Poor&#39;s 500-Stock Index</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Dell Inc</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25db-nvda-kfvq/25db-nvda-kfvq-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Spencer Platt/Getty Images</media:credit>
+      <media:description>There’s pressure again on Nvidia’s share price, as questions swirl about the chip maker and the wider artificial intelligence trade.</media:description>
+    </item>
+    <item>
+      <title>Stocks Slump Again as Investors Fret About A.I., Tariffs and Inflation</title>
+      <link>https://www.nytimes.com/2026/11/25/business/stocks-sp500-nvidia-ai.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/business/stocks-sp500-nvidia-ai.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/business/stocks-sp500-nvidia-ai.html" rel="standout"></atom:link>
+      <description>Nvidia and other tech companies fell as investors weighed developments in global trade and the path of interest rates.</description>
+      <dc:creator>Jason Karaian and Joe Rennison</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 21:32:42 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Standard &amp; Poor&#39;s 500-Stock Index</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nasdaq Composite Index</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25biz-markets-tvlm/25biz-markets-tvlm-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Brendan McDermid/Reuters</media:credit>
+      <media:description>Investors have faced considerable volatility in recent weeks, with stocks recording both their biggest daily rise and fall in more than a year.</media:description>
+    </item>
+    <item>
+      <title>Watch the Task Force Panel Discussions From the DealBook Summit</title>
+      <link>https://www.nytimes.com/2026/11/25/business/dealbook/watch-task-force-dealbook-summit.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/business/dealbook/watch-task-force-dealbook-summit.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/business/dealbook/watch-task-force-dealbook-summit.html" rel="standout"></atom:link>
+      <description>See the full conversations, led by journalists from The Times, about the impact of the midterm elections, what to expect next in the A.I. revolution, how to make America healthier and the future of work and purpose.</description>
+      <dc:creator>Dealbook</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 11:01:04 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">DealBook Summit</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Presidential Election of 2028</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicine and Health</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25db-watch-summit-task-forces-zmtq/25db-watch-summit-task-forces-zmtq-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Karsten Moran for The New York Times</media:credit>
+      <media:description>Stacey Abrams, Alyssa Farah Griffin, David Axelrod, moderator Maggie Haberman, moderator Jonathan Swan, David Urban, Morris Katz and Dan Senor discuss how the midterms will affect the 2028 election.</media:description>
+    </item>
+    <item>
+      <title>How to Use Your Apps With Fewer Taps</title>
+      <link>https://www.nytimes.com/2026/11/25/technology/personaltech/apps-widgets.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/technology/personaltech/apps-widgets.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/technology/personaltech/apps-widgets.html" rel="standout"></atom:link>
+      <description>With pop-up menus and widgets, your phone or tablet gives you quick ways to check information and get things done with less effort.</description>
+      <dc:creator>J. D. Biersdorfer</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 10:03:56 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">iOS (Operating System)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Android (Operating System)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Apple Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Google Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Samsung Group</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mobile Applications</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Smartphones</category>
+      <media:content height="913" medium="image" url="https://static01.nyt.com/images/2026/11/26/technology/personaltech/25BIZ-TECHTIP-TOP-lrint/25BIZ-TECHTIP-TOP-mediumSquareAt3X.jpg" width="914"></media:content>
+      <media:credit>Apple</media:credit>
+      <media:description>As shown on an iPad, pressing an icon just long enough for a menu to pop up can often give you shortcuts to certain actions within that app. Some apps also include widget options at the top of the menu that you can use to add a mini-version of the app to the screen.</media:description>
+    </item>
+    <item>
+      <title>Trapped on the Tarmac: 3-Hour Flight Delays Spike Under Trump</title>
+      <link>https://www.nytimes.com/2026/11/25/upshot/tarmac-delays-flights-trump.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/upshot/tarmac-delays-flights-trump.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/upshot/tarmac-delays-flights-trump.html" rel="standout"></atom:link>
+      <description>Long delays have risen to levels not seen in more than 15 years, with no enforcement in sight.</description>
+      <dc:creator>Christine Chung and Ben Blatt</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 10:03:47 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airlines and Airplanes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Delays (Transportation)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airports</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Air Traffic Control</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nationwide Ground Stops (Aviation)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Network Outages</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Transportation Department (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">LaGuardia Airport (Queens, NY)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Newark Liberty International Airport (NJ)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Kennedy International Airport (Queens, NY)</category>
+      <media:content height="1000" medium="image" url="https://static01.nyt.com/images/2026/11/24/multimedia/2026-11-16-tarmacdelays-index/2026-11-16-tarmacdelays-index-mediumSquareAt3X-v15.png" width="1000"></media:content>
+      <media:credit>The New York Times</media:credit>
+    </item>
+    <item>
+      <title>As Bob Iger Exits Disney for Good, an Unwelcome Biography Arrives</title>
+      <link>https://www.nytimes.com/2026/11/25/business/media/bob-iger-disney-robbie-whelan.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/25/business/media/bob-iger-disney-robbie-whelan.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/25/business/media/bob-iger-disney-robbie-whelan.html" rel="standout"></atom:link>
+      <description>“The House of Mouse” challenges the image the company’s former chief has cultivated over decades. He is scheduled to attend his final Disney board meeting next week.</description>
+      <dc:creator>Brooks Barnes</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 10:02:47 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Books and Literature</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Television</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Media</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Personal Profile</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">The House of Mouse: Bob Iger and the War of Succession at Disney (Book)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Whelan, Robbie (Journalist)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Iger, Robert A</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Perlmutter, Isaac (1942- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Chapek, Robert A</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Walt Disney Company</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">William Morrow Co</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/24/multimedia/24biz-disney-iger-3-ctbh/24biz-disney-iger-3-ctbh-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Carly Zavala for The New York Times</media:credit>
+      <media:description>Bob Iger is the subject of “The House of Mouse,” an unauthorized and sometimes unflattering biography by a Wall Street Journal reporter, Robbie Whelan.</media:description>
+    </item>
+    <item>
+      <title>Martha Firestone Ford, Owner of Detroit Lions, Dies at 101</title>
+      <link>https://www.nytimes.com/2026/11/24/business/martha-firestone-ford-dead.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/martha-firestone-ford-dead.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/martha-firestone-ford-dead.html" rel="standout"></atom:link>
+      <description>Mrs. Ford, who took over the team after the 2014 death of her husband, William Clay Ford Sr., was one of a handful of female owners in the N.F.L.</description>
+      <dc:creator>Ken Belson</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 16:18:53 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ford, Martha Firestone (1925-2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Football</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Detroit Lions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Football League</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Firestone Natural Rubber Co</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ford, William Clay</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2021/02/22/obituaries/Ford-01/Ford-01-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
+      <media:credit>Anthony Camerano/Associated Press</media:credit>
+      <media:description>Martha Firestone with William Clay Ford Sr. in 1947, less than two weeks before their wedding. Mr. Ford would go on to buy the Detroit Lions in 1963.</media:description>
+    </item>
+    <item>
+      <title>DealBook Summit 2026: The Cost of Being Pragmatic in a Chaotic World</title>
+      <link>https://www.nytimes.com/2026/11/24/business/dealbook/world-chaos-pragmatism.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/dealbook/world-chaos-pragmatism.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/dealbook/world-chaos-pragmatism.html" rel="standout"></atom:link>
+      <description>At the summit marking DealBook’s 25th year, business leaders explored the dangers of mistrust in turbulent times.</description>
+      <dc:creator>Andrew Ross Sorkin</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 23:03:18 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">DealBook Summit</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Banking and Financial Institutions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Altman, Samuel H</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Brockman, Greg</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Carney, Mark J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lagarde, Christine</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Musk, Elon</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">OpenAI Labs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">European Central Bank</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25sp-dealbook-cover-web/25sp-dealbook-cover-web-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Photo illustration by KLAWE RZECZY; Photographs by Jason Henry (Altman), Nina Westervelt (Bieber), Cole Burston (Carney), Sam Comen (Ellison), Mike Cohen (Friedman), Philip Cheung (Luckey), Gabriela Hasbun (Tenev) for The New York Times; Getty (Brochman, Mamdani, Nadella, Bloomberg (Musk); Sanziana Perju / ECB (Lagarde)</media:credit>
+    </item>
+    <item>
+      <title>DealBook Summit 2026: Help Wanted to Succeed in an A.I. World</title>
+      <link>https://www.nytimes.com/2026/11/24/business/dealbook/work-jobs-task-force.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/dealbook/work-jobs-task-force.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/dealbook/work-jobs-task-force.html" rel="standout"></atom:link>
+      <description>While young people are facing daunting challenges in the labor market, there are ways to improve the chance of landing a good job.</description>
+      <dc:creator>Shivani Vora</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 23:01:20 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Youth</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hiring and Promotion</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Careers and Professions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Labor and Jobs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gellert, Ryan (1972- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Sethi, Ramit</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Grede, Emma</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Malle, Chloe</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rowe, Mike (1962- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">mikeroweWORKS Foundation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ng, Andrew Y</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">DealBook Summit</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25sp-dealbook-work-taskforce-pqtg/25sp-dealbook-work-taskforce-pqtg-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Demetrius Freeman for The New York Times</media:credit>
+      <media:description>“The Future of Work and Purpose” task force discussed the challenges facing young people in finding jobs and careers. From left, Chloe Malle, Ryan Gellert, Emma Grede, Jodi Kantor, Andrew Ng, Mike Rowe and Ramit Sethi.</media:description>
+    </item>
+    <item>
+      <title>DealBook Summit 2026: After the Upheaval From the Midterm Elections, Who Has the Edge in 2028?</title>
+      <link>https://www.nytimes.com/2026/11/24/business/dealbook/midterm-elections-task-force.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/dealbook/midterm-elections-task-force.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/dealbook/midterm-elections-task-force.html" rel="standout"></atom:link>
+      <description>Are the Democrats’ gains in the midterm elections lasting? Or just another swing of the political pendulum?</description>
+      <dc:creator>Leslie Wayne</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 23:00:25 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">DealBook Summit</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">State Legislatures</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Abrams, Stacey Y</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Axelrod, David</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Farah, Alyssa</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Senor, Dan</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25sp-dealbook-elections-taskforce-2-fghl/25sp-dealbook-elections-taskforce-2-fghl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Demetrius Freeman for The New York Times</media:credit>
+      <media:description>The “2026 Midterm Elections” task force discussed the aftermath of the midterms. From left, Stacey Abrams, Alyssa Farah Griffin, David Axelrod, Maggie Haberman, Jonathan Swan, David Urban, Morris Katz and Dan Senor.</media:description>
+    </item>
+    <item>
+      <title>DealBook Summit 2026: Rein in A.I., but Don’t Pause It</title>
+      <link>https://www.nytimes.com/2026/11/24/business/dealbook/ai-task-force.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/dealbook/ai-task-force.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/dealbook/ai-task-force.html" rel="standout"></atom:link>
+      <description>A panel of experts said protections on artificial intelligence could be adopted without stifling the technology’s development.</description>
+      <dc:creator>Steve Lohr</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 22:59:27 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">DealBook Summit</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Center for AI Safety (CAIS)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hendrycks, Dan</category>
+      <category domain=""></category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Hodak, Max</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hugging Face Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Delangue, Clement</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Google Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ibrahim, Lila</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">ElevenLabs Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Staniszewski, Mati</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Anthropic AI LLC</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25sp-dealbook-ai-taskforce-cgtj/25sp-dealbook-ai-taskforce-cgtj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Karsten Moran for The New York Times</media:credit>
+      <media:description>A DealBook task force made up of leaders in technology discussed “Artificial Intelligence and the A.G.I. Horizon.” From left, Max Hodak, Dan Hendrycks, Michael Barbaro, Lila Ibrahim, Mati Staniszewski and Clément Delangue.</media:description>
+    </item>
+    <item>
+      <title>DealBook Summit 2026: It’s Time to Fix Health Care</title>
+      <link>https://www.nytimes.com/2026/11/24/business/dealbook/health-care-task-force.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/dealbook/health-care-task-force.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/dealbook/health-care-task-force.html" rel="standout"></atom:link>
+      <description>Experts said problems of cost, trust and dysfunction had reached crisis levels, but voters could be the impetus to force change.</description>
+      <dc:creator>Alina Tugend</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 01:24:19 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicine and Health</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Measles</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Vaccination and Immunization</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">DealBook Summit</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Health and Human Services Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bertagnolli, Monica M</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Emanuel, Ezekiel J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kennedy, Robert F Jr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Means, Calley</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Murthy, Vivek H</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Narula, Tara</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">LaPook, Jon</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25sp-dealbook-health-taskforce-cvqw/25sp-dealbook-health-taskforce-cvqw-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Demetrius Freeman for The New York Times</media:credit>
+      <media:description>Experts in health care addressed the question, “Can You Make America Healthy Again?” From left, Jon LaPook, Monica M. Bertagnolli, Ezekiel J. Emanuel, Lulu Garcia-Navarro, Tara Narula, Calley Means and Vivek Murthy.</media:description>
+    </item>
+    <item>
+      <title>DealBook Summit 2026: Groundbreakers Tell What Is On Their Minds</title>
+      <link>https://www.nytimes.com/2026/11/24/business/dealbook/dealbook-summit-groundbreakers.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/dealbook/dealbook-summit-groundbreakers.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/dealbook/dealbook-summit-groundbreakers.html" rel="standout"></atom:link>
+      <description>Leaders from a range of disciplines who led talks at the summit about global issues responded to questions in advance. Their answers have been lightly edited.</description>
+      <dc:creator>The New York Times</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 22:57:53 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicine and Health</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Anthony, Carmelo</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Axelrod, David</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Beschloss, Michael R</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Cohn, Gary D</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Dimoldenberg, Amelia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jarrett, Valerie</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jones, Van</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kerry, John</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lowry, Kyle (1986- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Manchin, Joe III</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Meyer, Danny</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pahlavi, Reza (1960- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Porizkova, Paulina</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ryan, Meg</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Scaramucci, Anthony</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Silverman, Ben</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Williams, Brian</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">DealBook Summit</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25sp-dealbook-groundbreakers-3-tklf/25sp-dealbook-groundbreakers-3-tklf-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Shuran Huang for The New York Times</media:credit>
+      <media:description>Andrew Ross Sorkin spoke with more than a dozen prominent figures from the worlds of business and politics, including Mayor Zohran Mamdani.</media:description>
+    </item>
+    <item>
+      <title>25 Years of DealBook Moments</title>
+      <link>https://www.nytimes.com/2026/11/24/business/dealbook/25-years-photographs-moments.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/dealbook/25-years-photographs-moments.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/dealbook/25-years-photographs-moments.html" rel="standout"></atom:link>
+      <description>These photographs are drawn from events since DealBook began publishing that have left an indelible mark on business, policy and culture. We’re still feeling their ripples today.</description>
+      <dc:creator>The New York Times</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 22:56:21 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">DealBook Summit</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coronavirus (2019-nCoV)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Subprime Mortgage Crisis</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <media:content height="1152" medium="image" url="https://static01.nyt.com/images/2026/11/25/multimedia/25sp-dealbook-moments-08-cbtj/25sp-dealbook-moments-08-cbtj-mediumSquareAt3X.jpg" width="1152"></media:content>
+      <media:credit>Ruth Fremson/The New York Times </media:credit>
+      <media:description>First responders at Ground Zero on Sept. 11, 2001.</media:description>
+    </item>
+    <item>
+      <title>Blanche Downplays Questions Over Nvidia as Investigators Examine Company’s Customers</title>
+      <link>https://www.nytimes.com/2026/11/24/us/politics/nvidia-justice-department-todd-blanche.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/us/politics/nvidia-justice-department-todd-blanche.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/us/politics/nvidia-justice-department-todd-blanche.html" rel="standout"></atom:link>
+      <description>Justice Department investigators have gathered evidence of Nvidia’s high-powered computer chips being illegally diverted by other firms to China, according to people familiar with the inquiries.</description>
+      <dc:creator>Devlin Barrett and Ana Swanson</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 23:27:37 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Industrial Espionage</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Bureau of Investigation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Megaspeed International Pte Ltd</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Blanche, Todd (Attorney)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Alice (Technology Executive)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Blacklisting</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/24/multimedia/24dc-doj-nvidia-01-zpmh/24dc-doj-nvidia-01-zpmh-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Nathan Howard for The New York Times</media:credit>
+      <media:description>“I have no reason to stand up here and say Nvidia is anything but a good corporate citizen,” Attorney General Todd Blanche said.</media:description>
+    </item>
+    <item>
+      <title>‘Carthage Resident Al Gore’ Buys His Hometown Tennessee Newspaper</title>
+      <link>https://www.nytimes.com/2026/11/24/business/media/al-gore-newspaper-carthage-courier.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/media/al-gore-newspaper-carthage-courier.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/media/al-gore-newspaper-carthage-courier.html" rel="standout"></atom:link>
+      <description>The Carthage Courier announced this week that the former vice president was buying the weekly paper, which has been publishing since 1913.</description>
+      <dc:creator>Michael Levenson</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 23:06:01 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gore, Al</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Carthage Courier</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Newspapers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Carthage (Tenn)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/24/multimedia/24xp-gore-newpaper-qptl/24xp-gore-newpaper-qptl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Chris McGrath/Getty Images</media:credit>
+      <media:description>Former Vice President Al Gore at the United Nations climate conference in Antalya, Turkey, this month. He was announced this week as the new owner of The Carthage Courier newspaper in Tennessee.</media:description>
+    </item>
+    <item>
+      <title>Putting Socially Conscious Investments in 401(k) Plans Could Get Harder</title>
+      <link>https://www.nytimes.com/2026/11/24/your-money/401k-esg-rules.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/your-money/401k-esg-rules.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/your-money/401k-esg-rules.html" rel="standout"></atom:link>
+      <description>The Labor Department has, once again, proposed a rule that may discourage workplace retirement plans from adding investment options based on environmental and social considerations.</description>
+      <dc:creator>Tara Siegel Bernard</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 19:29:19 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Personal Finances</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">401(k), 403(b) and 457 Plans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Corporate Social Responsibility</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Labor Department (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Sonderling, Keith E</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/24/multimedia/24Biz-401K-ESG-fmkb/24Biz-401K-ESG-fmkb-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Tom Brenner/Associated Press</media:credit>
+      <media:description>Labor Secretary Keith Sonderling said the proposed rule “makes clear that retirement plan fiduciaries must make investment decisions solely in the financial interests of workers and retirees, not to advance political or social agendas.”</media:description>
+    </item>
+    <item>
+      <title>Trump’s Nvidia Push Shows Companies’ Importance in Global Economic War</title>
+      <link>https://www.nytimes.com/2026/11/24/business/economy/trump-nvidia-national-security-us-economics.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/economy/trump-nvidia-national-security-us-economics.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/economy/trump-nvidia-national-security-us-economics.html" rel="standout"></atom:link>
+      <description>Presidents before him have bailed out companies in times of national crisis. Mr. Trump went further: He staked the fortunes of the United States on those of a favored chief executive.</description>
+      <dc:creator>Patricia Cohen</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 19:54:59 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Economy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Industrial Espionage</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/24/multimedia/24Biz-nvidia-Trump-01-vqpj/24Biz-nvidia-Trump-01-vqpj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Mikayla Whitmore for The New York Times</media:credit>
+      <media:description>Jensen Huang in Las Vegas in January. He was reinstalled as chief executive of Nvidia, less than two weeks after resigning.</media:description>
+    </item>
+    <item>
+      <title>Luxury Water Is Luring Drinkers Who Have Lost Their Thirst for Alcohol</title>
+      <link>https://www.nytimes.com/2026/11/24/business/luxury-water-fiji-evian-voss.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/luxury-water-fiji-evian-voss.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/luxury-water-fiji-evian-voss.html" rel="standout"></atom:link>
+      <description>Several newcomers are pushing into the high-end water space, which has long been occupied by brands like Fiji, Evian and Voss.</description>
+      <dc:creator>Julie Creswell</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 14:01:00 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Water</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Luxury Goods and Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Restaurants</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Gwen (Los Angeles, Calif, Restaurant)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Beach (Miami Beach, Fla)</category>
+    </item>
+    <item>
+      <title>Pressure Builds at American Airlines as It Lags Delta and United</title>
+      <link>https://www.nytimes.com/2026/11/24/business/american-airlines-delta-united.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/american-airlines-delta-united.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/american-airlines-delta-united.html" rel="standout"></atom:link>
+      <description>American flies more travelers than any other U.S. carrier, but debt, fuel costs and mistakes have left it losing money while other big airlines report billions in profits.</description>
+      <dc:creator>Niraj Chokshi</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 18:06:24 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airlines and Airplanes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">American Airlines</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Delta Air Lines Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Airlines</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Travel and Vacations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prices (Fares, Fees and Rates)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Business Travel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mergers, Acquisitions and Divestitures</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Isom, Robert (1967- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coronavirus (2019-nCoV)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Travel Agencies and Agents</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/24/multimedia/24biz-american-airlines-01-kcqz/24biz-american-airlines-01-kcqz-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Al Drago for The New York Times</media:credit>
+      <media:description>American Airlines executives say they have a turnaround plan. Analysts largely say it is making the right moves but is years behind.</media:description>
+    </item>
+    <item>
+      <title>Black Friday Deals Starting Earlier This Year? It’s Not Just in Your Head.</title>
+      <link>https://www.nytimes.com/2026/11/24/style/black-friday-sales-2026-earlier.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/style/black-friday-sales-2026-earlier.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/style/black-friday-sales-2026-earlier.html" rel="standout"></atom:link>
+      <description>Some shoppers have “Black Friday fatigue” from sales that began as early as the first week in November.</description>
+      <dc:creator>Yola Mzizi</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 21:54:51 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shopping and Retail</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prices (Fares, Fees and Rates)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Black Friday and Cyber Monday (Shopping)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discount Selling</category>
+      <media:content height="1279" medium="image" url="https://static01.nyt.com/images/2026/11/26/multimedia/24BLACK-FRIDAY-FOREVER-01-gjwz/24BLACK-FRIDAY-FOREVER-01-gjwz-mediumSquareAt3X.jpg" width="1279"></media:content>
+      <media:credit>Edward Keating/The New York Times</media:credit>
+      <media:description>Sales-seeking holiday shoppers in 1999, back when Black Friday was just one day.</media:description>
+    </item>
+    <item>
+      <title>How Huang’s Return Rewrote Corporate America’s Rules</title>
+      <link>https://www.nytimes.com/2026/11/24/business/dealbook/huang-nvidia-trump.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/dealbook/huang-nvidia-trump.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/dealbook/huang-nvidia-trump.html" rel="standout"></atom:link>
+      <description>The reinstatement of Jensen Huang atop Nvidia, following pressure from President Trump, shattered norms for corporate governance. What comes next is unclear.</description>
+      <dc:creator>Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe, Sri Muppidi and Ian Mount</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 19:36:07 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vance, J D</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Boards of Directors</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Industrial Espionage</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-storyline-no</category>
+      <media:content height="1007" medium="image" url="https://static01.nyt.com/images/2026/11/24/multimedia/24db-huang-lead-hmbg/24db-huang-lead-hmbg-mediumSquareAt3X.jpg" width="1006"></media:content>
+      <media:credit>Zhengzhong Tu/UGC, via Zhengzhong Tu, via Reuters</media:credit>
+      <media:description>Jensen Huang, Nvidia’s co-founder, is back leading the company at the center of the artificial intelligence boom.</media:description>
+    </item>
+    <item>
+      <title>Stock Markets Slip as Nvidia and A.I. Stocks Erase Some of Monday’s Rally</title>
+      <link>https://www.nytimes.com/2026/11/24/business/stocks-sp500-huang-nvidia.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/stocks-sp500-huang-nvidia.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/stocks-sp500-huang-nvidia.html" rel="standout"></atom:link>
+      <description>Shares have veered wildly for days, pushed and pulled by the drama at Nvidia and the rise and fall of Anthropic’s stock after its blockbuster public offering.</description>
+      <dc:creator>Aruni Soni and Jason Karaian</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 21:12:54 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Standard &amp; Poor&#39;s 500-Stock Index</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nasdaq Composite Index</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Company Reports</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Anthropic AI LLC</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/24/multimedia/24biz-markets-zjwk/24biz-markets-zjwk-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Evelyn Hockstein/Reuters</media:credit>
+      <media:description>Shares of Nvidia dropped a day after they surged on the reinstatement of Jensen Huang as the company’s chief executive.</media:description>
+    </item>
+    <item>
+      <title>Young New Yorkers Are Losing on Kalshi, City Council Says</title>
+      <link>https://www.nytimes.com/2026/11/24/business/kalshi-nyc-council.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/kalshi-nyc-council.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/kalshi-nyc-council.html" rel="standout"></atom:link>
+      <description>An investigation into prediction market companies found that 18- to 20-year-olds in New York City are losing money at a high rate.</description>
+      <dc:creator>Lauren McCarthy</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 10:04:07 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gambling</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prediction Markets</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Addiction (Psychology)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Youth</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">City Council (NYC)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Kalshi Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Menin, Julie</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York City</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York State</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Polymarket (Adventure One QSS Inc)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/24/multimedia/24biz-kalshi-city-investigation-gtwq/24biz-kalshi-city-investigation-gtwq-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Karsten Moran for The New York Times</media:credit>
+      <media:description>An ad for the prediction market platform Kalshi above the entrance to Madison Square Garden in New York City.</media:description>
+    </item>
+    <item>
+      <title>Top Aviation Officials Were Traveling When F.A.A.’s Nationwide Ground Stop Halted Flights</title>
+      <link>https://www.nytimes.com/2026/11/24/business/l3harris-ground-stop-aviation.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/l3harris-ground-stop-aviation.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/l3harris-ground-stop-aviation.html" rel="standout"></atom:link>
+      <description>Transportation administrators and some key executives for the contractor handling an equipment upgrade were in transit on Nov. 13, highlighting that Friday can be a bad day for something to go wrong.</description>
+      <dc:creator>Kate Kelly, Nicholas Nehamas and Karoun Demirjian</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 14:10:04 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airlines and Airplanes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Air Traffic Control</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Delays (Transportation)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Network Outages</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Aviation Administration</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">L3Harris Technologies Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Transportation Department (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Duffy, Sean P</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bedford, Bryan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">El Dorado (Ark)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/22/us/22dc-l3harris1/22dc-l3harris1-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Luke Sharrett/Getty Images</media:credit>
+      <media:description>L3Harris Technologies signage being displayed above the company’s booth at Special Operations Forces in Tampa, Fla., in May.</media:description>
+    </item>
+    <item>
+      <title>Phone Reservations Are Back at Restaurants. Humans May Not Be Included.</title>
+      <link>https://www.nytimes.com/2026/11/24/dining/restaurant-reservations-phone-calls.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/dining/restaurant-reservations-phone-calls.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/dining/restaurant-reservations-phone-calls.html" rel="standout"></atom:link>
+      <description>Against all odds, restaurants still get phone calls. A number of new services — some running on A.I. and some staffed by people — are vying for the chance to answer.</description>
+      <dc:creator>Pete Wells</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 10:03:27 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Restaurants</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Telephones and Telecommunications</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Emeril&#39;s (New Orleans, La, Restaurant)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Balthazar (Manhattan, NY, Restaurant)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Estela (Manhattan, NY, Restaurant)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Eulalie (Manhattan, NY, Restaurant)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Resy Network Inc</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/20/multimedia/FD-phone-reservations1-zqpf/FD-phone-reservations1-zqpf-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Michelle V. Agins/The New York Times</media:credit>
+      <media:description>The operators at Broome Street Concierge field calls, texts and emails on behalf of six restaurants.</media:description>
+    </item>
+    <item>
+      <title>More (and More) Black Friday Travel Deals</title>
+      <link>https://www.nytimes.com/2026/11/24/travel/black-friday-deals.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/travel/black-friday-deals.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/travel/black-friday-deals.html" rel="standout"></atom:link>
+      <description>The bargains are plentiful this year, and they include deep discounts on resorts, cruises, safaris and more.</description>
+      <dc:creator>Elaine Glusac</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 10:03:26 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Travel and Vacations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hotels and Travel Lodgings</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discount Selling</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cruises</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Eco-Tourism</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Black Friday and Cyber Monday (Shopping)</category>
+    </item>
+    <item>
+      <title>From Chinese Factory Town to the Nvidia Scandal: The Rise of Alice Huang</title>
+      <link>https://www.nytimes.com/2026/11/24/business/nvidia-alice-huang-china.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/nvidia-alice-huang-china.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/nvidia-alice-huang-china.html" rel="standout"></atom:link>
+      <description>The woman whose role has become a focus of the Nvidia spying saga grew up in a small town built around a weapons factory. Her jump to finance and the tech world paralleled China’s own.</description>
+      <dc:creator>Paul Mozur, Keith Bradsher, Mara Hvistendahl, Michael Forsythe and Ana Swanson</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 19:19:59 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Alice (Technology Executive)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Hunan Province (China)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Megaspeed International Pte Ltd</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang Yu</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Ministry of State Security of the People&#39;s Republic of China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Personal Profile</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/23/business/00alice-huang/00alice-huang-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Illustration by Joan Wong; Photograph by Ann Wang/Reuters</media:credit>
+    </item>
+    <item>
+      <title>Medicare Hospice Caps Leave Patients Without Care</title>
+      <link>https://www.nytimes.com/2026/11/24/business/medicare-hospice-caps-patients-lose-care.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/business/medicare-hospice-caps-patients-lose-care.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/business/medicare-hospice-caps-patients-lose-care.html" rel="standout"></atom:link>
+      <description>Critics say the payment limits to companies penalize patients who are not dying on the government’s timetable.</description>
+      <dc:creator>Christopher Rowland</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 19:35:44 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hospice Care</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicare</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elder Care</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Health Insurance and Managed Care</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nursing Homes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Centers for Medicare and Medicaid Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Government Accountability Office</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Oz, Mehmet C</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/11/23/multimedia/23biz-hospice-01-mpjw/23biz-hospice-01-mpjw-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Margaret Albaugh for The New York Times</media:credit>
+      <media:description>Amy Lynn Birmingham believes hospice extended her life. Since she was dropped from hospice care, she has been paying out of her own pocket for in-home care because she realized the benefit to her well-being.</media:description>
+    </item>
+    <item>
+      <title>6 Craft Retreats Offer Knitting, Pottery and More for All Skill Levels</title>
+      <link>https://www.nytimes.com/2026/11/24/travel/crafting-retreat-grandma-hobbies.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/24/travel/crafting-retreat-grandma-hobbies.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/24/travel/crafting-retreat-grandma-hobbies.html" rel="standout"></atom:link>
+      <description>Interest in crafting hobbies, like knitting or pottery, isn’t new, but several factors in the wake of the pandemic have also made them appealing. Here are some suggestions for hands-on retreats.</description>
+      <dc:creator>Julie Halpert</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 14:45:10 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Travel and Vacations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hobbies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Handicrafts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ceramics and Pottery</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Knitting and Knit Goods</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Textiles</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Quilts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Weaving</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Wool and Woolen Goods</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sewing</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Service</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cooperstown (NY)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Archbold (Ohio)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Fogo Island (Newfoundland)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Oaxaca (Mexico)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Landrum (SC)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Paducah (Ky)</category>
+    </item>
+    <item>
+      <title>Trump’s Extraordinary Nvidia Intervention Sidelines National Security Concerns</title>
+      <link>https://www.nytimes.com/2026/11/23/us/politics/trump-nvidia-national-security.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/23/us/politics/trump-nvidia-national-security.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/23/us/politics/trump-nvidia-national-security.html" rel="standout"></atom:link>
+      <description>President Trump’s move to put Jensen Huang back at the helm of Nvidia caps his indifference to the warnings of his own intelligence agencies.</description>
+      <dc:creator>Peter Baker</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 00:55:56 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Industrial Espionage</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/11/23/multimedia/23dc-trump-nvidia-TOP-tbvl/23dc-trump-nvidia-TOP-tbvl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+      <media:description>“I’m doing it for the country,” President Trump told CNBC on Monday shortly after Nvidia’s board reinstated Jensen Huang as chief executive.</media:description>
+    </item>
+    <item>
+      <title>Audra Fordin Fixes Cars, and Eases Women’s Fears</title>
+      <link>https://www.nytimes.com/2026/11/23/business/small-business/women-cars.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/23/business/small-business/women-cars.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/23/business/small-business/women-cars.html" rel="standout"></atom:link>
+      <description>Audra Fordin recognized an undeniable need to make automobile education more accessible, and did something about it.</description>
+      <dc:creator>Kasia Pilat</dc:creator>
+      <pubDate>Mon, 23 Nov 2026 21:31:04 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Automobile Service and Charging Stations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Automobiles</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Women and Girls</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Personal Profile</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Small Business</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Fordin, Audra</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Flushing (Queens, NY)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Women Auto Know (Nonprofit)</category>
+    </item>
+    <item>
+      <title>With Jensen Huang’s Return as C.E.O., Trump Effectively Overrode Nvidia’s Board</title>
+      <link>https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html" rel="standout"></atom:link>
+      <description>Nvidia’s board said Mr. Huang would not be back. But President Trump, who pushed for Mr. Huang’s reinstatement, effectively overrode the board, governance experts said.</description>
+      <dc:creator>Kalley Huang, Jordyn Holman, Lauren Hirsch and Ryan Mac</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 15:40:14 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Boards of Directors</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Adultery</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jones, Harvey C</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Industrial Espionage</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/23/multimedia/23biz-nvidia-board-1-hjlv/23biz-nvidia-board-1-hjlv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Mike Kai Chen for The New York Times</media:credit>
+      <media:description>On Monday, Nvidia said that the board had “voted unanimously” to bring Jensen Huang back as the company’s leader.</media:description>
+    </item>
+    <item>
+      <title>Trump Administration Imposes Sanctions on Megaspeed, Singaporean Firm at Center of Nvidia Scandal</title>
+      <link>https://www.nytimes.com/2026/11/23/business/trump-administration-megaspeed-trade-blacklist-nvidia.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/23/business/trump-administration-megaspeed-trade-blacklist-nvidia.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/23/business/trump-administration-megaspeed-trade-blacklist-nvidia.html" rel="standout"></atom:link>
+      <description>The administration added Megaspeed to the entity list, a trade blacklist, after weeks of sparring among top officials on the decision.</description>
+      <dc:creator>Ana Swanson</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 14:17:40 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Blacklisting</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Data Centers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Smuggling</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Industrial Espionage</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Commerce Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Treasury Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Megaspeed International Pte Ltd</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Alice (Technology Executive)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bessent, Scott</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lutnick, Howard W</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Singapore</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/23/multimedia/23nvidia-megaspeed-wltb/23nvidia-megaspeed-wltb-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Taryn Ng/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Megaspeed’s addition to the list will prevent companies from shipping U.S. technology to the firm without first obtaining a government license.</media:description>
+    </item>
+  </channel>
+</rss>
